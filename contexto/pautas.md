@@ -1,0 +1,48 @@
+# Contexto Entrelinhas · fila de pautas
+
+Status: `fila` → `pronto` (gerado, aguardando aprovação) → `postado`.
+Dois posts por dia: **12:00** e **19:00** (Instagram + YouTube automáticos depois do OK; TikTok o dono posta à mão).
+Stories Contexto do Dia: todo dia de manhã (rotina própria).
+Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a planilha (o dono pode editar lá).
+
+## Calendário
+| Data | Hora | Tipo | Pauta | Base | Status |
+|---|---|---|---|---|---|
+| 2026-12-22 | 12:00 | Recorte | Marx: "Você trabalha 8h. Quantas pagam o seu salário?" | serie_ep04_marx | fila |
+| 2026-12-22 | 19:00 | Vila Entrelinhas | Dívida parte 2: "Quem é a Raposa? Pode ser você" (quem empresta ao governo: bancos, fundos, previdência, estrangeiros e quem compra Tesouro Direto) | vila_divida1 | fila |
+| 2026-12-23 | 12:00 | Seu bolso | "A ceia de Natal ficou mais cara? O tomate subiu 172%" | branco_salario | fila |
+| 2026-12-23 | 19:00 | Polêmico | Escala 5x2 começou: bom ou ruim? Os dois lados | branco_maioridade | fila |
+| 2026-12-24 | 12:00 | Recorte | Buffett: "O maior investidor do mundo morreu. 5 lições" | branco_salario (novo layout, sem foto) | fila |
+| 2026-12-24 | 19:00 | Vila Entrelinhas | "Por que tudo fica mais caro no Natal?" (oferta e demanda) | vila_divida1 | fila |
+| 2026-12-25 | 12:00 | Recorte | Salário: "O tomate subiu 172%. E o seu salário?" | branco_salario | fila |
+| 2026-12-25 | 19:00 | Recorte | Vila Dívida parte 1: "O Brasil deve R$ 11 tri. Isso é ruim?" | vila_divida1 | fila |
+| 2026-12-26 | 12:00 | Polêmico | Taxar os super-ricos: os dois lados | branco_maioridade | fila |
+| 2026-12-26 | 19:00 | Vila Entrelinhas | Dívida parte 3: "Dá pra pagar?" (custo dos juros, superávit, crescimento) | vila_divida1 | fila |
+| 2026-12-27 | 12:00 | Recorte | Malthus: "Ele previu a fome do mundo. Errou?" | serie_ep03_malthus | fila |
+| 2026-12-27 | 19:00 | Polêmico | Tarifa zero no ônibus: quem paga a conta? | branco_maioridade | fila |
+| 2026-12-28 | 12:00 | Notícia quente | Tema do dia (a notícia mais forte de ontem) | branco_dolar | fila |
+| 2026-12-28 | 19:00 | Mentes da Economia | EP06 Keynes: "O governo deve gastar mais na crise?" (precisa da foto do dono) | serie_ep05_marshall | fila |
+| 2026-12-29 | 12:00 | Recorte | Banco do Brasil: "Está quebrando?" | branco_bb | fila |
+| 2026-12-29 | 19:00 | Vila Entrelinhas | Selic: "Uma reunião decide o juro do seu cartão" | vila_divida1 | fila |
+| 2026-12-30 | 12:00 | Polêmico | Rotativo do cartão: deveria ter teto de juros? | branco_maioridade | fila |
+| 2026-12-30 | 19:00 | Notícia quente | Tema do dia | branco_dolar | fila |
+| 2026-12-31 | 12:00 | Seu bolso | Meta 2027: "Guardar R$ 100 por mês rende quanto?" | branco_salario | fila |
+| 2026-12-31 | 19:00 | Recorte | Dólar: "Notícia boa lá, dólar caro aqui?" | branco_dolar | fila |
+| 2027-01-01 | 12:00 | Vila Entrelinhas | "O que muda no seu bolso em 2027" (mínimo R$ 1.743) | vila_divida1 | fila |
+| 2027-01-01 | 19:00 | Recorte | Ajuste fiscal: "R$ 297,8 bi: de onde sai?" | branco_ajuste_fiscal | fila |
+| 2027-01-02 | 12:00 | Polêmico | Petrobras deveria segurar o preço da gasolina? Os dois lados | branco_maioridade | fila |
+| 2027-01-02 | 19:00 | Vila Entrelinhas | IPCA: "O carrinho que mede a inflação" | vila_divida1 | fila |
+| 2027-01-03 | 12:00 | Recorte | Ouro × bitcoin: "Pra onde o dinheiro foge no pânico" | branco_ouro_bitcoin | fila |
+| 2027-01-03 | 19:00 | Recorte | Maioridade penal: "16 ou 18?" (conferir se já votaram) | branco_maioridade | fila |
+| 2027-01-04 | 12:00 | Notícia quente | Tema do dia | branco_dolar | fila |
+| 2027-01-04 | 19:00 | Mentes da Economia | EP07 Hayek: "Os preços como informação" (precisa da foto do dono) | serie_ep05_marshall | fila |
+
+## Reserva (use quando faltar pauta, quando a série não tiver foto ou depois de 04/01)
+| # | Tipo | Pauta | Status |
+|---|---|---|---|
+| R1 | Seu bolso | Por que o dólar alto encarece o seu pão (trigo cotado em dólar) | fila |
+| R2 | Vila Entrelinhas | Rotativo do cartão: a Raposa empresta caro | fila |
+| R3 | Polêmico | Fim da escala 6x1: os dois lados | fila |
+| R4 | Seu bolso | Quem decide o preço da gasolina? | fila |
+| R5 | Vila Entrelinhas | Impostos: quanto da sua ficha vai pro Tucano? | fila |
+| R6 | Polêmico | Bets: proibir ou regular? Os dois lados | fila |

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'AB';src:url('FONT_AB')}
+@font-face{font-family:'IT';font-weight:400;src:url('FONT_400')}
+@font-face{font-family:'IT';font-weight:600;src:url('FONT_600')}
+@font-face{font-family:'IT';font-weight:800;src:url('FONT_800')}
+html,body{margin:0;width:540px;height:960px;overflow:hidden;background:#fff}
+body{font-family:'IT';color:#0A0A0A}
+.ab{font-family:'AB'}
+.frame{position:absolute;inset:0;padding:34px 32px 28px;box-sizing:border-box;z-index:5}
+.head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #0A0A0A;padding-bottom:12px;background:#fff}
+.logo{font-family:'AB';font-size:22px;letter-spacing:-.4px;line-height:1}.logo span{color:#1F3FE0}
+.tag{background:#FFD60A;font-weight:800;font-size:12px;padding:5px 10px;letter-spacing:1px}
+.scene{position:absolute;left:32px;right:32px;top:104px;bottom:96px;display:none;flex-direction:column;justify-content:center;gap:18px}
+.h1{font-weight:800;font-size:44px;line-height:1;letter-spacing:-1.2px;margin:0}
+.hl{background:#1F3FE0;color:#fff;padding:0 8px;display:inline-block;transform:rotate(-1.5deg)}
+.yl{background:#FFD60A;padding:0 6px}
+.lab{font-weight:800;font-size:13px;letter-spacing:1.5px}
+.pill{align-self:flex-start;background:#0A0A0A;color:#FFD60A;font-weight:800;font-size:14px;letter-spacing:1.5px;padding:7px 12px}
+.card{border:3px solid #0A0A0A;padding:12px 14px;display:flex;flex-direction:column;gap:6px;background:#fff}
+.big{font-family:'AB';line-height:1}
+.caps{position:absolute;left:24px;right:24px;bottom:96px;height:120px;display:flex;align-items:center;justify-content:center;text-align:center;z-index:6}
+.caps .box{font-weight:800;font-size:30px;line-height:1.25;letter-spacing:-.5px}
+.caps .w{padding:0 4px;border-radius:4px}
+.caps .on{background:#FFD60A}
+.foot{position:absolute;left:32px;right:32px;bottom:26px;display:flex;flex-direction:column;gap:10px;z-index:6}
+.bars{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px}.bars div{height:5px;background:#E2E2E2}
+.fl{display:flex;justify-content:space-between;font-weight:600;font-size:12px}
+.a,.pop{opacity:0}
+.icn{width:70px;height:70px}
+.red{color:#C62828}
+.gbar{fill:#FFD60A;stroke:#0A0A0A;stroke-width:4}
+</style></head><body>
+<div class="frame"><div class="head"><div class="logo">contexto<span>//</span>entrelinhas</div><div class="tag">MUNDO</div></div></div>
+
+
+
+<div class="scene" id="s0">
+  <div class="a" data-d="-1" style="display:flex;align-items:center;gap:10px">
+    <div class="card" style="flex:1;text-align:center;padding:14px 8px"><div style="font-size:46px">🇺🇸😀</div><div style="font-weight:800;font-size:18px">desemprego<br>CAI</div></div>
+    <div class="big" style="font-size:44px">→</div>
+    <div class="card" style="flex:1;text-align:center;padding:14px 8px;background:#FFD60A"><div style="font-size:46px">🇧🇷💸</div><div style="font-weight:800;font-size:18px">dólar<br>SOBE</div></div>
+  </div>
+  <div class="a h1" data-d="-1" style="font-size:42px">Notícia boa lá, <span class="hl">dólar caro aqui?</span></div>
+  <div class="pop wig big" data-d="{{0:estranho}}" style="align-self:center;font-size:90px;color:#1F3FE0">?</div>
+</div>
+
+<div class="scene" id="s1">
+  <div class="pill a" data-d="0">O DADO QUE MOVE O MERCADO</div>
+  <div class="pop" data-d="{{1:mês}}" style="align-self:flex-start;border:4px solid #0A0A0A;text-align:center;width:170px"><div style="background:#C62828;color:#fff;font-weight:800;font-size:15px;padding:4px">TODO MÊS</div><div class="big" style="font-size:30px;padding:8px">1ª SEXTA</div></div>
+  <div class="pop card" data-d="{{1:pêirol}}" style="gap:10px"><div class="big" style="font-size:34px">📄 PAYROLL</div>
+    <div class="a" data-d="{{1:vagas}}" style="display:flex;justify-content:space-between;font-weight:800;font-size:20px;border-top:2px solid #ddd;padding-top:8px"><span>💼 vagas criadas</span><span>?</span></div>
+    <div class="a" data-d="{{1:desemprego}}" style="display:flex;justify-content:space-between;font-weight:800;font-size:20px;border-top:2px solid #ddd;padding-top:8px"><span>📉 desemprego</span><span>?</span></div>
+  </div>
+  <div class="pop" data-d="{{1:mercado}}" style="align-self:flex-end;font-weight:800;font-size:22px">👀👀👀 o mercado para</div>
+</div>
+
+<div class="scene" id="s2">
+  <div class="pill a" data-d="0">A CORRENTE · ELO 1</div>
+  <div class="pop card" data-d="{{2:emprego}}" style="flex-direction:row;align-items:center;gap:14px"><span style="font-size:44px">💼</span><span class="big" style="font-size:28px">sobra emprego</span></div>
+  <div class="pop big" data-d="{{2:gastam}}" style="align-self:center;font-size:30px">↓</div>
+  <div class="pop card" data-d="{{2:gastam}}" style="flex-direction:row;align-items:center;gap:14px"><span style="font-size:44px">🛒</span><span class="big" style="font-size:28px">gastam mais</span></div>
+  <div class="pop big" data-d="{{2:esquenta}}" style="align-self:center;font-size:30px">↓</div>
+  <div class="pop shake" data-d="{{2:inflação}}" style="background:#C62828;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:14px"><span style="font-size:44px">🔥</span><span class="big" style="font-size:30px">inflação</span></div>
+</div>
+
+<div class="scene" id="s3">
+  <div class="pill a" data-d="0">A CORRENTE · ELO 2</div>
+  <div class="a" data-d="0" style="display:flex;align-items:center;gap:12px;opacity:.5"><span style="font-size:30px">🔥</span><span style="font-weight:800;font-size:20px">inflação</span></div>
+  <div class="pop card" data-d="{{3:Féd}}" style="flex-direction:row;align-items:center;gap:14px"><span style="font-size:44px">🏛️</span><div><div class="big" style="font-size:28px">FED</div><div style="font-weight:600;font-size:15px">banco central dos EUA</div></div></div>
+  <div class="pop card" data-d="{{3:juros}}" style="flex-direction:row;align-items:center;gap:14px;background:#FFD60A"><span style="font-size:44px">📈</span><span class="big" style="font-size:28px">sobe os juros</span></div>
+  <div class="pop shake" data-d="{{3:Hoje}}" style="align-self:flex-start;transform:rotate(-3deg);border:5px solid #1F3FE0;color:#1F3FE0;padding:8px 14px"><div class="big" style="font-size:38px">4% a 4,25%</div><div style="font-weight:800;font-size:14px">alta em 9 de dezembro</div></div>
+</div>
+
+<div class="scene" id="s4">
+  <div class="pill a" data-d="0">A CORRENTE · ELO 3</div>
+  <div class="a" data-d="{{4:títulos}}" style="display:flex;justify-content:space-between;align-items:center">
+    <div style="text-align:center"><div style="font-size:60px">🇧🇷</div></div>
+    <div style="flex:1;position:relative;height:60px">
+      <div class="pop" data-d="{{4:tiram}}" style="position:absolute;left:10%;top:6px;font-size:34px">💰</div>
+      <div class="pop" data-d="{{4:mandam}}" style="position:absolute;left:42%;top:0;font-size:34px">💰</div>
+      <div class="pop" data-d="{{4:lá}}" style="position:absolute;left:72%;top:8px;font-size:34px">💰</div>
+    </div>
+    <div style="text-align:center"><div style="font-size:60px">🇺🇸</div></div>
+  </div>
+  <div class="pop card" data-d="{{4:rendem}}" style="flex-direction:row;align-items:center;gap:14px"><span style="font-size:40px">📜</span><span style="font-weight:800;font-size:21px">títulos dos EUA rendem mais, com menos risco</span></div>
+  <div class="pop" data-d="{{4:compram}}" style="background:#0A0A0A;color:#fff;padding:14px 16px;font-weight:800;font-size:22px">💵 pra ir, compram dólar…</div>
+  <div class="pop shake" data-d="{{4:sobe}}" style="display:flex;align-items:baseline;gap:12px"><span class="big" style="font-size:30px">dólar</span><span class="big count" data-d="{{4:sobe}}" data-dur="0.9" data-from="5.77" data-to="5.77" data-dec="2" data-pre="R$ " style="font-size:64px;color:#1F3FE0">R$ 5,77</span><span style="font-size:40px">↑</span><span style="font-weight:700;font-size:14px;color:#555">hoje</span></div>
+</div>
+
+<div class="scene" id="s5">
+  <div class="pill a" data-d="0">O DIFERENCIAL DE JUROS</div>
+  <div class="a" data-d="{{5:Brasil}}" style="display:flex;align-items:flex-end;justify-content:center;gap:40px;height:300px">
+    <div style="text-align:center"><div class="big" style="font-size:30px">13,75%</div><div class="grow" data-d="{{5:Brasil}}" style="width:110px;height:220px;background:#FFD60A;border:3px solid #0A0A0A;transform-origin:bottom"></div><div style="font-weight:800;font-size:18px;margin-top:6px">🇧🇷 Selic</div></div>
+    <div style="text-align:center"><div class="big" style="font-size:30px">4,25%</div><div class="grow" data-d="{{5:alta}}" style="width:110px;height:68px;background:#1F3FE0;border:3px solid #0A0A0A;transform-origin:bottom"></div><div style="font-weight:800;font-size:18px;margin-top:6px">🇺🇸 Fed (teto)</div></div>
+  </div>
+  <div class="pop" data-d="{{5:diferença}}" style="display:flex;align-items:center;justify-content:center;gap:14px"><span class="lab">DIFERENÇA</span><span class="big" style="font-size:36px;text-decoration:line-through;color:#999">9,75</span><span class="big" style="font-size:30px">→</span><span class="big pop shake" data-d="{{5:cinco#2}}" style="font-size:48px;color:#C62828">9,5</span></div>
+</div>
+
+<div class="scene" id="s6">
+  <div class="pop shake" data-d="0" style="align-self:flex-start;background:#FFD60A;border:3px solid #0A0A0A;padding:10px 16px;font-weight:800;font-size:24px;transform:rotate(-2deg)">⚠️ Não é automático</div>
+  <div class="pop card" data-d="{{6:relatório}}" style="gap:10px"><div class="lab">PAYROLL DE NOVEMBRO · 4/12</div>
+    <div class="a" data-d="{{6:desemprego}}" style="display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:22px"><span>📉 desemprego</span><span class="big" style="font-size:30px;color:#1B8A3A">4,1% → 4,0% ✅</span></div>
+    <div class="a" data-d="{{6:fecharam}}" style="display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:22px"><span>💼 vagas</span><span class="big" style="font-size:30px;color:#C62828">−6 mil ❌</span></div>
+    <div class="a" data-d="{{6:esperavam}}" style="font-weight:600;font-size:16px;color:#555">esperado: +90 mil</div>
+  </div>
+  <div class="pop shake" data-d="{{6:caiu#2}}" style="align-self:center;transform:rotate(-4deg);border:5px solid #1F3FE0;color:#1F3FE0;padding:8px 16px"><span class="big" style="font-size:40px">DÓLAR CAIU ↓</span></div>
+</div>
+
+<div class="scene" id="s7">
+  <div class="a" data-d="0" style="background:#0A0A0A;color:#fff;padding:20px;display:flex;flex-direction:column;gap:10px"><div class="lab" style="color:#FFD60A">NAS ENTRELINHAS</div><div style="font-weight:800;font-size:25px;line-height:1.15">O dólar reage menos ao emprego e mais ao que ele diz sobre os <span style="color:#FFD60A">juros</span>.</div></div>
+  <div class="pop" data-d="{{7:pergunta}}" style="align-self:center;text-align:center"><div style="font-size:56px">🏛️</div><div class="big" style="font-size:36px;background:#FFD60A;padding:6px 14px;border:3px solid #0A0A0A">O Fed vai subir mais?</div></div>
+</div>
+
+<div class="scene" id="s8">
+  <div class="pop" data-d="0" style="align-self:center;border:4px solid #0A0A0A;text-align:center;width:220px"><div style="background:#C62828;color:#fff;font-weight:800;font-size:16px;padding:6px">PRÓXIMO PAYROLL</div><div class="big" style="font-size:56px;padding:10px">8/JAN</div></div>
+  <div class="pop bob" data-d="{{8:Salva}}" style="align-self:center;border:3px solid #0A0A0A;padding:10px 14px;font-weight:800;font-size:22px">📌 Salva pra lembrar</div>
+  <div class="pop bob" data-d="{{8:comenta}}" style="align-self:center;font-weight:800;font-size:28px">Comenta 👇</div>
+  <div class="a" data-d="{{8:dólar}}" style="text-align:center;font-weight:600;font-size:18px">Você olha o dólar antes de comprar algo lá fora?</div>
+</div>
+
+<div class="foot">
+  <div class="bars" id="bars"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+  <div class="fl"><span>@contextoentrelinhas</span><span style="color:#555">Fontes: BLS, Fed, InvestNews, Economic News Brasil</span></div>
+</div>
+<script>
+let ST=[],DUR=[],WORDS=[],LEAD=0.25;
+const cl=x=>Math.min(Math.max(x,0),1), ease=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
+const fmt=(v,dec)=>{const s=Math.abs(v).toFixed(dec).split('.');s[0]=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.');return (v<0?'−':'')+s.join(',');};
+document.querySelectorAll('.gauge,.draw').forEach(p=>{const L=p.getTotalLength();p.dataset.len=L;p.style.strokeDasharray=L;p.style.strokeDashoffset=L;});
+function chunks(ws){const out=[];let cur=[];ws.forEach((w,i)=>{cur.push(i);if(cur.length>=4||/[.,:?!]$/.test(w[1])){out.push(cur);cur=[];}});if(cur.length)out.push(cur);return out;}
+let CH=[];
+function render(t){
+  let si=0;for(let i=0;i<ST.length;i++)if(t>=ST[i])si=i;const lt=t-ST[si];
+  document.querySelectorAll('.scene').forEach((s,i)=>s.style.display=i===si?'flex':'none');
+  document.querySelectorAll('#bars div').forEach((b,i)=>b.style.background=i<si?'#0A0A0A':(i===si?'#FFD60A':'#E2E2E2'));
+  const sc=document.getElementById('s'+si);
+  const ent=si===0?1:ease(lt/0.3), zoom=1+0.025*cl(lt/(DUR[si]+0.6));
+  sc.style.opacity=ent; sc.style.transform=`translateX(${(1-ent)*40}px) scale(${zoom})`;
+  const g=(e)=>parseFloat(e.dataset.d||0);
+  sc.querySelectorAll('.a').forEach(e=>{const p=ease((lt-g(e))/0.45);e.style.opacity=p;e.style.transform=`translateY(${(1-p)*24}px)`;});
+  sc.querySelectorAll('.pop').forEach(e=>{const x=(lt-g(e))/0.4;e.style.opacity=cl(x*2);let s=x<=0?0.3:back(x);let tr=`scale(${0.3+0.7*s})`;
+    if(e.classList.contains('shake')&&lt-g(e)>0.4&&lt-g(e)<1.0){tr+=` translateX(${Math.sin((lt-g(e))*60)*6*(1-(lt-g(e)-0.4)/0.6)}px)`;}
+    if(e.classList.contains('wig')&&lt>g(e)){tr+=` rotate(${Math.sin((lt-g(e))*6)*10}deg)`;}
+    if(e.classList.contains('pulse')&&lt>g(e)+0.4){tr+=` scale(${1+0.04*Math.sin((lt-g(e))*5)})`;}
+    if(e.style.transform.includes('rotate(-2deg)')||e.dataset.rot){}
+    e.style.transform=tr;});
+  sc.querySelectorAll('.bob').forEach(e=>{if(lt>g(e))e.style.transform=`translateY(${-Math.abs(Math.sin((lt-g(e))*4))*8}px)`;});
+  sc.querySelectorAll('.count').forEach(e=>{const p=ease((lt-g(e))/parseFloat(e.dataset.dur||1));const v=parseFloat(e.dataset.from)+(parseFloat(e.dataset.to)-parseFloat(e.dataset.from))*p;e.textContent=(e.dataset.pre||'')+fmt(v,parseInt(e.dataset.dec||0))+(e.dataset.suf||'');});
+  sc.querySelectorAll('.gauge').forEach(p=>{const k=ease((lt-g(p))/1.4)*parseFloat(p.dataset.pct);p.style.strokeDashoffset=p.dataset.len*(1-k);});
+  sc.querySelectorAll('.fall').forEach(e=>{const k=parseInt(e.dataset.k);const ap=ease((lt-g(e)-k*0.06)/0.35);const st=parseFloat(e.dataset.f)+k*0.2;const p=ease((lt-st)/0.3);e.style.opacity=ap;e.style.transform=`translateY(${(1-ap)*30}px) rotate(${p*72}deg)`;});
+  sc.querySelectorAll('.flow').forEach(e=>{if(lt<g(e)){e.style.opacity=0;return;}const ph=((lt-g(e))*0.6+parseFloat(e.dataset.ph))%1;e.style.opacity=ph<0.1?ph*10:(ph>0.9?(1-ph)*10:1);e.style.left=(110+ph*(400-220))+'px';e.style.left=`calc(${18+ph*55}% )`;});
+  sc.querySelectorAll('.draw').forEach(p=>{const k=ease((lt-g(p))/parseFloat(p.dataset.dur||1.5));p.style.strokeDashoffset=p.dataset.len*(1-k);});
+  sc.querySelectorAll('.grow').forEach(e=>{const p=ease((lt-g(e))/parseFloat(e.dataset.dur||1));e.style.transform=`scaleY(${Math.max(0.001,p*parseFloat(e.dataset.to||1))})`;});
+  sc.querySelectorAll('.growx').forEach(e=>{const p=ease((lt-g(e))/parseFloat(e.dataset.dur||1));e.style.transform=`scaleX(${Math.max(0.001,p)})`;});
+  sc.querySelectorAll('.needle').forEach(e=>{const p=ease((lt-g(e))/1.2);e.style.transformOrigin='160px 170px';e.style.transform=`rotate(${-30+p*40}deg)`;});
+  sc.querySelectorAll('.strike').forEach(e=>{const p=ease((lt-g(e))/0.35);e.style.width=(p*104)+'%';});
+  sc.querySelectorAll('.drop').forEach(e=>{const x=lt-g(e);e.style.transform=x>0?`translateY(${Math.min(x*28,70)}px) rotate(${Math.min(x*14,35)}deg)`:'none';});
+  sc.querySelectorAll('.rise').forEach(e=>{const x=lt-g(e);e.style.transform=x>0?`translateY(${-Math.min(x*22,50)}px)`:'none';});
+  sc.querySelectorAll('.crack').forEach(e=>{const p=cl((lt-g(e))/0.25);e.style.opacity=p;});
+  sc.querySelectorAll('.lock').forEach(e=>{const p=ease((lt-g(e))/0.4);e.style.transform=`translateY(${-22*(1-p)}px)`;});
+}
+window.setup=(s,d,w)=>{ST=s;DUR=d;WORDS=w;render(0);};window.render=render;
+</script>
+</body></html>

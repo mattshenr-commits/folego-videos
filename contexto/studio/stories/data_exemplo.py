@@ -1,0 +1,43 @@
+# -*- coding: utf-8 -*-
+DATA = "SEXTA · 18 DE DEZEMBRO DE 2026"
+STORIES = [
+ [
+  dict(kind='capa', say="Contexto do Dia. Sexta-feira, dezoito de dezembro. As dez notícias de ontem que você precisa saber. Começando pelo Brasil."),
+  dict(n='01', cat='BRASIL', icon='congresso', head='STF tem maioria contra "pautas-bomba"',
+       why='A súmula torna inconstitucionais leis que criam gastos sem dizer de onde vem o dinheiro. O julgamento termina hoje.', src='DGABC, Brasil 247',
+       say="O Supremo formou maioria para aprovar uma súmula contra as pautas-bomba: leis que criam gastos sem dizer de onde vem o dinheiro."),
+  dict(n='02', cat='BRASIL', icon='pessoa', head='TSE forma maioria contra registro de Dallagnol',
+       why='Quatro dos sete ministros votaram por negar o registro ao Senado. Um pedido de vista suspendeu o julgamento.', src='News Rondônia, Brasil 247',
+       say="No TSE, quatro dos sete ministros votaram por negar o registro de Deltan Dallagnol ao Senado. Um pedido de vista suspendeu o julgamento."),
+  dict(n='03', cat='BRASIL', icon='cifrao', head='Dólar cai 1,72% e fecha a R$ 5,68',
+       why='É o menor valor desde 2 de dezembro. A bolsa subiu 0,87% e voltou aos 165 mil pontos.', src='Money Times, A Crítica',
+       say="O dólar caiu quase dois por cento e fechou no menor valor desde o início do mês. A bolsa voltou aos cento e sessenta e cinco mil pontos."),
+  dict(n='04', cat='BRASIL', icon='banco', head='BC corta pela metade a previsão do PIB',
+       why='O relatório de política monetária também prevê inflação acima do teto da meta em 2027.', src='Money Times',
+       say="E o Banco Central cortou pela metade a previsão de crescimento do PIB, e prevê inflação acima do teto da meta em 2027."),
+ ],
+ [
+  dict(n='05', cat='MUNDO', icon='grafico', head='Wall Street tem o 2º melhor dia do ano',
+       why='O S&P 500 subiu 3,2% e a Nasdaq avançou 4,1%.', src='Associated Press',
+       say="No mundo: Wall Street teve o segundo melhor dia do ano. O principal índice americano subiu mais de três por cento."),
+  dict(n='06', cat='MUNDO', icon='chip', head='Nvidia e chips puxam a alta',
+       why='As ações ligadas à inteligência artificial voltaram a disparar. A Nvidia subiu quase 12%.', src='Exame, StockMarketWatch',
+       say="A alta foi puxada pelas empresas de chips e inteligência artificial. A Envídia subiu quase doze por cento."),
+  dict(n='07', cat='MUNDO', icon='globo', head='Banco Central Europeu sobe os juros',
+       why='A alta já era esperada pelo mercado e fez o euro subir.', src='Nexo, InfoMoney',
+       say="E o Banco Central Europeu subiu os juros, como o mercado esperava."),
+ ],
+ [
+  dict(n='08', cat='CRIPTO', icon='bitcoin', head='Bitcoin volta acima de US$ 45 mil',
+       why='A alta de cerca de 4,5% veio com mais de US$ 500 milhões em liquidações e o bom humor das bolsas.', src='The Motley Fool, The Block',
+       say="Nas criptomoedas: o bitcoin voltou a passar dos quarenta e cinco mil dólares, junto com a alta das bolsas."),
+  dict(n='09', cat='CRIPTO', icon='diamante', head='Ethereum sobe quase 10%',
+       why='Perto de US$ 1.490, voltou a ser a 2ª maior cripto em valor de mercado.', src='CoinMarketCap, The Motley Fool',
+       say="O ethereum subiu quase dez por cento e voltou a ser a segunda maior criptomoeda do mundo."),
+  dict(n='10', cat='CRIPTO', icon='cadeado', head='SEC esclarece regras de empréstimo DeFi',
+       why='O órgão regulador dos EUA deu orientações sobre empréstimos em finanças descentralizadas.', src='The Motley Fool',
+       say="E a ésse-é-cê, a comissão de valores dos Estados Unidos, esclareceu regras para empréstimos em finanças descentralizadas."),
+  dict(kind='entrelinhas', text='Dia de alívio: bolsas, cripto e real em alta. Resta saber se dura até o Natal.',
+       say="Nas entrelinhas: dia de alívio, com bolsas, criptomoedas e real em alta. Resta saber se dura até o Natal. Segue o Contexto Entrelinhas."),
+ ],
+]

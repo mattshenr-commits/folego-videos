@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'AB';src:url('FONT_AB')}
+@font-face{font-family:'IT';font-weight:400;src:url('FONT_400')}
+@font-face{font-family:'IT';font-weight:600;src:url('FONT_600')}
+@font-face{font-family:'IT';font-weight:800;src:url('FONT_800')}
+html,body{margin:0;width:540px;height:960px;overflow:hidden;background:#fff}
+body{font-family:'IT';color:#0A0A0A}
+.ab{font-family:'AB'}
+.frame{position:absolute;inset:0;padding:34px 32px 28px;box-sizing:border-box;z-index:5}
+.head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #0A0A0A;padding-bottom:12px;background:#fff}
+.logo{font-family:'AB';font-size:22px;letter-spacing:-.4px;line-height:1}.logo span{color:#1F3FE0}
+.tag{background:#FFD60A;font-weight:800;font-size:12px;padding:5px 10px;letter-spacing:1px}
+.scene{position:absolute;left:32px;right:32px;top:104px;bottom:96px;display:none;flex-direction:column;justify-content:center;gap:18px}
+.h1{font-weight:800;font-size:44px;line-height:1;letter-spacing:-1.2px;margin:0}
+.hl{background:#1F3FE0;color:#fff;padding:0 8px;display:inline-block;transform:rotate(-1.5deg)}
+.yl{background:#FFD60A;padding:0 6px}
+.lab{font-weight:800;font-size:13px;letter-spacing:1.5px}
+.pill{align-self:flex-start;background:#0A0A0A;color:#FFD60A;font-weight:800;font-size:14px;letter-spacing:1.5px;padding:7px 12px}
+.card{border:3px solid #0A0A0A;padding:12px 14px;display:flex;flex-direction:column;gap:6px;background:#fff}
+.big{font-family:'AB';line-height:1}
+.caps{position:absolute;left:24px;right:24px;bottom:96px;height:120px;display:flex;align-items:center;justify-content:center;text-align:center;z-index:6}
+.caps .box{font-weight:800;font-size:30px;line-height:1.25;letter-spacing:-.5px}
+.caps .w{padding:0 4px;border-radius:4px}
+.caps .on{background:#FFD60A}
+.foot{position:absolute;left:32px;right:32px;bottom:26px;display:flex;flex-direction:column;gap:10px;z-index:6}
+.bars{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px}.bars div{height:5px;background:#E2E2E2}
+.fl{display:flex;justify-content:space-between;font-weight:600;font-size:12px}
+.a,.pop{opacity:0}
+.icn{width:70px;height:70px}
+.red{color:#C62828}
+.gbar{fill:#FFD60A;stroke:#0A0A0A;stroke-width:4}
+</style></head><body>
+<div class="frame"><div class="head"><div class="logo">contexto<span>//</span>entrelinhas</div><div class="tag">ECONOMIA</div></div></div>
+
+<div class="scene" id="s0">
+  <div style="position:relative;height:200px;display:flex;align-items:center;justify-content:center">
+    <svg width="320" height="170" viewBox="0 0 320 170"><rect x="20" y="40" width="280" height="110" rx="8" fill="#1B8A3A" stroke="#0A0A0A" stroke-width="5"/><circle cx="160" cy="95" r="30" fill="none" stroke="#fff" stroke-width="5"/><text x="160" y="107" text-anchor="middle" font-family="AB" font-size="32" fill="#fff">R$</text><path class="crack" data-d="0.2" d="M150 40 L170 80 L150 110 L168 150" fill="none" stroke="#fff" stroke-width="8"/></svg>
+    <div class="pop wig" data-d="0" style="position:absolute;right:20px;top:0;font-size:70px">✂️</div>
+  </div>
+  <div class="a h1" data-d="-1" style="font-size:54px"><span class="yl">R$ 297,8 bi</span><br>de onde sai?</div>
+  <div class="pop shake" data-d="{{0:investimento}}" style="align-self:flex-start;background:#C62828;color:#fff;font-weight:800;font-size:24px;padding:10px 16px;transform:rotate(-2deg)">📍 o seu investimento também entra</div>
+</div>
+
+<div class="scene" id="s1">
+  <div class="a h1" data-d="0" style="font-size:40px">O ajuste tem <span class="hl">2 partes</span></div>
+  <div class="row" style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <div class="pop" data-d="{{1:corta}}" style="border:3px solid #0A0A0A;padding:16px;display:flex;flex-direction:column;gap:8px"><div style="font-size:40px">✂️</div><div class="big" style="font-size:26px">PEC</div><div style="font-weight:700;font-size:16px">corta gastos</div><div class="pop" data-d="{{1:Senado}}" style="background:#FFD60A;font-weight:800;font-size:15px;padding:6px 8px">⏳ em votação no Senado</div></div>
+    <div class="pop" data-d="{{1:aumenta}}" style="background:#1F3FE0;color:#fff;padding:16px;display:flex;flex-direction:column;gap:8px"><div style="font-size:40px">💰</div><div class="big" style="font-size:26px">PROJETO DE LEI</div><div style="font-weight:700;font-size:16px">aumenta impostos</div><div class="pop" data-d="{{1:Câmara}}" style="background:#1B8A3A;font-weight:800;font-size:15px;padding:6px 8px">✅ aprovado na Câmara</div></div>
+  </div>
+  <div class="pop shake" data-d="{{1:final}}" style="align-self:flex-start;background:#0A0A0A;color:#fff;font-weight:800;font-size:20px;padding:12px 16px;transform:rotate(-2deg)">🔍 os dois lados no final</div>
+</div>
+
+<div class="scene" id="s2">
+  <div class="pill a" data-d="0">CORTE 1 · A TRAVA</div>
+  <div class="a" data-d="0.2" style="display:flex;justify-content:center;position:relative">
+    <svg width="320" height="190" viewBox="0 0 320 190"><path d="M30 170 A130 130 0 0 1 290 170" fill="none" stroke="#E2E2E2" stroke-width="26"/><path d="M30 170 A130 130 0 0 1 110 52" fill="none" stroke="#1F3FE0" stroke-width="26"/><g class="needle" data-d="0.3"><path d="M160 170 L95 70" stroke="#0A0A0A" stroke-width="8" stroke-linecap="round"/></g><circle cx="160" cy="170" r="14" fill="#0A0A0A"/></svg>
+    <div class="pop big" data-d="{{2:um}}" style="position:absolute;bottom:10px;right:20px;font-size:46px;background:#FFD60A;padding:2px 10px;border:3px solid #0A0A0A">1,8% 🔒</div>
+  </div>
+  <div class="pop card" data-d="{{2:dívida}}" style="flex-direction:row;align-items:center;gap:12px"><div style="font-size:36px">📈</div><div style="font-weight:800;font-size:20px">Dívida subiu? → freio acionado</div></div>
+  <div class="pop card" data-d="{{2:proibido}}" style="flex-direction:row;align-items:center;gap:12px;background:#0A0A0A;color:#fff"><div style="font-size:36px">🚫</div><div style="font-weight:800;font-size:19px">Novos gastos obrigatórios proibidos até 2030</div></div>
+</div>
+
+<div class="scene" id="s3">
+  <div class="pill a" data-d="0">CORTE 2 · O DINHEIRO DOS POLÍTICOS</div>
+  <div class="pop shake card" data-d="{{3:emendas}}" style="flex-direction:row;align-items:center;justify-content:space-between"><div style="font-weight:800;font-size:22px">🏛️ Emendas parlamentares</div><div class="big red" style="font-size:34px;white-space:nowrap">−30% ✂️</div></div>
+  <div class="pop shake card" data-d="{{3:eleitoral}}" style="flex-direction:row;align-items:center;justify-content:space-between"><div style="font-weight:800;font-size:22px">🗳️ Fundo eleitoral</div><div class="big red" style="font-size:34px;white-space:nowrap">−30% ✂️</div></div>
+  <div class="pop card" data-d="{{3:partidário}}" style="flex-direction:row;align-items:center;justify-content:space-between;background:#FFD60A"><div style="font-weight:800;font-size:22px">🎌 Fundo partidário</div><div class="big" style="font-size:24px">↩️ saiu do corte</div></div>
+  <div class="a" data-d="{{3:relator}}" style="font-weight:600;font-size:15px;color:#555">*mudança feita pelo relator no Senado</div>
+</div>
+
+<div class="scene" id="s4">
+  <div class="pill a" data-d="0">CORTE 3 · PENTE-FINO</div>
+  <div class="a" data-d="0.2" style="display:flex;align-items:center;gap:20px">
+    <div class="bob" data-d="0.2" style="font-size:90px">🪮</div>
+    <div style="display:flex;gap:8px;flex-direction:column"><span class="pop chip" data-d="{{4:INSS}}" style="background:#1F3FE0;color:#fff;font-weight:800;font-size:24px;padding:8px 14px">INSS</span><span class="pop chip" data-d="{{4:BPC}}" style="background:#1F3FE0;color:#fff;font-weight:800;font-size:24px;padding:8px 14px">BPC</span></div>
+  </div>
+  <div class="pop" data-d="{{4:irregulares}}" style="border:3px solid #0A0A0A;padding:12px 16px;font-weight:800;font-size:22px">🔎 busca por pagamentos irregulares</div>
+  <div class="pop" data-d="{{4:previsão}}" style="background:#0A0A0A;color:#fff;padding:14px 16px;display:flex;align-items:center;justify-content:space-between"><div class="lab" style="color:#FFD60A">ECONOMIA EM 2027</div><div class="big count" data-d="{{4:dezesseis}}" data-dur="0.8" data-from="0" data-to="16" data-pre="R$ " data-suf=" bi" style="font-size:44px">R$ 0 bi</div></div>
+</div>
+
+<div class="scene" id="s5">
+  <div class="pill a" data-d="0">QUEM PAGA MAIS IMPOSTO</div>
+  <div class="pop shake card" data-d="{{5:bancos}}" style="flex-direction:row;align-items:center;justify-content:space-between"><div style="font-weight:800;font-size:22px">🏦 Bancos</div><div class="big" style="font-size:36px">20% → <span class="count" data-d="{{5:lucro}}" data-dur="0.8" data-from="20" data-to="25" data-suf="%">20%</span></div></div>
+  <div class="pop shake card" data-d="{{5:tecnologia}}" style="flex-direction:row;align-items:center;justify-content:space-between"><div><div style="font-weight:800;font-size:22px">📱 Big techs</div><div style="font-size:13px;font-weight:600;color:#555">2,5% p/ quem emprega muito no Brasil</div></div><div class="big" style="font-size:36px">5%</div></div>
+  <div class="pop pulse" data-d="{{5:bolso}}" style="background:#C62828;color:#fff;padding:16px;display:flex;flex-direction:column;gap:8px">
+    <div class="lab" style="color:#FFD60A">⚠️ SEU INVESTIMENTO</div>
+    <div class="big" style="font-size:30px">LCI · LCA · CRI · CRA</div>
+    <div style="display:flex;align-items:center;gap:12px;font-weight:800;font-size:24px"><span style="position:relative">isento<span class="strike" data-d="{{5:isentos}}" style="position:absolute;left:-2%;top:46%;height:5px;background:#FFD60A;width:0"></span></span><span>→</span><span class="pop" data-d="{{5:pagar#2}}" style="background:#FFD60A;color:#0A0A0A;padding:2px 10px">5% de IR</span></div>
+  </div>
+</div>
+
+<div class="scene" id="s6">
+  <div class="a h1" data-d="0" style="font-size:40px">O que <span class="hl">não</span> mudou</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px">
+    <div class="pop" data-d="{{6:Saúde}}" style="background:#1F3FE0;color:#fff;padding:14px 8px;text-align:center"><div style="font-size:36px">🛡️🏥</div><div style="font-weight:800;font-size:16px">saúde</div></div>
+    <div class="pop" data-d="{{6:educação}}" style="background:#1F3FE0;color:#fff;padding:14px 8px;text-align:center"><div style="font-size:36px">🛡️🎓</div><div style="font-weight:800;font-size:16px">educação</div></div>
+    <div class="pop" data-d="{{6:salário}}" style="background:#1F3FE0;color:#fff;padding:14px 8px;text-align:center"><div style="font-size:36px">🛡️💵</div><div style="font-weight:800;font-size:16px">salário mínimo</div></div>
+  </div>
+  <div class="pop card" data-d="{{6:rurais}}" style="flex-direction:row;align-items:center;gap:12px;background:#FFD60A"><div style="font-size:40px">🚜</div><div><div style="font-weight:800;font-size:19px">Imposto mínimo do agro (acima de R$ 600 mil)</div><div style="font-weight:800;font-size:16px;color:#C62828">❌ retirado na Câmara</div></div></div>
+</div>
+
+<div class="scene" id="s7">
+  <div class="a h1" data-d="0" style="font-size:40px">Vai <span class="hl">funcionar?</span></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div class="a lab" data-d="{{7:governo}}" style="color:#1F3FE0">✅ QUEM DEFENDE</div>
+      <div class="pop" data-d="{{7:cima}}" style="background:#1F3FE0;color:#fff;padding:10px;font-weight:800;font-size:16px">mira o andar de cima</div>
+      <div class="pop" data-d="{{7:metade}}" style="background:#1F3FE0;color:#fff;padding:10px;font-weight:800;font-size:16px">metade vira investimento</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div class="a lab" data-d="{{7:economistas}}" style="color:#B8860B">⚠️ QUEM CRITICA</div>
+      <div class="pop" data-d="{{7:pequeno}}" style="background:#FFD60A;padding:10px;font-weight:800;font-size:16px">corte pequeno p/ a dívida</div>
+      <div class="pop" data-d="{{7:juros}}" style="background:#FFD60A;padding:10px;font-weight:800;font-size:16px">mais imposto, juro alto</div>
+    </div>
+  </div>
+  <div class="pop shake" data-d="{{7:bolsa}}" style="display:flex;gap:16px;align-items:center;background:#0A0A0A;color:#fff;padding:12px 16px;font-weight:800;font-size:20px"><span>No anúncio:</span><span>📉 bolsa ↓</span><span>💵 dólar ↑</span></div>
+</div>
+
+<div class="scene" id="s8">
+  <div class="a" data-d="0" style="background:#0A0A0A;color:#fff;padding:20px;display:flex;flex-direction:column;gap:10px"><div class="lab" style="color:#FFD60A">NAS ENTRELINHAS</div><div style="font-weight:800;font-size:25px;line-height:1.15">A briga é sobre o equilíbrio: <span style="color:#FFD60A">corte × imposto</span>.</div></div>
+  <div style="display:flex;gap:12px">
+    <div class="pop pulse" data-d="{{8:cortar#2}}" style="flex:1;background:#FFD60A;border:3px solid #0A0A0A;padding:16px 8px;text-align:center"><div style="font-size:36px">✂️</div><div class="big" style="font-size:22px">CORTAR MAIS</div><div style="font-weight:700;font-size:13px">gastos</div></div>
+    <div class="pop pulse" data-d="{{8:cobrar}}" style="flex:1;background:#1F3FE0;color:#fff;padding:16px 8px;text-align:center"><div style="font-size:36px">💰</div><div class="big" style="font-size:22px">COBRAR MAIS</div><div style="font-weight:700;font-size:13px">de quem ganha mais</div></div>
+  </div>
+  <div class="pop bob" data-d="{{8:Comenta}}" style="align-self:center;font-weight:800;font-size:30px">Comenta 👇</div>
+  <div class="pop" data-d="{{8:salva}}" style="align-self:flex-start;border:3px solid #0A0A0A;padding:10px 14px;font-weight:800;font-size:19px">📌 Salva e confere o resultado da votação</div>
+</div>
+
+<div class="foot">
+  <div class="bars" id="bars"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+  <div class="fl"><span>@contextoentrelinhas</span><span style="color:#555">Fontes: Ag. Senado, Ag. Brasil, CNN, InfoMoney, JOTA</span></div>
+</div>
+<script>
+let ST=[],DUR=[],WORDS=[],LEAD=0.25;
+const cl=x=>Math.min(Math.max(x,0),1), ease=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
+const fmt=(v,dec)=>{const s=Math.abs(v).toFixed(dec).split('.');s[0]=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.');return (v<0?'−':'')+s.join(',');};
+document.querySelectorAll('.gauge,.draw').forEach(p=>{const L=p.getTotalLength();p.dataset.len=L;p.style.strokeDasharray=L;p.style.strokeDashoffset=L;});
+function chunks(ws){const out=[];let cur=[];ws.forEach((w,i)=>{cur.push(i);if(cur.length>=4||/[.,:?!]$/.test(w[1])){out.push(cur);cur=[];}});if(cur.length)out.push(cur);return out;}
+let CH=[];
+function render(t){
+  let si=0;for(let i=0;i<ST.length;i++)if(t>=ST[i])si=i;const lt=t-ST[si];
+  document.querySelectorAll('.scene').forEach((s,i)=>s.style.display=i===si?'flex':'none');
+  document.querySelectorAll('#bars div').forEach((b,i)=>b.style.background=i<si?'#0A0A0A':(i===si?'#FFD60A':'#E2E2E2'));
+  const sc=document.getElementById('s'+si);
+  const ent=si===0?1:ease(lt/0.3), zoom=1+0.025*cl(lt/(DUR[si]+0.6));
+  sc.style.opacity=ent; sc.style.transform=`translateX(${(1-ent)*40}px) scale(${zoom})`;
+  const g=(e)=>parseFloat(e.dataset.d||0);
+  sc.querySelectorAll('.a').forEach(e=>{const p=ease((lt-g(e))/0.45);e.style.opacity=p;e.style.transform=`translateY(${(1-p)*24}px)`;});
+  sc.querySelectorAll('.pop').forEach(e=>{const x=(lt-g(e))/0.4;e.style.opacity=cl(x*2);let s=x<=0?0.3:back(x);let tr=`scale(${0.3+0.7*s})`;
+    if(e.classList.contains('shake')&&lt-g(e)>0.4&&lt-g(e)<1.0){tr+=` translateX(${Math.sin((lt-g(e))*60)*6*(1-(lt-g(e)-0.4)/0.6)}px)`;}
+    if(e.classList.contains('wig')&&lt>g(e)){tr+=` rotate(${Math.sin((lt-g(e))*6)*10}deg)`;}
+    if(e.classList.contains('pulse')&&lt>g(e)+0.4){tr+=` scale(${1+0.04*Math.sin((lt-g(e))*5)})`;}
+    if(e.style.transform.includes('rotate(-2deg)')||e.dataset.rot){}
+    e.style.transform=tr;});
+  sc.querySelectorAll('.bob').forEach(e=>{if(lt>g(e))e.style.transform=`translateY(${-Math.abs(Math.sin((lt-g(e))*4))*8}px)`;});
+  sc.querySelectorAll('.count').forEach(e=>{const p=ease((lt-g(e))/parseFloat(e.dataset.dur||1));const v=parseFloat(e.dataset.from)+(parseFloat(e.dataset.to)-parseFloat(e.dataset.from))*p;e.textContent=(e.dataset.pre||'')+fmt(v,parseInt(e.dataset.dec||0))+(e.dataset.suf||'');});
+  sc.querySelectorAll('.gauge').forEach(p=>{const k=ease((lt-g(p))/1.4)*parseFloat(p.dataset.pct);p.style.strokeDashoffset=p.dataset.len*(1-k);});
+  sc.querySelectorAll('.fall').forEach(e=>{const k=parseInt(e.dataset.k);const ap=ease((lt-g(e)-k*0.06)/0.35);const st=parseFloat(e.dataset.f)+k*0.2;const p=ease((lt-st)/0.3);e.style.opacity=ap;e.style.transform=`translateY(${(1-ap)*30}px) rotate(${p*72}deg)`;});
+  sc.querySelectorAll('.flow').forEach(e=>{if(lt<g(e)){e.style.opacity=0;return;}const ph=((lt-g(e))*0.6+parseFloat(e.dataset.ph))%1;e.style.opacity=ph<0.1?ph*10:(ph>0.9?(1-ph)*10:1);e.style.left=(110+ph*(400-220))+'px';e.style.left=`calc(${18+ph*55}% )`;});
+  sc.querySelectorAll('.draw').forEach(p=>{const k=ease((lt-g(p))/parseFloat(p.dataset.dur||1.5));p.style.strokeDashoffset=p.dataset.len*(1-k);});
+  sc.querySelectorAll('.grow').forEach(e=>{const p=ease((lt-g(e))/parseFloat(e.dataset.dur||1));e.style.transform=`scaleY(${Math.max(0.001,p*parseFloat(e.dataset.to||1))})`;});
+  sc.querySelectorAll('.growx').forEach(e=>{const p=ease((lt-g(e))/parseFloat(e.dataset.dur||1));e.style.transform=`scaleX(${Math.max(0.001,p)})`;});
+  sc.querySelectorAll('.needle').forEach(e=>{const p=ease((lt-g(e))/1.2);e.style.transformOrigin='160px 170px';e.style.transform=`rotate(${-30+p*40}deg)`;});
+  sc.querySelectorAll('.strike').forEach(e=>{const p=ease((lt-g(e))/0.35);e.style.width=(p*104)+'%';});
+  sc.querySelectorAll('.drop').forEach(e=>{const x=lt-g(e);e.style.transform=x>0?`translateY(${Math.min(x*28,70)}px) rotate(${Math.min(x*14,35)}deg)`:'none';});
+  sc.querySelectorAll('.rise').forEach(e=>{const x=lt-g(e);e.style.transform=x>0?`translateY(${-Math.min(x*22,50)}px)`:'none';});
+  sc.querySelectorAll('.crack').forEach(e=>{const p=cl((lt-g(e))/0.25);e.style.opacity=p;});
+  sc.querySelectorAll('.lock').forEach(e=>{const p=ease((lt-g(e))/0.4);e.style.transform=`translateY(${-22*(1-p)}px)`;});
+}
+window.setup=(s,d,w)=>{ST=s;DUR=d;WORDS=w;render(0);};window.render=render;
+</script>
+</body></html>

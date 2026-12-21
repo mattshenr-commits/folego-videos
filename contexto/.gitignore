@@ -1,0 +1,5 @@
+*.build.html
+aud_*/
+trabalho/
+studio/stories/out/
+__pycache__/

@@ -1,0 +1,146 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+@font-face{font-family:'AB';src:url('FONT_AB')}
+@font-face{font-family:'IT';font-weight:400;src:url('FONT_400')}
+@font-face{font-family:'IT';font-weight:600;src:url('FONT_600')}
+@font-face{font-family:'IT';font-weight:800;src:url('FONT_800')}
+html,body{margin:0;width:540px;height:960px;overflow:hidden;background:#1F3FE0}
+body{font-family:'IT';color:#fff}
+.ab{font-family:'AB'}
+.frame{position:absolute;inset:0;padding:34px 32px 28px;box-sizing:border-box}
+.head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #fff;padding-bottom:12px}
+.logo{font-family:'AB';font-size:22px;letter-spacing:-.4px;line-height:1}
+.logo span{color:#FFD60A}
+.tag{background:#FFD60A;color:#0A0A0A;font-weight:800;font-size:12px;padding:5px 10px;letter-spacing:1px}
+.scene{position:absolute;left:32px;right:32px;top:100px;bottom:96px;display:none;flex-direction:column;justify-content:center;gap:24px}
+.h1{font-weight:800;font-size:46px;line-height:1;letter-spacing:-1.2px;margin:0}
+.hl{background:#FFD60A;color:#0A0A0A;padding:0 8px;display:inline-block;transform:rotate(-1.5deg)}
+.lab{font-weight:600;font-size:13px;letter-spacing:2px;color:#FFD60A}
+.labk{font-weight:600;font-size:12px;letter-spacing:1.5px;color:#555}
+.card{background:#fff;color:#0A0A0A;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.cardy{background:#FFD60A;color:#0A0A0A;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.cardk{background:#0A0A0A;color:#fff;padding:18px;display:flex;flex-direction:column;gap:10px}
+.txt{font-weight:600;font-size:19px;line-height:1.3}
+.chip{font-family:'AB';font-size:22px;padding:8px 12px;display:inline-block}
+.foot{position:absolute;left:32px;right:32px;bottom:26px;display:flex;flex-direction:column;gap:10px}
+.bars{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px}
+.bars div{height:5px;background:rgba(255,255,255,.3)}
+.fl{display:flex;justify-content:space-between;font-weight:600;font-size:12px}
+.a,.pop{opacity:0}
+
+.pill{align-self:flex-start;background:#FFD60A;color:#0A0A0A;font-weight:800;font-size:14px;letter-spacing:1.5px;padding:7px 12px}
+.row2{display:flex;align-items:center;gap:10px}
+.big{font-family:'AB';line-height:1}
+</style></head><body><div class="frame"><div class="head"><div class="logo">contexto<span>//</span>entrelinhas</div><div class="tag">SÉRIE · EP. 04</div></div></div>
+
+<div class="scene" id="s0">
+  <div style="display:flex;gap:6px"><div class="pop" data-d="-1" style="flex:1;height:70px;background:#fff;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#0A0A0A">💵</div><div class="pop" data-d="-1" style="flex:1;height:70px;background:#fff;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#0A0A0A">💵</div><div class="pop" data-d="-1" style="flex:1;height:70px;background:#fff;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#0A0A0A">💵</div><div class="pop" data-d="-1" style="flex:1;height:70px;background:#fff;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#0A0A0A">💵</div><div class="pop" data-d="-1" style="flex:1;height:70px;background:#FFD60A;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#0A0A0A">?</div><div class="pop" data-d="-1" style="flex:1;height:70px;background:#FFD60A;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#0A0A0A">?</div><div class="pop" data-d="-1" style="flex:1;height:70px;background:#FFD60A;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#0A0A0A">?</div><div class="pop" data-d="-1" style="flex:1;height:70px;background:#FFD60A;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#0A0A0A">?</div></div>
+  <div class="a h1" data-d="-1" style="font-size:50px">8 horas de trabalho. <span style="background:#FFD60A;color:#0A0A0A;padding:0 8px">Quantas pagam o seu salário?</span></div>
+  <div class="pop wig big" data-d="{{0:resto}}" style="align-self:flex-start;font-size:44px">E o resto? 🤔</div>
+</div>
+
+<div class="scene" id="s1" style="align-items:flex-start;justify-content:flex-start;padding-top:0px;gap:12px">
+  <div class="pop shake" data-d="0" style="background:#0A0A0A;color:#fff;font-weight:800;font-size:16px;padding:8px 12px">🔍 O seu trabalho paga o lucro de quem?</div>
+  <div class="a lab" data-d="0">MENTES DA ECONOMIA</div>
+  <img class="a" data-d="0.1" src="../retratos/marx_card.jpg" style="width:262px">
+  <div class="a" data-d="0.2" style="display:flex;align-items:flex-end;gap:16px"><div class="ab" style="font-size:110px;line-height:.8;color:#FFD60A;letter-spacing:-5px">04</div><div class="ab" style="font-size:40px;line-height:.95">Karl<br>Marx</div></div>
+  <div class="a txt" data-d="0.3" style="font-weight:400">A cada episódio, uma ideia que mudou o mundo.</div>
+</div>
+
+<div class="scene" id="s2">
+  <div class="pop" data-d="0" style="display:flex;gap:18px;align-items:center">
+    <img src="../retratos/marx_card.jpg" style="width:200px">
+    <div style="display:flex;flex-direction:column;gap:8px"><div class="lab">QUEM FOI</div><div class="ab" style="font-size:38px;line-height:.95">Karl<br>Marx</div><div style="font-size:16px">1818–1883 · Prússia (atual Alemanha)</div></div>
+  </div>
+  <div class="pop card" data-d="{{2:Éngels}}"><div class="labk">1848 · COM FRIEDRICH ENGELS</div><div class="ab" style="font-size:28px;line-height:1.05">📕 Manifesto Comunista</div></div>
+  <div class="pop cardy" data-d="{{2:Capital}}"><div class="labk" style="color:#0A0A0A">1867 · A OBRA MAIS FAMOSA</div><div class="ab" style="font-size:28px;line-height:1.05">📗 O Capital</div></div>
+</div>
+
+<div class="scene" id="s3">
+  <div class="a lab" data-d="0">A IDEIA EM UMA FRASE</div>
+  <div class="pop card" data-d="0.3" style="padding:22px"><div style="font-weight:800;font-size:30px;line-height:1.15;letter-spacing:-.5px">O lucro vem do <span style="background:#FFD60A;padding:0 6px">trabalho que não é pago</span>.</div></div>
+  <div class="pop shake big" data-d="{{3:pago}}" style="align-self:flex-start;border:6px solid #FFD60A;color:#FFD60A;font-size:52px;padding:6px 16px;transform:rotate(-4deg)">MAIS-VALIA</div>
+</div>
+
+<div class="scene" id="s4">
+  <div class="a lab" data-d="0">COMO FUNCIONA · A PADARIA 🥖</div>
+  <div class="a" data-d="0.2" style="font-weight:800;font-size:22px">Jornada do padeiro: 8 horas</div>
+  <div style="display:flex;gap:6px"><div class="pop" data-d="{{4:quatro}}" style="flex:1;height:64px;background:#fff;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#0A0A0A">🍞</div><div class="pop" data-d="{{4:quatro}}" style="flex:1;height:64px;background:#fff;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#0A0A0A">🍞</div><div class="pop" data-d="{{4:quatro}}" style="flex:1;height:64px;background:#fff;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#0A0A0A">🍞</div><div class="pop" data-d="{{4:quatro}}" style="flex:1;height:64px;background:#fff;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#0A0A0A">🍞</div><div class="pop" data-d="{{4:dono}}" style="flex:1;height:64px;background:#FFD60A;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#0A0A0A">💰</div><div class="pop" data-d="{{4:dono}}" style="flex:1;height:64px;background:#FFD60A;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#0A0A0A">💰</div><div class="pop" data-d="{{4:dono}}" style="flex:1;height:64px;background:#FFD60A;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#0A0A0A">💰</div><div class="pop" data-d="{{4:dono}}" style="flex:1;height:64px;background:#FFD60A;border:2px solid #0A0A0A;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:#0A0A0A">💰</div></div>
+  <div class="row2">
+    <div class="pop card" data-d="{{4:salário}}" style="flex:1"><div class="labk">4 HORAS</div><div style="font-weight:800;font-size:18px">🍞 pagam o salário</div></div>
+    <div class="pop cardy" data-d="{{4:dono}}" style="flex:1"><div class="labk" style="color:#0A0A0A">4 HORAS</div><div style="font-weight:800;font-size:18px">💰 ficam com o dono</div></div>
+  </div>
+  <div class="pop shake big" data-d="{{4:Isso}}" style="align-self:flex-start;background:#FFD60A;color:#0A0A0A;font-size:40px;padding:6px 14px">= MAIS-VALIA</div>
+</div>
+
+<div class="scene" id="s5">
+  <div class="a h1" data-d="0" style="font-size:40px">A sociedade em <span style="background:#FFD60A;color:#0A0A0A;padding:0 8px">2 classes</span></div>
+  <div class="row2">
+    <div class="pop cardk" data-d="{{5:dono}}" style="flex:1;padding:18px;text-align:center"><div style="font-size:50px">🏭</div><div class="ab" style="font-size:24px">CAPITAL</div><div style="font-size:15px;font-weight:600;margin-top:4px">donos das máquinas e fábricas</div></div>
+    <div class="pop cardy" data-d="{{5:força}}" style="flex:1;padding:18px;text-align:center"><div style="font-size:50px">👷</div><div class="ab" style="font-size:24px">TRABALHO</div><div style="font-size:15px;font-weight:600;margin-top:4px">vendem a força de trabalho</div></div>
+  </div>
+  <div class="pop wig big" data-d="{{5:vender}}" style="align-self:center;font-size:44px;color:#FFD60A">capital × trabalho</div>
+</div>
+
+<div class="scene" id="s6">
+  <div class="a lab" data-d="0">ONDE VOCÊ VÊ ISSO HOJE</div>
+  <div style="display:flex;flex-direction:column;gap:10px">
+    <div class="pop card" data-d="{{6:jornada}}" style="flex-direction:row;align-items:center;gap:12px"><span style="font-size:34px">⏰</span><span style="font-weight:800;font-size:22px">jornada de trabalho</span></div>
+    <div class="pop card" data-d="{{6:mínimo}}" style="flex-direction:row;align-items:center;gap:12px"><span style="font-size:34px">💵</span><span style="font-weight:800;font-size:22px">salário mínimo</span></div>
+    <div class="pop card" data-d="{{6:trabalhistas}}" style="flex-direction:row;align-items:center;gap:12px"><span style="font-size:34px">📋</span><span style="font-weight:800;font-size:22px">direitos trabalhistas</span></div>
+  </div>
+  <div class="pop shake big" data-d="{{6:escala}}" style="align-self:flex-start;background:#FFD60A;color:#0A0A0A;font-size:48px;padding:6px 16px">fim da 6x1?</div>
+</div>
+
+<div class="scene" id="s7" style="justify-content:flex-start">
+  <div class="a cardk" data-d="0" style="padding:20px"><div class="lab">NAS ENTRELINHAS</div><div style="font-weight:800;font-size:24px;line-height:1.12">Uma ideia que divide até hoje.</div></div>
+  <div class="pop card" data-d="{{7:valor}}" style="flex-direction:row;align-items:center;gap:12px"><span style="font-size:30px">❌</span><span style="font-weight:800;font-size:18px">a maioria dos economistas não usa a teoria do valor de Marx</span></div>
+  <div class="pop card" data-d="{{7:demanda}}" style="flex-direction:row;align-items:center;gap:12px"><span style="font-size:30px">📈</span><span style="font-weight:800;font-size:18px">preço também depende de oferta e demanda</span></div>
+  <div class="pop card" data-d="{{7:planejamento}}" style="flex-direction:row;align-items:center;gap:12px"><span style="font-size:30px">⚠️</span><span style="font-weight:800;font-size:18px">planejamento central no séc. XX: crises e pouca liberdade</span></div>
+  <div class="pop cardy" data-d="{{7:direitos}}" style="flex-direction:row;align-items:center;gap:12px"><span style="font-size:30px">✅</span><span style="font-weight:800;font-size:18px">a crítica dele inspirou direitos trabalhistas</span></div>
+</div>
+
+<div class="scene" id="s8">
+  <div class="pop cardy" data-d="0.1" style="padding:24px;gap:12px"><div class="labk" style="color:#0A0A0A">PRÓXIMO EPISÓDIO · EP. 05</div><div class="ab" style="font-size:46px;line-height:.95">Alfred<br>Marshall</div><div class="txt" style="color:#0A0A0A">O preço de quase tudo</div></div>
+  <div class="a" data-d="{{8:oferta}}" style="border:3px solid #fff;padding:10px;display:flex;justify-content:center">
+    <svg width="300" height="150" viewBox="0 0 300 150"><path class="draw" data-d="{{8:oferta}}" data-dur="1" d="M20 140 L280 10" stroke="#FFD60A" stroke-width="7" fill="none"/><path class="draw" data-d="{{8:demanda}}" data-dur="1" d="M20 10 L280 140" stroke="#fff" stroke-width="7" fill="none"/><text x="230" y="30" fill="#FFD60A" font-size="16" font-weight="800">oferta</text><text x="200" y="140" fill="#fff" font-size="16" font-weight="800">demanda</text></svg>
+  </div>
+  <div class="a" data-d="{{8:Segue}}" style="border-top:3px solid #fff;padding-top:16px;display:flex;flex-direction:column;gap:6px"><div class="logo" style="font-size:30px">contexto<span>//</span>entrelinhas</div><div class="lab">SEGUE PRA NÃO PERDER</div></div>
+</div>
+
+<div class="foot">
+  <div class="bars" id="bars"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+  <div class="fl"><span>Mentes da Economia · EP. 04</span><span style="color:#FFD60A">Fonte: Marx, O Capital (1867)</span></div>
+</div>
+<script>
+let ST=[],DUR=[],WORDS=[],LEAD=0.25;
+const cl=x=>Math.min(Math.max(x,0),1), ease=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
+const fmt=(v,dec)=>{const s=Math.abs(v).toFixed(dec).split('.');s[0]=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.');return (v<0?'−':'')+s.join(',');};
+document.querySelectorAll('.gauge,.draw').forEach(p=>{const L=p.getTotalLength();p.dataset.len=L;p.style.strokeDasharray=L;p.style.strokeDashoffset=L;});
+function chunks(ws){const out=[];let cur=[];ws.forEach((w,i)=>{cur.push(i);if(cur.length>=4||/[.,:?!]$/.test(w[1])){out.push(cur);cur=[];}});if(cur.length)out.push(cur);return out;}
+let CH=[];
+function render(t){
+  let si=0;for(let i=0;i<ST.length;i++)if(t>=ST[i])si=i;const lt=t-ST[si];
+  document.querySelectorAll('.scene').forEach((s,i)=>s.style.display=i===si?'flex':'none');
+  document.querySelectorAll('#bars div').forEach((b,i)=>b.style.background=i<si?'#fff':(i===si?'#FFD60A':'rgba(255,255,255,.3)'));
+  const sc=document.getElementById('s'+si);
+  const ent=si===0?1:ease(lt/0.3), zoom=1+0.025*cl(lt/(DUR[si]+0.6));
+  sc.style.opacity=ent; sc.style.transform=`translateX(${(1-ent)*40}px) scale(${zoom})`;
+  const g=(e)=>parseFloat(e.dataset.d||0);
+  sc.querySelectorAll('.a').forEach(e=>{const p=ease((lt-g(e))/0.45);e.style.opacity=p;e.style.transform=`translateY(${(1-p)*24}px)`;});
+  sc.querySelectorAll('.pop').forEach(e=>{const x=(lt-g(e))/0.4;e.style.opacity=cl(x*2);let s=x<=0?0.3:back(x);let tr=`scale(${0.3+0.7*s})`;
+    if(e.classList.contains('shake')&&lt-g(e)>0.4&&lt-g(e)<1.0){tr+=` translateX(${Math.sin((lt-g(e))*60)*6*(1-(lt-g(e)-0.4)/0.6)}px)`;}
+    if(e.classList.contains('wig')&&lt>g(e)){tr+=` rotate(${Math.sin((lt-g(e))*6)*10}deg)`;}
+    if(e.classList.contains('pulse')&&lt>g(e)+0.4){tr+=` scale(${1+0.04*Math.sin((lt-g(e))*5)})`;}
+    if(e.style.transform.includes('rotate(-2deg)')||e.dataset.rot){}
+    e.style.transform=tr;});
+  sc.querySelectorAll('.bob').forEach(e=>{if(lt>g(e))e.style.transform=`translateY(${-Math.abs(Math.sin((lt-g(e))*4))*8}px)`;});
+  sc.querySelectorAll('.draw').forEach(p=>{const k=ease((lt-g(p))/parseFloat(p.dataset.dur||1.5));p.style.strokeDashoffset=p.dataset.len*(1-k);});
+  sc.querySelectorAll('.count').forEach(e=>{const p=ease((lt-g(e))/parseFloat(e.dataset.dur||1));const v=parseFloat(e.dataset.from)+(parseFloat(e.dataset.to)-parseFloat(e.dataset.from))*p;e.textContent=(e.dataset.pre||'')+fmt(v,parseInt(e.dataset.dec||0))+(e.dataset.suf||'');});
+  sc.querySelectorAll('.gauge').forEach(p=>{const k=ease((lt-g(p))/1.4)*parseFloat(p.dataset.pct);p.style.strokeDashoffset=p.dataset.len*(1-k);});
+  sc.querySelectorAll('.fall').forEach(e=>{const k=parseInt(e.dataset.k);const ap=ease((lt-g(e)-k*0.06)/0.35);const st=parseFloat(e.dataset.f)+k*0.2;const p=ease((lt-st)/0.3);e.style.opacity=ap;e.style.transform=`translateY(${(1-ap)*30}px) rotate(${p*72}deg)`;});
+  sc.querySelectorAll('.flow').forEach(e=>{if(lt<g(e)){e.style.opacity=0;return;}const ph=((lt-g(e))*0.6+parseFloat(e.dataset.ph))%1;e.style.opacity=ph<0.1?ph*10:(ph>0.9?(1-ph)*10:1);e.style.left=(110+ph*(400-220))+'px';e.style.left=`calc(${18+ph*55}% )`;});
+  sc.querySelectorAll('.lock').forEach(e=>{const p=ease((lt-g(e))/0.4);e.style.transform=`translateY(${-22*(1-p)}px)`;});
+}
+window.setup=(s,d,w)=>{ST=s;DUR=d;WORDS=w;render(0);};window.render=render;
+</script></body></html>
