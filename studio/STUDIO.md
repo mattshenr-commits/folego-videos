@@ -25,6 +25,7 @@ Tema: treino, nutrição e hábitos explicados com ciência. Público: 54% mulhe
    (Gere a narração antes com `VOICE=pt-BR-AntonioNeural python3 gen_tts.py lines_<slug>.json tts_<slug> +10%` — roda em segundo plano com nohup, leva 2–3 min.)
 5. Render final: `python3 pipeline.py <slug> template_<slug>.html lines_<slug>.json entrega/folego_<slug>.mp4` (refaz a narração; ~5–8 min; rodar com nohup em segundo plano e esperar). Conferir `ok_end: true`.
 6. Olhar uma grade de quadros do vídeo final (ffmpeg fps=1/6, tile) antes de mandar para aprovação.
+7. **Capa (obrigatória em todo vídeo):** `python3 cover.py entrega/folego_<slug>.mp4 <segundo com os personagens bem visíveis> "LINHA 1|LINHA 2|*DESTAQUE*" "SÉRIE #NN" entrega/capa_<slug>.jpg`. 1080×1920 JPEG; todo o conteúdo fica na faixa central 3:4 (y 240–1680), que é o recorte do grid do Instagram e do TikTok. Título em 2 linhas curtas + destaque na caixa coral (ex.: "PANTURRILHA|EM PÉ OU SENTADO?|*QUEM CRESCE?*"). Olhar a imagem antes de mandar.
 
 ## Legenda (padrão)
 Gancho em 1 linha + emoji → o estudo em 2–3 linhas → resultado em bullets → ressalva → "✅ Na prática" → pergunta para comentar → "📲 Manda pra quem…" → Fontes → 8–9 hashtags (#pordentrodotreino ou #desafio30dias, + tema, #treino #ciencia #fôlego). Série verde: CTA "💬 Comenta <PALAVRA> se você topa".
@@ -33,7 +34,7 @@ Título YouTube: gancho com a palavra de busca no começo + emoji + `#shorts` (m
 ## Publicação (só depois de o dono aprovar)
 1. Copiar o mp4 para `../reels/AAAA-MM-DD_<slug>.mp4`, commit e push na branch main do repositório `mattshenr-commits/folego-videos`.
 2. URL pública: `https://raw.githubusercontent.com/mattshenr-commits/folego-videos/main/reels/<arquivo>` (conferir HTTP 200).
-3. Instagram (Windsor `instagram_create_video_post`): conta `17841446796653210`, legenda completa, `share_to_feed: true`.
+3. Instagram (Windsor `instagram_create_video_post`): conta `17841446796653210`, legenda completa, `share_to_feed: true`, `cover_url` = URL raw da capa (copiar a capa para `../capas/AAAA-MM-DD_<slug>.jpg` no mesmo commit do vídeo).
 4. YouTube (Windsor `youtube_upload_video`): conta `213241`, `privacy_status: public`, `made_for_kids: false`, `category_id: "26"`, título com #shorts, descrição = legenda + #shorts, tags do tema.
-5. TikTok: o dono posta à mão — mandar o mp4 e a legenda prontos.
+5. TikTok: o dono posta à mão — mandar o mp4, a capa e a legenda prontos. YouTube Shorts não aceita capa pela API: lembrar o dono de escolher a capa no app do YouTube, se quiser.
 6. Marcar a pauta como "postado" em `../pautas.md` com a data e os links, e fazer commit.
