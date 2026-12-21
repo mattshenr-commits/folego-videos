@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>corpo01</title>
+<style>
+  @font-face{font-family:'Fraunces';src:url('fonts/fraunces-latin-wght-normal.woff2') format('woff2');font-weight:100 900}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:#2F5D50;font-family:'DM Sans',sans-serif}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+  #world{position:absolute;inset:0;transform-origin:540px 1100px}
+  .wall{position:absolute;left:0;right:0;top:0;height:1240px;background:linear-gradient(90deg,#2F5D50 0 72%,#366A5B 72% 100%)}
+  .floor{position:absolute;left:0;right:0;top:1240px;bottom:0;background:#264E43}
+  .base{position:absolute;left:0;right:0;top:1232px;height:14px;background:#1F4238}
+  #char{position:absolute;left:0;top:0}
+  #top{position:absolute;left:40px;top:60px;display:flex;align-items:center;gap:14px}
+  #top .lg{font-family:'Fraunces',serif;font-weight:800;font-size:34px;color:#FBF6EE;display:flex;align-items:center;gap:10px}
+  #top .bd{background:#E0A93B;color:#2B2118;font-weight:800;font-size:24px;padding:8px 18px;border-radius:999px;letter-spacing:.5px}
+  #chips{position:absolute;left:0;right:0;top:200px;display:flex;flex-direction:column;align-items:center;gap:18px}
+  .chip{display:none;padding:14px 32px;border-radius:999px;font-weight:800;font-size:42px;white-space:nowrap;box-shadow:0 6px 0 #0004;color:#FBF6EE}
+  .chip.big{font-size:86px;padding:16px 54px;border-radius:30px;font-family:'Fraunces',serif}
+  .ctr{display:none;background:#FBF6EE;color:#2B2118;border-radius:28px;padding:10px 40px 12px;text-align:center;box-shadow:0 6px 0 #0004}
+  .ctr .n{font-family:'Fraunces',serif;font-weight:800;font-size:84px;color:#C8553D;line-height:1}
+  .ctr .n small{font-size:40px;color:#2B2118;opacity:.6}
+  .ctr .l{font-weight:800;font-size:22px;letter-spacing:1px;opacity:.7}
+  #sub{position:absolute;left:0;right:0;top:1440px;display:flex;justify-content:center}
+  #sub span{background:#FBF6EE;color:#2B2118;font-weight:800;font-size:78px;padding:10px 40px 14px;border-radius:26px;box-shadow:0 8px 0 #0004}
+  #sub span.k{color:#C8553D}
+  #handle{position:absolute;right:46px;top:1560px;color:#FBF6EE;opacity:.55;font-weight:700;font-size:26px}
+  .note{position:absolute;display:none;background:#2B2118;color:#FBF6EE;font-weight:700;font-size:30px;padding:10px 22px;border-radius:999px}
+</style></head><body>
+<div id="stage">
+  <div id="world"><div class="wall"></div><div class="floor"></div><div class="base"></div>
+    <svg id="char" width="1080" height="1920" viewBox="0 0 1080 1920"></svg></div>
+  <div id="top"><div class="lg"><svg width="52" height="52" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#C8553D"/><path d="M14 26 h24 a7 7 0 1 0 -7 -7" fill="none" stroke="#F3E9DA" stroke-width="4.5" stroke-linecap="round"/><path d="M14 35 h30 a7 7 0 1 1 -7 7" fill="none" stroke="#F3E9DA" stroke-width="4.5" stroke-linecap="round"/><path d="M14 44 h12" fill="none" stroke="#F3E9DA" stroke-width="4.5" stroke-linecap="round"/></svg>fôlego</div>
+    <div class="bd">O QUE ACONTECE COM SEU CORPO · #01</div></div>
+  <div id="chips"></div>
+  <div id="sub"></div>
+  <div id="handle">@folego</div>
+</div>
+<script src="casal.js"></script>
+<script>
+const G='#3E8E5A',R='#D64545',INK='#2B2118',Y='#E0A93B',C='#C8553D',B='#3D6FB6',PU='#7A55B8',OR='#E07B2E',P='#FBF6EE';
+const FLOOR=1232;
+// ---------- elevação de pernas (lateral, deitado, cabeça à esquerda) ----------
+function legRaise(who,th,o){
+  o=o||{}; const sc=o.s||1.36, ox=o.x===undefined?28:o.x, oy=o.y||0;
+  const r=th*Math.PI/180, lift=o.arch?Math.max(0,(32-th)/32)*30:0;
+  const hip=[520,FLOOR-52-lift], sh=[290,FLOOR-50-lift*.35], head=[200,FLOOR-70];
+  const k1=[hip[0]+190*Math.cos(r),hip[1]-190*Math.sin(r)], f1=[hip[0]+372*Math.cos(r),hip[1]-372*Math.sin(r)];
+  const r2=r+.04, k2=[hip[0]+190*Math.cos(r2),hip[1]-190*Math.sin(r2)], f2=[hip[0]+372*Math.cos(r2),hip[1]-372*Math.sin(r2)];
+  const J={hip,sh,head,kn1:k1,ft1:f1,kn2:k2,ft2:f2,el1:[410,FLOOR-24],hd1:[515,FLOOR-24],el2:[400,FLOOR-30],hd2:[505,FLOOR-30]};
+  let s=`<g transform="translate(${540+ox} ${FLOOR+oy}) scale(${sc}) translate(-540 ${-FLOOR})">`;
+  s+=`<rect x="120" y="${FLOOR-6}" width="760" height="18" rx="9" fill="#1A3A31"/><rect x="120" y="${FLOOR-6}" width="760" height="6" rx="3" fill="#E0A93B" opacity=".55"/>`;
+  s+=sidePerson(who,J,{hrot:90,face:-1,mood:o.mood,glow:o.glow===false?null:[430,FLOOR-80,110,70],fa1:-th,fa2:-th});
+  if(o.arch&&lift>4) s+=`<ellipse cx="420" cy="${FLOOR-18}" rx="70" ry="${10+lift*.6}" fill="none" stroke="${R}" stroke-width="8"/><path d="M420 ${FLOOR-10} v-${30+lift}" stroke="${R}" stroke-width="8" stroke-linecap="round"/><path d="M406 ${FLOOR-28-lift} l14 -16 l14 16" fill="none" stroke="${R}" stroke-width="8" stroke-linecap="round"/>`;
+  if(o.flat) s+=`<path d="M300 ${FLOOR+4} H560" stroke="#7BD389" stroke-width="8" stroke-dasharray="16 12" stroke-linecap="round"/>`;
+  if(o.deg&&th>78) s+=`<path d="M${hip[0]+90} ${hip[1]} A90 90 0 0 0 ${hip[0]+90*Math.cos(r)} ${hip[1]-90*Math.sin(r)}" fill="none" stroke="${Y}" stroke-width="7"/><g transform="translate(${hip[0]+70} ${hip[1]-120})"><rect x="0" y="0" width="110" height="64" rx="14" fill="${Y}" stroke="${INK}" stroke-width="5"/><text x="55" y="46" text-anchor="middle" font-family="Fraunces" font-weight="800" font-size="38" fill="${INK}">90°</text></g>`;
+  if(o.nofoot&&th<14) s+=`<path d="M${f1[0]+20} ${f1[1]+20} V${FLOOR}" stroke="#7BD389" stroke-width="6" stroke-dasharray="10 8"/>`;
+  if(o.fire){const fl=1+.12*Math.sin(o.t*18); s+=`<text x="400" y="${FLOOR-150}" font-size="${90*fl}" text-anchor="middle">🔥</text><text x="470" y="${FLOOR-170}" font-size="${70/fl}" text-anchor="middle">🔥</text>`;}
+  return s+'</g>';
+}
+// ciclos: normal (sobe/desce), lento (desce em 3s), hold (segura embaixo)
+const cyc={
+  n:(t,P)=>5+85*(0.5-0.5*Math.cos(2*Math.PI*t/P)),
+  slow:(t)=>{const P=4.2,u=((t%P)+P)%P; return u<1.1? 6+84*(0.5-0.5*Math.cos(Math.PI*u/1.1)) : 90-84*((u-1.1)/3.1);},
+  hold:(t)=>{const P=3.2,u=((t%P)+P)%P; return u<1? 8+82*(0.5-0.5*Math.cos(Math.PI*u)) : u<2? 90-82*(0.5-0.5*Math.cos(Math.PI*(u-1))) : 8+Math.sin(u*60)*1.5;},
+};
+function front(who,x,y,s,o){return `<g transform="translate(${x} ${y}) scale(${s})">${frontPerson(who,o)}</g>`}
+function belly(x,y,s){return `<ellipse cx="${x}" cy="${y}" rx="${95*s}" ry="${55*s}" fill="none" stroke="${R}" stroke-width="7" stroke-dasharray="16 12"/>`}
+const DEF=CASAL_DEFS;
+
+// ---------- cenas ----------
+// chips: [ancora(palavra ou segundos), texto, cor fundo, cor texto?, classe?]
+const S=[
+ {hl:['barriga','elevação','pernas','30'], chips:[[-1,'🤔 O QUE ACONTECE?',INK],['elevação','🦵 ELEVAÇÃO DE PERNAS',C],['30','📅 30 DIAS',B]],
+  draw:t=>legRaise('ela',cyc.n(t+.9,1.9),{t})},
+ {hl:['pochetinha','umbigo','região'], chips:[[0,'👀 SABE AQUELA…',INK],['pochetinha','⭕ POCHETINHA',C],['exercício','🎯 ESSE EXERCÍCIO AJUDA',G]],
+  draw:t=>front('ela',540,FLOOR,1.2,{arms:'chin',glow:'abs',t})+`<g transform="translate(540 ${FLOOR}) scale(1.2)">${belly(0,-305,1)}</g>`},
+ {hl:['erro','todo'], chips:[[0,'✋ MAS ANTES…',INK],['erro','❌ O ERRO DE QUASE TODO MUNDO',R]],
+  draw:t=>front('ele',540,FLOOR,1.2,{arms:'hips',t})},
+ {hl:['lombar','coluna','barriga'], chips:[[0,'❌ ERRADO',R],['lombar','⚠️ LOMBAR SAI DO CHÃO',INK],['barriga','🚫 NÃO É A BARRIGA',INK]],
+  draw:t=>legRaise('ele',cyc.n(t,1.9),{arch:true,glow:false,mood:'strain'})},
+ {hl:['certo','bumbum','grudada','90','devagar','chão'], chips:[[0,'✅ CERTO',G],['bumbum','🙌 MÃOS EMBAIXO DO BUMBUM',B],['grudada','🟢 LOMBAR GRUDADA NO CHÃO',G],['esticadas','🦵 PERNAS ESTICADAS',OR],['devagar','🐢 DESCE BEM DEVAGAR',B],['encostar','👟 SEM ENCOSTAR O PÉ',G]],
+  draw:t=>legRaise('ela',cyc.slow(t),{flat:true,deg:true,nofoot:true})},
+ {hl:['8','pouco','queimar'], chips:[[0,'1️⃣ SEMANA 1',OR],[{ctr:8,lbl:'3 SÉRIES DE 8'}],['pouco','😅 PARECE POUCO…',INK],['queimar','🔥 BARRIGA QUEIMANDO',R]],
+  draw:(t,w)=>legRaise('ele',cyc.n(t,1.3),{fire:w.at('queimar')<t,t})},
+ {hl:['12','3','segundos'], chips:[[0,'2️⃣ SEMANA 2',B],[{ctr:12,lbl:'3 SÉRIES DE 12'}],['descendo','🐢 DESCE EM 3 SEGUNDOS',G]],
+  draw:t=>legRaise('ela',cyc.slow(t))},
+ {hl:['15','segurando'], chips:[[0,'3️⃣ SEMANA 3',PU],[{ctr:15,lbl:'15 REPETIÇÕES'}],['segurando','😵 SEGURA LÁ EMBAIXO',R]],
+  draw:t=>legRaise('ele',cyc.hold(t),{mood:'strain'})},
+ {hl:['maioria','desiste'], chips:[[0,'⚠️ A MAIORIA DESISTE AQUI',R]],
+  draw:t=>front('ela',330,FLOOR,1.12,{arms:'down',mood:'strain',t})+front('ele',760,FLOOR,1.12,{arms:'down',mood:'strain',t:t+1})+[0,1,2,3].map(k=>{const u=((t*1.2+k*.25)%1);return `<text x="${[260,420,690,850][k]}" y="${640+u*160}" font-size="54" opacity="${1-u}">💦</text>`}).join('')},
+ {hl:['20','descansar'], chips:[[0,'4️⃣ SEMANA 4',G],[{ctr:20,lbl:'20 REPETIÇÕES'}],['descansar','⚡ SEM DESCANSAR',Y,INK]],
+  draw:t=>legRaise('ele',cyc.n(t+.3,1.1),{s:1.0,x:-30,y:-170,glow:false})+legRaise('ela',cyc.n(t,1.1),{s:1.25,x:30,y:0})},
+ {hl:['forte','postura','calça'], chips:[[0,'📅 EM 30 DIAS',OR],['forte','💪 ABDÔMEN MAIS FORTE',G],['postura','🧍 POSTURA MELHORA',B],['calça','👖 A CALÇA FECHA MAIS FÁCIL',C]],
+  note:['calça','+ alimentação = pochete some 🍽️'],
+  draw:t=>front('ela',330,FLOOR,1.05,{arms:'hips',glow:'abs',t})+front('ele',760,FLOOR,1.05,{arms:'hips',t:t+1})},
+ {hl:['academia','peso','casa'], chips:[['academia','❌ ACADEMIA   ❌ PESO',INK],['peso','R$ 0',G,P,'big'],['casa','🏠 DO CHÃO DA SUA CASA',OR]],
+  draw:t=>front('ele',540,FLOOR,1.1,{arms:'flex',t})},
+ {hl:['salva','pochete','fôlego'], chips:[[0,'📌 SALVA ESSE VÍDEO',PU],['comenta','💬 COMENTA',B],['pochete','POCHETE',P,C,'big'],['segue','➕ SEGUE O FÔLEGO',C]],
+  draw:(t,w)=>front('ela',540,FLOOR,1.05,{arms:'up',t})+`<g transform="translate(540 ${FLOOR+120})"><rect x="-150" y="-50" width="300" height="90" rx="22" fill="${w.at('segue')<t?INK:C}"/><text x="0" y="12" text-anchor="middle" font-family="DM Sans" font-weight="800" font-size="40" fill="${P}">${w.at('segue')<t?'Seguindo ✓':'Seguir'}</text></g>`},
+];
+
+// ---------- montagem ----------
+function wordsOf(i){return (window.WORDS||[])[i]||[]}
+function at(i,key){ // instante (s, relativo à cena) de uma âncora
+  if(typeof key==='number') return key;
+  const W=wordsOf(i), L=window.LEAD||0; const k=W.findIndex(w=>w.w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'').startsWith(key));
+  return k<0?0:L+W[k].s;
+}
+function build(i){
+  const box=document.getElementById('chips'); box.innerHTML='';
+  S[i].chips.forEach(c=>{
+    let el;
+    if(typeof c[0]==='object'){el=document.createElement('div');el.className='ctr';el.innerHTML=`<div class="n"><span>1</span> <small>/${c[0].ctr}</small></div><div class="l">${c[0].lbl}</div>`;el.dataset.ctr=c[0].ctr;el.dataset.a=0;}
+    else{el=document.createElement('div');el.className='chip'+(c[4]?' '+c[4]:'');el.textContent=c[1];el.style.background=c[2];if(c[3])el.style.color=c[3];el.dataset.a=at(i,c[0]);}
+    box.appendChild(el);
+  });
+  if(S[i].note){const n=document.createElement('div');n.className='note';n.id='note';n.textContent=S[i].note[1];n.style.left='50%';n.style.top='1330px';n.style.transform='translateX(-50%)';n.dataset.a=at(i,S[i].note[0])+.6;box.appendChild(n);}
+}
+function popv(u){if(u<0)return null;if(u>=.35)return 1;const x=u/.35;return x<.6?.3+.78*(x/.6):1.08-.08*((x-.6)/.4);}
+window.DURS=null; let built=-1, bw=null;
+window.seek=function(i,t){
+  if(built!==i||bw!==window.WORDS){build(i);built=i;bw=window.WORDS;}
+  const dur=(window.DURS&&window.DURS[i])||6;
+  document.getElementById('world').style.transform=`scale(${1+0.035*Math.min(1,t/dur)})`;
+  const w={at:k=>at(i,k)};
+  document.getElementById('char').innerHTML=DEF+S[i].draw(t,w);
+  document.querySelectorAll('#chips>*').forEach(el=>{
+    const a=+el.dataset.a, v=popv(t-a);
+    if(v===null){el.style.display='none';return;}
+    el.style.display=el.id==='note'?'block':(el.className.startsWith('ctr')?'block':'inline-block');
+    if(el.id==='note'){el.style.transform=`translateX(-50%) scale(${v})`;}else el.style.transform=`scale(${v})`;
+    if(el.dataset.ctr){const n=+el.dataset.ctr, t0=.2, t1=dur-.7; const c=Math.max(1,Math.min(n,1+Math.floor((t-t0)/(t1-t0)*n))); el.querySelector('span').textContent=c;}
+  });
+  const W=wordsOf(i), tr=t-(window.LEAD||0), sub=document.getElementById('sub');
+  let cur=null; W.forEach(x=>{if(tr>=x.s-0.03)cur=x;});
+  if(!cur||tr>cur.e+0.6){sub.innerHTML='';}else{
+    const raw=cur.w.replace(/[.,!?…:;]/g,''); const low=raw.toLowerCase();
+    const k=(S[i].hl||[]).some(h=>low.startsWith(h));
+    sub.innerHTML=`<span class="${k?'k':''}">${raw.charAt(0).toUpperCase()+raw.slice(1)}</span>`;
+  }
+};
+window.lastEnd=function(i){return 0};
+window.events=function(i){ // sons: chips e contadores
+  build(i); built=i; const dur=(window.DURS&&window.DURS[i])||6; const ev=[];
+  document.querySelectorAll('#chips>*').forEach(el=>{ev.push(['pop',+el.dataset.a]);
+    if(el.dataset.ctr){const n=+el.dataset.ctr,t0=.2,t1=dur-.7;for(let c=2;c<=n;c++)ev.push(['tick',t0+(c-1)/n*(t1-t0)]);}});
+  return ev;
+};
+seek(0,0);
+</script></body></html>

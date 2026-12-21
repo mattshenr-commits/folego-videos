@@ -1,0 +1,8 @@
+studio/tts_*/
+studio/parts/
+studio/entrega/
+studio/*.wav
+studio/video_only.mp4
+studio/list.txt
+studio/timing.json
+studio/still_*.png

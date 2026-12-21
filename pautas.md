@@ -1,0 +1,49 @@
+# Fôlego · fila de pautas
+
+Status: `fila` → `pronto` (gerado, aguardando aprovação) → `postado`.
+Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, qui, sáb, dom) ou Erros comuns (ter, sex).
+
+## Série verde — "O que acontece com seu corpo se você fizer X todo dia por 30 dias?"
+| # | Pauta | Status |
+|---|---|---|
+| 05 | Agachamento livre (sem peso) | fila |
+| 06 | Afundo / passada | fila |
+| 07 | Polichinelo | fila |
+| 08 | Abdominal bicicleta | fila |
+| 09 | Flexão na parede (iniciante) | fila |
+| 10 | Perdigueiro (lombar) | fila |
+| 11 | Subir escada 10 min | fila |
+| 12 | Caminhada de 30 min | fila |
+| 13 | Prancha lateral | fila |
+| 14 | Superman | fila |
+| 15 | Alongamento de 10 min | fila |
+| 16 | Elevação de panturrilha | fila |
+
+## Por dentro do treino — um estudo, quem ganha?
+| # | Pauta | Status |
+|---|---|---|
+| 05 | Treinar até a falha ou parar antes? | fila |
+| 06 | Puxada aberta ou fechada: qual cresce mais as costas? | fila |
+| 07 | Máquina ou peso livre? | fila |
+| 08 | Proteína antes ou depois do treino? | fila |
+| 09 | Creatina funciona em quem não treina? | fila |
+| 10 | Rosca com amplitude completa ou parcial alongada? | fila |
+| 11 | Treino em jejum queima mais gordura? | fila |
+| 12 | Treinar cada músculo 1x ou 2x por semana? | fila |
+| 13 | Música no treino aumenta a força? | fila |
+| 14 | Dormir pouco atrapalha o ganho de músculo? | fila |
+
+## Erros comuns
+| # | Pauta | Status |
+|---|---|---|
+| 01 | "Perdeu 1 kg no treino? Era água" (versão 2) | fila |
+| 02 | Abdominal com o pescoço puxado | fila |
+| 03 | Agachamento com o calcanhar subindo | fila |
+| 04 | Beber só quando dá sede no treino longo | fila |
+| 05 | Alongar parado antes de correr | fila |
+| 06 | Treinar sempre a mesma carga | fila |
+
+## Postados
+| Data | Vídeo | Links |
+|---|---|---|
+| 2026-12-21 | Por dentro do treino #04 · Panturrilha em pé ou sentado | IG 18113212181459000 · YT 3AoMlpSWdOM |
