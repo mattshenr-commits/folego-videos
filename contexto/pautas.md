@@ -8,8 +8,8 @@ Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a p
 ## Calendário
 | Data | Hora | Tipo | Pauta | Base | Status |
 |---|---|---|---|---|---|
-| 2026-12-22 | 12:00 | Recorte | Marx: "Você trabalha 8h. Quantas pagam o seu salário?" | serie_ep04_marx | fila |
-| 2026-12-22 | 19:00 | Vila Entrelinhas | Dívida parte 2: "Quem é a Raposa? Pode ser você" (quem empresta ao governo: bancos, fundos, previdência, estrangeiros e quem compra Tesouro Direto) | vila_divida1 | fila |
+| 2026-12-22 | 12:00 | Recorte | Marx: "Você trabalha 8h. Quantas pagam o seu salário?" | serie_ep04_marx | pronto |
+| 2026-12-22 | 19:00 | Vila Entrelinhas | Dívida parte 2: "Quem é a Raposa? Pode ser você" (quem empresta ao governo: bancos, fundos, previdência, estrangeiros e quem compra Tesouro Direto) | vila_divida1 | pronto |
 | 2026-12-23 | 12:00 | Seu bolso | "A ceia de Natal ficou mais cara? O tomate subiu 172%" | branco_salario | fila |
 | 2026-12-23 | 19:00 | Polêmico | Escala 5x2 começou: bom ou ruim? Os dois lados | branco_maioridade | fila |
 | 2026-12-24 | 12:00 | Recorte | Buffett: "O maior investidor do mundo morreu. 5 lições" | branco_salario (novo layout, sem foto) | fila |
