@@ -36,7 +36,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 ## Erros comuns
 | # | Pauta | Status |
 |---|---|---|
-| 01 | "Perdeu 1 kg no treino? Era água" (versão 2) | pronto (2026-12-22) |
+| 01 | "Perdeu 1 kg no treino? Era água" (versão 2) | postado (2026-12-22, só Instagram; YouTube pendente) |
 | 02 | Abdominal com o pescoço puxado | fila |
 | 03 | Agachamento com o calcanhar subindo | fila |
 | 04 | Beber só quando dá sede no treino longo | fila |
@@ -48,3 +48,4 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 |---|---|---|
 | 2026-12-21 | Por dentro do treino #04 · Panturrilha em pé ou sentado | IG 18113212181459000 · YT 3AoMlpSWdOM |
 | 2026-12-22 | Série verde #05 · Agachamento 30 dias | IG 17936675835167653 · YT Acexo2bJ6FY |
+| 2026-12-22 | Erros comuns #01 · Perdeu 1 kg no treino? Era água | IG 18147639511522557 · YT pendente (limite diário de upload da Windsor) |
