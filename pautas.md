@@ -6,7 +6,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 ## Série verde — "O que acontece com seu corpo se você fizer X todo dia por 30 dias?"
 | # | Pauta | Status |
 |---|---|---|
-| 05 | Agachamento livre (sem peso) | pronto (2026-12-22) |
+| 05 | Agachamento livre (sem peso) | postado (2026-12-22) |
 | 06 | Afundo / passada | fila |
 | 07 | Polichinelo | fila |
 | 08 | Abdominal bicicleta | fila |
@@ -47,3 +47,4 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | Data | Vídeo | Links |
 |---|---|---|
 | 2026-12-21 | Por dentro do treino #04 · Panturrilha em pé ou sentado | IG 18113212181459000 · YT 3AoMlpSWdOM |
+| 2026-12-22 | Série verde #05 · Agachamento 30 dias | IG 17936675835167653 · YT Acexo2bJ6FY |
