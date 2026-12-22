@@ -6,7 +6,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 ## Série verde — "O que acontece com seu corpo se você fizer X todo dia por 30 dias?"
 | # | Pauta | Status |
 |---|---|---|
-| 05 | Agachamento livre (sem peso) | fila |
+| 05 | Agachamento livre (sem peso) | pronto (2026-12-22) |
 | 06 | Afundo / passada | fila |
 | 07 | Polichinelo | fila |
 | 08 | Abdominal bicicleta | fila |
@@ -36,7 +36,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 ## Erros comuns
 | # | Pauta | Status |
 |---|---|---|
-| 01 | "Perdeu 1 kg no treino? Era água" (versão 2) | fila |
+| 01 | "Perdeu 1 kg no treino? Era água" (versão 2) | pronto (2026-12-22) |
 | 02 | Abdominal com o pescoço puxado | fila |
 | 03 | Agachamento com o calcanhar subindo | fila |
 | 04 | Beber só quando dá sede no treino longo | fila |
