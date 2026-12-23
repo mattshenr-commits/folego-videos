@@ -52,3 +52,4 @@ Comentário fixado (o dono fixa): a mesma pergunta binária.
 4. YouTube (Windsor `youtube_upload_video`): conta `242080`, `privacy_status: public`, `made_for_kids: false`, `category_id: "25"` (Notícias e política), título com #shorts, descrição + #shorts.
 5. TikTok: o dono posta à mão — mandar mp4, capa e legenda curta prontos.
 6. Marcar a pauta como `postado` em `pautas.md` (data e ids) e mudar o Status para "Postado" na aba Calendário da planilha do plano. Commit.
+7. Depois de cada publicação, mandar de novo ao dono (sempre, mesmo sem falha): o mp4 e a capa (SendUserFile) e, num bloco pronto para copiar, título e descrição do YouTube, legenda curta do TikTok e comentário fixado, com os ids/links publicados e o que falhou.
