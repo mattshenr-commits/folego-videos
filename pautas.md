@@ -7,7 +7,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | # | Pauta | Status |
 |---|---|---|
 | 05 | Agachamento livre (sem peso) | postado (2026-12-22) |
-| 06 | Afundo / passada | pronto (2026-12-23, aguardando aprovação) |
+| 06 | Afundo / passada | postado (2026-12-23) |
 | 07 | Polichinelo | fila |
 | 08 | Abdominal bicicleta | fila |
 | 09 | Flexão na parede (iniciante) | fila |
@@ -49,3 +49,4 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 2026-12-21 | Por dentro do treino #04 · Panturrilha em pé ou sentado | IG 18113212181459000 · YT 3AoMlpSWdOM |
 | 2026-12-22 | Série verde #05 · Agachamento 30 dias | IG 17936675835167653 · YT Acexo2bJ6FY |
 | 2026-12-22 | Erros comuns #01 · Perdeu 1 kg no treino? Era água | IG 18147639511522557 · YT pendente (limite diário de upload da Windsor) |
+| 2026-12-23 | Série verde #06 · Afundo 30 dias | IG 17959456752341204 · YT fEgXvyu3wMU |
