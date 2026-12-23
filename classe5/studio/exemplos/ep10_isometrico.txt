@@ -1,0 +1,18 @@
+Esse desenho está fora de escala. E é de propósito.
+É um isométrico de tubulação, o desenho que vai para a fábrica e para a montagem. E no final, eu te conto por que existe a solda de campo, e como ela decide o tamanho de cada peça.
+O isométrico mostra uma linha inteira, do início ao fim, em três dimensões, numa única folha. Hoje, ele sai direto do modelo 3D.
+Primeiro, os eixos. Norte e leste são desenhados a trinta graus da horizontal, e a vertical continua vertical. A seta do norte, no canto, orienta tudo.
+Por isso ele não precisa de escala: o que vale são as cotas. Um trecho de dez metros e um de meio metro podem ter quase o mesmo tamanho no papel.
+As cotas mostram os comprimentos entre os pontos, e as elevações dizem a altura de cada trecho. As coordenadas amarram a linha à planta.
+Quando a linha sai dos três eixos principais, aparece uma hachura em triângulo: ela mostra em que plano está aquele desvio.
+Depois, os componentes: curvas, tês, reduções, flanges e válvulas, cada um com o seu símbolo, e a seta indicando o sentido do fluxo.
+As soldas também aparecem. E a linha é dividida em spools: as peças que a fábrica monta e numera, para depois levar ao campo.
+No canto, a lista de material: cada tubo, conexão e válvula, com a quantidade e o código da classe de tubulação. É dali que sai o levantamento de compra.
+E no carimbo: o número da linha, a classe, a pressão e a temperatura de projeto, a pressão de teste, o isolamento e a pintura.
+Se a linha não cabe numa folha, uma indicação de continuação aponta o próximo isométrico.
+Agora, o que eu prometi. Na fábrica, os spools são feitos com precisão. Mas no campo, nada fica exatamente na cota do desenho.
+Por isso, o projeto prevê soldas de campo: pontos onde o tubo vai com um comprimento extra, que é cortado e ajustado na montagem.
+E o tamanho do spool também depende do transporte: ele precisa caber no caminhão, e passar pelos acessos da obra.
+Resumindo: eixos e norte, cotas e elevações, componentes, soldas e spools, lista de material e carimbo.
+Você já montou um spool que não encaixou no campo? Comenta aí. E salva este vídeo, para consultar depois.
+No próximo vídeo: por que processos vem antes de todas as outras disciplinas.

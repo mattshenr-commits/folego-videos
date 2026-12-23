@@ -1,0 +1,42 @@
+{
+ "ep": 6,
+ "video": "reels/classe5_ep06.mp4",
+ "cenas": [
+  6.77,
+  9.24,
+  9.1,
+  11.52,
+  11.55,
+  12.75,
+  9.2,
+  13.28,
+  8.04,
+  12.44,
+  12.46,
+  11.09,
+  13.06,
+  6.77,
+  8.0,
+  8.26,
+  6.69
+ ],
+ "falas": [
+  "Se o sinal de um instrumento cai para zero, a planta precisa saber: o tanque esvaziou, ou o cabo rompeu?",
+  "A resposta é um detalhe que todo engenheiro deveria conhecer. E no final, eu te conto por que um medidor de vazão erra só por estar no lugar errado.",
+  "Instrumentação é a disciplina que dá sentidos à planta: medir pressão, vazão, nível e temperatura, e transformar isso em sinal.",
+  "Toda medição segue uma cadeia: o elemento primário sente, o transmissor converte em sinal, o sistema de controle decide, e o elemento final, normalmente uma válvula, age.",
+  "Agora, o detalhe do começo. O sinal analógico mais comum vai de quatro a vinte miliampères. Quatro é zero por cento da faixa. Vinte é cem por cento.",
+  "Se o sinal cai para zero, não é tanque vazio: é falha, como um cabo rompido. Esse zero vivo permite o diagnóstico. E por cima dele, o protocolo HART envia dados digitais.",
+  "Cada variável tem os seus princípios de medição. Pressão: transmissores com célula de pressão, e manômetros para leitura local.",
+  "Vazão: a placa de orifício, que cria uma queda de pressão. O medidor magnético, para líquidos condutivos. E o Coriolis, que mede a vazão em massa direto, com alta precisão.",
+  "Nível: por pressão diferencial, que mede a coluna de líquido, ou por radar, que mede o tempo do sinal até a superfície.",
+  "Temperatura: o termopar, que gera uma tensão na junção de dois metais, e o P T cem, uma resistência de platina. Os dois, normalmente, dentro de um poço termométrico.",
+  "E a faixa importa. Grande demais, você perde resolução. Pequena demais, o instrumento satura justo quando a planta mais precisa. Por isso, os dados vêm de processos.",
+  "Os entregáveis da instrumentação: a lista de instrumentos, as folhas de dados, os diagramas de malha, os típicos de montagem, e o dimensionamento das válvulas de controle.",
+  "Agora, o erro que eu prometi. Medidores como a placa de orifício precisam de trechos retos antes e depois. Uma curva ou uma válvula logo antes deforma o escoamento, e a leitura erra.",
+  "A instrumentação depende da tubulação para medir certo, e essa interface precisa ser combinada cedo.",
+  "Resumindo: cadeia de medição, sinal de quatro a vinte, princípio certo, faixa certa e instalação certa.",
+  "Na sua planta, qual medidor de vazão mais dá problema? Comenta aí. E salva este vídeo, para consultar depois.",
+  "No próximo vídeo: automação, o cérebro que decide o que fazer com cada sinal."
+ ]
+}

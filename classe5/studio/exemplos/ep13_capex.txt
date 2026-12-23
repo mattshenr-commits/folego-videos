@@ -1,0 +1,18 @@
+A bomba mais barata da cotação pode custar um milhão de reais a mais.
+Parece exagero, mas é conta simples. E no final, eu te mostro quando o mais barato é, sim, a escolha certa.
+Todo projeto tem dois custos. O primeiro é o capex: o investimento para construir a planta.
+Entram aí a engenharia, os equipamentos, os materiais, a construção, o gerenciamento, e a contingência.
+O segundo é o opex: o custo para operar a planta, todos os anos. Energia, matérias-primas, pessoal, manutenção e insumos.
+O capex é pago uma vez. O opex é pago todos os anos, por vinte, trinta anos.
+Vamos ao exemplo. Duas bombas para o mesmo serviço. A bomba A custa oitenta mil reais, e tem rendimento de sessenta e cinco por cento.
+A bomba B custa cento e dez mil, e tem rendimento de setenta e oito por cento. Trinta mil a mais na compra.
+Para entregar a mesma energia ao fluido, a bomba A puxa quase treze quilowatts a mais da rede.
+Operando oito mil horas por ano, com energia a sessenta centavos o quilowatt-hora, são mais de sessenta mil reais por ano na conta de luz.
+Ou seja: a diferença de preço se paga em seis meses. Em vinte anos, são mais de um milhão de reais.
+Por isso, no Féu dois, as alternativas não são comparadas só pelo preço de compra. São comparadas pelo custo do ciclo de vida: o capex, mais o opex ao longo de toda a vida da planta, trazido a valor presente.
+E isso vale para muito mais do que bombas. Um diâmetro de linha maior perde menos carga. Um isolamento melhor perde menos calor. Um material mais nobre dura mais, sem trocar.
+Mas o mais caro também não vence sempre. Cada real a mais no capex precisa se pagar no opex.
+Agora, o que eu prometi. O mais barato vence quando o equipamento opera pouco, quando a planta tem vida curta, ou quando o capital disponível é o limite do projeto.
+Resumindo: capex é construir, opex é operar. Compare as alternativas pelo ciclo de vida, faça a conta da energia, e só escolha o barato quando a conta mostrar que ele vence.
+Na sua empresa, a decisão de compra olha o ciclo de vida, ou só o menor preço? Comenta aí. E salva este vídeo para consultar depois.
+No próximo vídeo: a disciplina de mecânica, que transforma folhas de dados em equipamentos que podem ser comprados.

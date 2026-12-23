@@ -1,0 +1,42 @@
+{
+ "ep": 4,
+ "video": "reels/classe5_ep04.mp4",
+ "cenas": [
+  8.22,
+  11.62,
+  9.97,
+  13.81,
+  11.02,
+  11.91,
+  12.46,
+  10.35,
+  9.39,
+  11.77,
+  5.94,
+  14.05,
+  5.58,
+  13.23,
+  9.37,
+  9.1,
+  6.11
+ ],
+ "falas": [
+  "Uma conta de processos errada pode virar uma bomba com o dobro do tamanho, um tubo no diâmetro errado e um motor que queima na partida.",
+  "Porque, em projeto industrial, todo mundo trabalha em cima dos números de processos. E no final, eu te mostro os três documentos de processos que todo engenheiro precisa saber ler.",
+  "Processos é a disciplina que define o que a planta faz: como a matéria-prima vira produto, em que quantidade, e com que pressão, temperatura e vazão.",
+  "Lembra da indústria química que quer dobrar a produção? Processos começa pelas premissas: duzentas toneladas por dia, noventa e nove por cento de pureza, com a matéria-prima e as utilidades disponíveis no local.",
+  "Depois vem a rota de processo: reação, separação, purificação. E a ferramenta mais importante da disciplina: o balanço de massa e energia.",
+  "A regra é simples: tudo o que entra tem que sair, ou ficar acumulado. Se entram duzentas e dez toneladas por dia, saem duzentas de produto, e dez de resíduos e perdas.",
+  "O balanço de energia faz o mesmo com o calor: quanto aquecer, quanto resfriar, e quanto vapor e água de resfriamento a planta consome. Tudo isso, normalmente, num simulador de processo.",
+  "Com os números fechados, processos dimensiona os equipamentos: o volume do reator, a área do trocador de calor, a vazão e a altura manométrica da bomba.",
+  "E define as condições de projeto: a pressão e a temperatura que cada equipamento precisa aguentar, sempre com margem acima da operação normal.",
+  "Tudo isso para vários casos de operação: normal, máximo, mínimo e partida. E com a segurança junto: cenários de alívio, válvulas de segurança, e o Hazop.",
+  "Agora, por que um erro aqui é tão perigoso? Porque processos alimenta todo mundo.",
+  "A mecânica usa a folha de dados para especificar o equipamento. A tubulação usa as condições de cada linha. A instrumentação usa as faixas de medição. E a elétrica usa a potência dos motores.",
+  "Um número errado na origem vira retrabalho em cadeia, em todas as disciplinas.",
+  "E os três documentos que eu prometi: a base de projeto, com todas as premissas. O pê-éfe-dê com a tabela de balanço, que mostra cada corrente. E a folha de dados de processo de cada equipamento.",
+  "Resumindo: processos define o que a planta faz, fecha o balanço, dimensiona os equipamentos, e alimenta todas as outras disciplinas.",
+  "Você trabalha com processos, ou recebe os dados de processos na sua disciplina? Comenta aí. E salva, para consultar depois.",
+  "No próximo vídeo: como ler um P&ID, símbolo por símbolo."
+ ]
+}

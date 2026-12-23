@@ -1,0 +1,11 @@
+# Classe 5 · registro de publicações
+
+Fonte do calendário: planilha "Plano de crescimento · Classe 5" (aba Calendário).
+Formato: data · hora · peça · redes · ids
+
+## Já publicados (até 23/12/2026)
+- EP.01 a EP.11, EP.13 e EP.14 no Instagram (@classe5.eng). EP.12 (EAP): publicação interrompida, conferir no perfil.
+- YouTube: só EP.01 e EP.02. EP.03 a EP.14 o Mateus sobe à mão (arquivos em reels/).
+- LinkedIn: só EP.01.
+
+## Registro

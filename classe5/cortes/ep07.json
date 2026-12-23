@@ -1,0 +1,42 @@
+{
+ "ep": 7,
+ "video": "reels/classe5_ep07.mp4",
+ "cenas": [
+  7.56,
+  10.11,
+  9.82,
+  9.65,
+  11.02,
+  10.8,
+  12.29,
+  11.19,
+  12.99,
+  12.92,
+  9.6,
+  8.96,
+  11.62,
+  10.08,
+  10.04,
+  10.54,
+  5.83
+ ],
+ "falas": [
+  "O operador não controla a planta. Quem controla, na maior parte do tempo, é um algoritmo de três letras.",
+  "Se você trabalha com projeto, precisa entender como ele funciona. E no final, eu te conto por que o sistema que controla a planta não pode ser o mesmo que protege ela.",
+  "Automação é a disciplina que pega os sinais da instrumentação e decide o que fazer com eles: abrir uma válvula, ligar uma bomba, disparar um alarme.",
+  "Tudo começa na arquitetura: instrumentos no campo, controladores acima, a supervisão na sala de controle, e no topo, a gestão da produção.",
+  "Os controladores mais comuns são o C L P, muito usado em lógica e sequências, e o S D C D, pensado para o controle contínuo de processos grandes, com redundância.",
+  "Agora, o algoritmo de três letras: o P I D. Ele compara o valor medido com o valor desejado, o setpoint, e ajusta a saída para eliminar a diferença.",
+  "O P, proporcional, reage ao erro de agora. O I, integral, corrige o erro que se acumula com o tempo. E o D, derivativo, olha a tendência e antecipa.",
+  "Lembra da malha do P&ID? O F T cento e um mede, o F I C cento e um calcula o P I D, e a válvula F V cento e um se move para manter a vazão no setpoint.",
+  "Mas automação não é só controle contínuo. Tem também a lógica: intertravamentos, permissivos e sequências. Por exemplo: a bomba só parte se a válvula de sucção estiver aberta.",
+  "Os entregáveis da disciplina: a arquitetura de controle, a lista de entradas e saídas, o descritivo funcional, a matriz de causa e efeito, as telas de supervisão, e os testes de aceitação.",
+  "E as interfaces: processos define a filosofia de controle, a instrumentação entrega os sinais, e a elétrica entrega os comandos dos motores.",
+  "Agora, o que eu prometi. Além do sistema de controle, plantas de risco têm um sistema instrumentado de segurança: o S I S.",
+  "O controle mantém a planta no ponto de operação. O S I S tira a planta de uma situação perigosa, como um nível muito alto num vaso: ele fecha a entrada, ou desliga a bomba.",
+  "E ele precisa ser independente. Se o mesmo controlador que falhou fosse responsável por proteger a planta, a falha derrubaria as duas funções ao mesmo tempo.",
+  "Resumindo: arquitetura, C L P e S D C D, malha P I D, lógica de intertravamento, e um sistema de segurança independente.",
+  "Na sua planta, o controle é por C L P, por S D C D, ou pelos dois? Comenta aí. E salva este vídeo, para consultar depois.",
+  "No próximo vídeo: tubulação, a disciplina que conecta tudo."
+ ]
+}

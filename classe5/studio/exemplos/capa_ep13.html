@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:SG;font-weight:700;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:JB;font-weight:700;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const x=document.getElementById('c').getContext('2d');const BG='#0B2530',INK='#EEF2EF',COTA='#9DB7BF',OR='#FF6A13';
+function draw(){x.fillStyle=BG;x.fillRect(0,0,1080,1920);x.lineWidth=1;
+ for(let i=0;i<=27;i++){x.strokeStyle=i%5==0?'rgba(79,138,155,.26)':'rgba(79,138,155,.13)';x.beginPath();x.moveTo(i*40+.5,0);x.lineTo(i*40+.5,1920);x.stroke()}
+ for(let j=0;j<=48;j++){x.strokeStyle=j%5==0?'rgba(79,138,155,.26)':'rgba(79,138,155,.13)';x.beginPath();x.moveTo(0,j*40+.5);x.lineTo(1080,j*40+.5);x.stroke()}
+ // tag
+ x.font='700 34px JB';const tag='SÉRIE CUSTOS · EP. 13';const tw=x.measureText(tag).width+44;x.fillStyle=OR;x.fillRect(90,330,tw,62);x.fillStyle=BG;x.textAlign='left';x.fillText(tag,112,373);
+ x.font='700 100px SG';x.fillStyle=INK;x.fillText('O barato',90,520);x.fillStyle=OR;x.fillText('que sai caro.',90,632);
+ function pump(cx,cy,s,col){x.save();x.translate(cx,cy);x.scale(s,s);x.strokeStyle=col;x.lineWidth=6;x.lineCap='round';x.beginPath();x.arc(0,0,70,0,7);x.stroke();x.beginPath();x.moveTo(40,-58);x.lineTo(40,-130);x.moveTo(70,-48);x.lineTo(70,-130);x.stroke();x.beginPath();x.moveTo(-200,0);x.lineTo(-70,0);x.stroke();x.beginPath();x.moveTo(-60,90);x.lineTo(60,70);x.moveTo(-90,110);x.lineTo(90,110);x.stroke();x.beginPath();x.moveTo(-20,-20);x.lineTo(30,0);x.lineTo(-20,20);x.closePath();x.stroke();x.restore()}
+ pump(330,880,.85,OR);pump(800,880,.85,INK);
+ x.font='700 36px JB';x.textAlign='center';x.fillStyle=OR;x.fillText('R$ 80 mil',300,1050);x.fillStyle=INK;x.fillText('R$ 110 mil',770,1050);
+ x.strokeStyle='#FF5A3C';x.lineWidth=11;x.beginPath();x.moveTo(280,830);x.lineTo(380,930);x.moveTo(380,830);x.lineTo(280,930);x.stroke();
+ x.font='700 84px JB';x.fillStyle='#FF5A3C';x.fillText('+ R$ 1,2 MI',540,1200);
+ x.font='700 30px JB';x.fillStyle='#9DB7BF';x.textAlign='left';x.fillText('CAPEX × OPEX · CICLO DE VIDA',90,1310);
+ x.fillStyle=OR;x.fillRect(90,1380,900,10);
+ // carimbo
+ const y0=1560,h=96;x.strokeStyle=INK;x.lineWidth=3;x.strokeRect(90,y0,900,h);x.strokeStyle=OR;x.lineWidth=4;x.strokeRect(110,y0+16,64,64);
+ x.font='700 54px SG';x.fillStyle=OR;x.textAlign='center';x.fillText('5',142,y0+68);x.font='700 40px SG';x.fillStyle=INK;x.textAlign='left';x.fillText('CLASSE',190,y0+62);
+ x.font='700 26px JB';x.fillStyle=COTA;x.textAlign='right';x.fillText('ENGENHARIA DE PROJETOS',970,y0+60);
+ window.DONE=true}
+Promise.all(['700 40px SG','700 40px JB'].map(f=>document.fonts.load(f))).then(draw);
+</script></body></html>

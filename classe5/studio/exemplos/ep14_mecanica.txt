@@ -1,0 +1,18 @@
+Esta bomba está certa na folha de dados. E, mesmo assim, ela vai se destruir em poucos meses.
+Se você trabalha com projeto, já viu isso acontecer. E no final, eu te conto o que faltou verificar.
+A mecânica é a disciplina que transforma os dados de processo em equipamentos que podem ser comprados.
+Ela divide os equipamentos em dois grupos. Os estáticos, que não têm partes móveis, como vasos, torres, tanques e trocadores de calor.
+E os rotativos, que giram: bombas, compressores, ventiladores e turbinas.
+Os estáticos são projetados: espessura da parede, material, bocais e suportes, seguindo os códigos de vasos de pressão.
+Os rotativos são selecionados. A mecânica não desenha a bomba: ela especifica o desempenho que precisa, e o fabricante escolhe o modelo que atende.
+Tudo começa na folha de dados de processo. A mecânica completa com o material, a pressão de projeto, as normas e os testes.
+Com isso, ela monta a requisição de material: o pacote que vai para os fornecedores cotarem.
+As propostas chegam diferentes. A mecânica faz o parecer técnico: quem atende, quem tem desvios, e qual é a recomendada. Suprimentos cuida da parte comercial.
+Depois do pedido, chega a informação mais esperada do projeto: o desenho certificado do fornecedor. Peso, posição dos bocais, cargas e potência reais.
+É ele que destrava a civil, a tubulação e a elétrica. Por isso, os equipamentos de prazo longo são comprados ainda no Féu três.
+E ela acompanha até o fim: documentos do fabricante, inspeção da fabricação, e testes na fábrica.
+Agora, o que eu prometi. A bomba estava certa na folha, mas faltou verificar a sucção. Se a pressão na entrada fica baixa demais, o líquido vaporiza dentro da bomba, e as bolhas implodem contra o rotor.
+Isso se chama cavitação. Para evitar, o sistema precisa oferecer uma margem de pressão na sucção maior do que a bomba exige. Essa margem é o N P S H.
+E ela depende de três disciplinas juntas: processos, que define o fluido, a mecânica, que define a bomba, e a tubulação, que define a altura do tanque e o traçado da sucção.
+Resumindo: estáticos são projetados, rotativos são selecionados, o parecer escolhe, e o desenho certificado destrava o projeto.
+Você já viu uma bomba cavitando? Comenta aí, e salva este vídeo. No próximo vídeo: a folha de dados, o documento que conversa com todas as disciplinas.
