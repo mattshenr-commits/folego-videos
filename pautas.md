@@ -7,7 +7,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | # | Pauta | Status |
 |---|---|---|
 | 05 | Agachamento livre (sem peso) | postado (2026-12-22) |
-| 06 | Afundo / passada | fila |
+| 06 | Afundo / passada | pronto (2026-12-23, aguardando aprovação) |
 | 07 | Polichinelo | fila |
 | 08 | Abdominal bicicleta | fila |
 | 09 | Flexão na parede (iniciante) | fila |
@@ -22,7 +22,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 ## Por dentro do treino — um estudo, quem ganha?
 | # | Pauta | Status |
 |---|---|---|
-| 05 | Treinar até a falha ou parar antes? | fila |
+| 05 | Treinar até a falha ou parar antes? | pronto (2026-12-23, aguardando aprovação) |
 | 06 | Puxada aberta ou fechada: qual cresce mais as costas? | fila |
 | 07 | Máquina ou peso livre? | fila |
 | 08 | Proteína antes ou depois do treino? | fila |

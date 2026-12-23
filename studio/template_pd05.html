@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>pordentro05</title>
+<style>
+  @font-face{font-family:'Fraunces';src:url('fonts/fraunces-latin-wght-normal.woff2') format('woff2');font-weight:100 900}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:#F3E9DA;font-family:'DM Sans',sans-serif}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+  #world{position:absolute;inset:0;transform-origin:540px 1100px}
+  .wall{position:absolute;left:0;right:0;top:0;height:1240px;background:linear-gradient(90deg,#F3E9DA 0 72%,#EEE2CF 72% 100%)}
+  .floor{position:absolute;left:0;right:0;top:1240px;bottom:0;background:#E6D7C1}
+  .base{position:absolute;left:0;right:0;top:1232px;height:12px;background:#D6C2A4}
+  #char{position:absolute;left:0;top:0}
+  #top{position:absolute;left:40px;top:60px;display:flex;align-items:center;gap:14px}
+  #top .lg{font-family:'Fraunces',serif;font-weight:800;font-size:34px;color:#2B2118;display:flex;align-items:center;gap:10px}
+  #top .bd{background:#2F5D50;color:#FBF6EE;font-weight:800;font-size:24px;padding:8px 18px;border-radius:999px;letter-spacing:.5px}
+  #chap{position:absolute;right:40px;top:58px;display:none;background:#2B2118;color:#FBF6EE;border-radius:18px;padding:8px 18px;font-weight:800;font-size:24px;text-align:center}
+  #chap b{display:none}
+  #chips{position:absolute;left:0;right:0;top:200px;display:flex;flex-direction:column;align-items:center;gap:16px}
+  .chip{display:none;padding:14px 32px;border-radius:999px;font-weight:800;font-size:42px;white-space:nowrap;box-shadow:0 6px 0 #2B211833;color:#FBF6EE}
+  .chip.big{font-size:86px;padding:16px 54px;border-radius:30px;font-family:'Fraunces',serif}
+  .chip.sm{font-size:34px;padding:10px 26px}
+  .ctr{display:none;background:#2B2118;color:#FBF6EE;border-radius:28px;padding:10px 40px 12px;text-align:center;box-shadow:0 6px 0 #2B211833}
+  .ctr .n{font-family:'Fraunces',serif;font-weight:800;font-size:84px;color:#E0A93B;line-height:1}
+  .ctr .n small{font-size:40px;color:#FBF6EE;opacity:.6}
+  .ctr .l{font-weight:800;font-size:22px;letter-spacing:1px;opacity:.7}
+  #sub{position:absolute;left:0;right:0;top:1440px;display:flex;justify-content:center}
+  #sub span{background:#2B2118;color:#FBF6EE;font-weight:800;font-size:78px;padding:10px 40px 14px;border-radius:26px;box-shadow:0 8px 0 #2B211833}
+  #sub span.k{color:#E0A93B}
+  #handle{position:absolute;right:46px;top:1560px;color:#2B2118;opacity:.45;font-weight:700;font-size:26px}
+  #src{position:absolute;left:0;right:0;top:1610px;text-align:center;color:#2B2118;opacity:.5;font-weight:700;font-size:28px;letter-spacing:.5px}
+  .note{position:absolute;display:none;background:#2B2118;color:#FBF6EE;font-weight:700;font-size:30px;padding:10px 22px;border-radius:999px}
+  body.dark .wall{background:linear-gradient(90deg,#2B2118 0 72%,#251C15 72% 100%)}
+  body.dark .floor{background:#1E1712} body.dark .base{background:#3A2E24}
+  body.dark #top .lg,body.dark #handle,body.dark #src{color:#FBF6EE}
+  body.dark #chap{background:#E0A93B;color:#2B2118}
+  body.dark #sub span{background:#FBF6EE;color:#2B2118} body.dark #sub span.k{color:#C8553D}
+</style></head><body>
+<div id="stage">
+  <div id="world"><div class="wall"></div><div class="floor"></div><div class="base"></div>
+    <svg id="char" width="1080" height="1920" viewBox="0 0 1080 1920"></svg></div>
+  <div id="top"><div class="lg"><svg width="52" height="52" viewBox="0 0 64 64"><circle cx="32" cy="32" r="31" fill="#C8553D"/><path d="M14 26 h24 a7 7 0 1 0 -7 -7" fill="none" stroke="#F3E9DA" stroke-width="4.5" stroke-linecap="round"/><path d="M14 35 h30 a7 7 0 1 1 -7 7" fill="none" stroke="#F3E9DA" stroke-width="4.5" stroke-linecap="round"/><path d="M14 44 h12" fill="none" stroke="#F3E9DA" stroke-width="4.5" stroke-linecap="round"/></svg>fôlego</div>
+    <div class="bd">POR DENTRO DO TREINO · #05</div></div>
+  <div id="chap"><b>1/7</b>TENDÃO</div>
+  <div id="chips"></div>
+  <div id="sub"></div>
+  <div id="handle">@ofolego.lab</div><div id="src"></div>
+</div>
+<script src="casal.js"></script>
+<script>
+const G='#3E8E5A',R='#D64545',INK='#2B2118',Y='#E0A93B',C='#C8553D',B='#3D6FB6',P='#FBF6EE',T='#2F5D50',CR='#F3E9DA',SAND='#E6D7C1',BR='#5A4A3C';
+const FLOOR=1232, DEF=CASAL_DEFS;
+const lerp=(a,b,u)=>a+(b-a)*u, cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+const fr=(t,a,b)=>cl((t-a)/(b-a),0,1);
+const ez=u=>u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;
+function pv(u){if(u<0)return 0;if(u>=.35)return 1;const x=u/.35;return x<.6?.3+.78*(x/.6):1.08-.08*((x-.6)/.4);}
+const ecyc=(t,P)=>.5-.5*Math.cos(2*Math.PI*t/P);
+function ik2(h,f,l1,l2,pick){ // pick: 'x+'|'y+'
+  const dx=f[0]-h[0],dy=f[1]-h[1];let d=Math.hypot(dx,dy);d=Math.min(d,l1+l2-1);d=Math.max(d,Math.abs(l1-l2)+1);
+  const a=Math.atan2(dy,dx),b=Math.acos((l1*l1+d*d-l2*l2)/(2*l1*d));
+  const c1=[h[0]+l1*Math.cos(a-b),h[1]+l1*Math.sin(a-b)], c2=[h[0]+l1*Math.cos(a+b),h[1]+l1*Math.sin(a+b)];
+  if(pick==='x+') return c1[0]>c2[0]?c1:c2; if(pick==='y-') return c1[1]<c2[1]?c1:c2; return c1[1]>c2[1]?c1:c2;}
+const TX=(x,y,txt,sz,col,o)=>`<text x="${x}" y="${y}" text-anchor="${(o&&o.a)||'middle'}" font-family="${(o&&o.f)||'DM Sans'}" font-weight="800" font-size="${sz}" fill="${col}" ${o&&o.ls?`letter-spacing="${o.ls}"`:''}>${txt}</text>`;
+const G0=(x,y,s,inner,rot)=>`<g transform="translate(${x} ${y}) scale(${s})${rot?` rotate(${rot})`:''}">${inner}</g>`;
+
+// ---------- cadeira extensora (de lado, olhando p/ direita) ----------
+function legext(who,e,o){
+  o=o||{}; const sc=o.s||1.15, ox=o.x===undefined?-60:o.x, oy=o.y||0;
+  const seat=[560,FLOOR-230], hip=[seat[0]-40,seat[1]-38], sh=[hip[0]-30,hip[1]-240], kn=[hip[0]+188,hip[1]+6];
+  const a=lerp(0,88,e)*Math.PI/180, ft=[kn[0]+178*Math.sin(a),kn[1]+178*Math.cos(a)];
+  const e2=o.other===undefined?e:o.other, a2=lerp(0,88,e2)*Math.PI/180, ft2=[kn[0]-12+178*Math.sin(a2),kn[1]-4+178*Math.cos(a2)];
+  const J={hip,sh,head:[sh[0]+12,sh[1]-82],kn1:kn,ft1:ft,kn2:[kn[0]-12,kn[1]-4],ft2,el1:[sh[0]+30,sh[1]+150],hd1:[hip[0]+40,hip[1]+30],el2:[sh[0]+20,sh[1]+150],hd2:[hip[0]+30,hip[1]+28]};
+  let s=`<g transform="translate(${540+ox} ${FLOOR+oy}) scale(${sc}) translate(-540 ${-FLOOR})">`;
+  s+=`<rect x="${seat[0]-250}" y="${FLOOR-6}" width="420" height="14" rx="7" fill="${INK}"/>`;
+  s+=`<path d="M${seat[0]-130} ${seat[1]+20} V${FLOOR}" stroke="${BR}" stroke-width="22"/><path d="M${seat[0]-190} ${FLOOR} h140" stroke="${BR}" stroke-width="16" stroke-linecap="round"/>`;
+  s+=`<rect x="${seat[0]-220}" y="${seat[1]-270}" width="34" height="290" rx="12" fill="${T}" stroke="#1E1712" stroke-width="4" transform="rotate(-8 ${seat[0]-200} ${seat[1]})"/>`;
+  s+=`<rect x="${seat[0]-200}" y="${seat[1]-6}" width="250" height="34" rx="12" fill="${T}" stroke="#1E1712" stroke-width="4"/>`;
+  const em=Math.max(e,e2);
+  for(let k=0;k<6;k++) s+=`<rect x="${seat[0]-300}" y="${FLOOR-60-k*34-(k>=4?0:em*40)}" width="60" height="28" rx="4" fill="${k<4?'#4A3B30':'#8A7A66'}" stroke="#1E1712" stroke-width="3"/>`;
+  s+=`<path d="M${kn[0]} ${kn[1]} L${ft[0]+4} ${ft[1]-20}" stroke="#7A6A58" stroke-width="10" stroke-linecap="round"/>`;
+  const gl=o.glow===false?null:[(hip[0]+kn[0])/2+20,hip[1]-8,120,52];
+  s+=sidePerson(who,J,{face:1,mood:o.mood,glow:gl,glowId:o.gid});
+  s+=`<circle cx="${ft[0]-10}" cy="${ft[1]-34}" r="20" fill="${BR}" stroke="#1E1712" stroke-width="4"/>`;
+  if(o.tags){ // etiquetas nas pernas
+    o.tags.forEach(([txt,col,fg,u,dx,dy])=>{ if(u<=0) return; const y0=hip[1]-150+(dy||0), x0=kn[0]+(dx||0);
+      s+=G0(x0,lerp(y0-260,y0,ez(cl(u*1.6,0,1))),pv(u),`<rect x="-150" y="-30" width="300" height="60" rx="14" fill="${col}" stroke="#1E1712" stroke-width="4"/>${TX(0,11,txt,30,fg||P)}`,u<1?-6+6*u:0);});}
+  return s+'</g>';
+}
+// ---------- bike ergométrica (de lado, olhando p/ direita) ----------
+function bike(who,t,o){
+  o=o||{}; const sc=o.s||1.1, ox=o.x||0, oy=o.y||0, Pp=o.p||1.05, one=o.one;
+  const BB=[560,FLOOR-170], R0=62, ph=2*Math.PI*t/Pp;
+  const p1=[BB[0]+R0*Math.cos(ph),BB[1]+R0*Math.sin(ph)], p2=[BB[0]-R0*Math.cos(ph),BB[1]-R0*Math.sin(ph)];
+  const hip=[468,FLOOR-462], sh=[585,FLOOR-700], hd=[700,FLOOR-540];
+  const f1=[p1[0],p1[1]-14], f2=one?[440,FLOOR-140]:[p2[0],p2[1]-14];
+  const k1=ik2(hip,f1,200,190,'x+'), k2=ik2(hip,f2,200,190,'x+');
+  const e1=ik2(sh,hd,130,120,'y+'), e2=ik2(sh,[hd[0]-12,hd[1]+4],130,120,'y+');
+  const J={hip,sh,head:[sh[0]+52,sh[1]-70],kn1:k1,ft1:f1,kn2:k2,ft2:f2,el1:e1,hd1:hd,el2:e2,hd2:[hd[0]-12,hd[1]+4]};
+  let s=`<g transform="translate(${540+ox} ${FLOOR+oy}) scale(${sc}) translate(-540 ${-FLOOR})">`;
+  // base e quadro
+  s+=`<path d="M380 ${FLOOR-4} h420" stroke="${INK}" stroke-width="16" stroke-linecap="round"/><path d="M420 ${FLOOR-4} v-30 M760 ${FLOOR-4} v-30" stroke="${INK}" stroke-width="14"/>`;
+  s+=`<circle cx="720" cy="${FLOOR-140}" r="100" fill="${P}" stroke="#1E1712" stroke-width="8"/><circle cx="720" cy="${FLOOR-140}" r="62" fill="none" stroke="${SAND}" stroke-width="10"/><g transform="rotate(${ph*57.3} 720 ${FLOOR-140})"><path d="M720 ${FLOOR-200} v120 M660 ${FLOOR-140} h120" stroke="${SAND}" stroke-width="8"/></g><circle cx="720" cy="${FLOOR-140}" r="16" fill="${INK}"/>`;
+  s+=`<path d="M470 ${FLOOR-34} L560 ${FLOOR-170} L690 ${FLOOR-500} M560 ${FLOOR-170} L760 ${FLOOR-34} M500 ${FLOOR-200} L470 ${FLOOR-430} M560 ${FLOOR-170} L500 ${FLOOR-200}" stroke="${T}" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
+  s+=`<path d="M430 ${FLOOR-445} h88" stroke="${INK}" stroke-width="22" stroke-linecap="round"/>`;
+  s+=`<path d="M690 ${FLOOR-500} L700 ${FLOOR-560} l30 -6" stroke="${INK}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
+  if(o.disp!==undefined) s+=`<g transform="translate(650 ${FLOOR-640})"><rect x="-70" y="-30" width="140" height="56" rx="10" fill="${INK}"/>${TX(0,12,o.disp,32,'#5BE3C8',{f:'monospace'})}</g>`;
+  if(one) s+=`<rect x="390" y="${FLOOR-140}" width="120" height="136" rx="10" fill="${SAND}" stroke="#1E1712" stroke-width="5"/>`;
+  // pedal de fundo
+  if(!one) s+=`<path d="M${BB[0]} ${BB[1]} L${p2[0]} ${p2[1]}" stroke="#6B5A48" stroke-width="12" stroke-linecap="round"/>`;
+  const gl=o.glow?[(hip[0]+k1[0])/2,(hip[1]+k1[1])/2,110,60]:null;
+  s+=sidePerson(who,J,{face:1,mood:o.mood,glow:gl,glowId:o.gid});
+  s+=`<path d="M${BB[0]} ${BB[1]} L${p1[0]} ${p1[1]}" stroke="${INK}" stroke-width="14" stroke-linecap="round"/><circle cx="${BB[0]}" cy="${BB[1]}" r="18" fill="${INK}"/>`;
+  if(o.tag) s+=G0(560,FLOOR-160,1,`<rect x="-120" y="-28" width="240" height="56" rx="14" fill="${Y}" stroke="#1E1712" stroke-width="4"/>${TX(0,10,o.tag,26,INK)}`);
+  return s+'</g>';
+}
+// ---------- peças gráficas ----------
+function bubble(x,y,s,inner){ // balão de pensamento (centro x,y)
+  return G0(x,y,s,`<circle cx="-150" cy="150" r="14" fill="${P}" stroke="#1E1712" stroke-width="5"/><circle cx="-115" cy="115" r="22" fill="${P}" stroke="#1E1712" stroke-width="5"/>
+  <path d="M-120 40 a70 70 0 0 1 30 -110 a80 80 0 0 1 140 -20 a70 70 0 0 1 100 60 a60 60 0 0 1 -20 110 a70 70 0 0 1 -110 20 a80 80 0 0 1 -140 -60z" fill="${P}" stroke="#1E1712" stroke-width="6"/>${inner}`);}
+function muscleIcon(x,y,k,col){return `<g transform="translate(${x} ${y}) scale(${k})"><ellipse rx="70" ry="30" fill="${col||'#E4573F'}" stroke="#1E1712" stroke-width="5"/><path d="M-70 0 h-30 M70 0 h30" stroke="${P}" stroke-width="12" stroke-linecap="round"/><path d="M-40 -6 q40 -14 80 0" stroke="#FFB4A2" stroke-width="5" fill="none" stroke-linecap="round"/></g>`}
+function bikeIcon(x,y,s,col){col=col||INK;return G0(x,y,s||1,`<circle cx="-34" cy="12" r="24" fill="none" stroke="${col}" stroke-width="7"/><circle cx="34" cy="12" r="24" fill="none" stroke="${col}" stroke-width="7"/><path d="M-34 12 L-8 -22 H24 L34 12 M-8 -22 L4 12 L24 -22 M-14 -30 h14" stroke="${col}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`)}
+function guy(x,y,c,s){return G0(x,y,s||1,`<circle cy="-46" r="17" fill="${c}"/><path d="M-22 0 v-10 a22 18 0 0 1 44 0 v10z" fill="${c}"/>`)}
+function stamp(x,y,txt,col,u,rot,sz){ if(u<=0) return ''; const k=u<.25?lerp(2.2,1,u/.25):1; sz=sz||54; const w=txt.length*sz*.62+60;
+  return `<g transform="translate(${x} ${y}) rotate(${rot===undefined?-8:rot}) scale(${k})" opacity="${cl(u*5,0,1)}"><rect x="${-w/2}" y="${-sz*.85}" width="${w}" height="${sz*1.55}" rx="14" fill="${P}" fill-opacity=".9" stroke="${col}" stroke-width="8"/>${TX(0,sz*.33,txt,sz,col,{ls:2})}</g>`;}
+function panel(x,y,w,h,head,hc,fg){return `<g transform="translate(${x} ${y})"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="26" fill="${P}" stroke="#1E1712" stroke-width="6"/>${head?`<path d="M${-w/2} ${-h/2+26} a26 26 0 0 1 26 -26 h${w-52} a26 26 0 0 1 26 26 v34 h${-w} z" fill="${hc}"/><path d="M${-w/2} ${-h/2+60} h${w}" stroke="#1E1712" stroke-width="5"/>${TX(0,-h/2+42,head,30,fg||P)}`:''}</g>`}
+function clipboard(x,y,s,rot){return G0(x,y,s,`<rect x="-230" y="-170" width="460" height="360" rx="20" fill="${P}" stroke="#1E1712" stroke-width="7"/><rect x="-70" y="-196" width="140" height="50" rx="12" fill="${INK}"/>${TX(0,-90,'O ESTUDO',30,T,{ls:4})}${TX(0,-30,'Mid Sweden University',38,INK,{f:'Fraunces'})}${TX(0,16,'🇸🇪 SUÉCIA',28,BR)}<path d="M-170 56 h340" stroke="${SAND}" stroke-width="4"/>${TX(0,104,'FORÇA × BIKE + FORÇA',28,INK)}${TX(0,146,'uma perna de cada jeito',26,BR)}`,rot)}
+function weeks(x,y,n,N){N=N||5;const W=N*90+50;let s=`<g transform="translate(${x} ${y})"><rect x="${-W/2}" y="-80" width="${W}" height="160" rx="22" fill="${P}" stroke="#1E1712" stroke-width="6"/>${TX(0,-38,N+' SEMANAS',30,INK,{ls:3})}`;
+  for(let k=0;k<N;k++){const cx=-(N-1)*45+k*90, on=k<n; s+=`<rect x="${cx-34}" y="-14" width="68" height="68" rx="12" fill="${on?T:CR}" stroke="#1E1712" stroke-width="5"/>${on?`<path d="M${cx-16} 20 l12 12 l22 -26" stroke="${P}" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:TX(cx,32,k+1,30,BR)}`;}
+  return s+'</g>';}
+function crowd(x,y,n,col,gap,s){let r='';for(let k=0;k<n;k++) r+=guy(x+(k-(n-1)/2)*(gap||84),y,col,s||1.3);return r;}
+function clock(x,y,h,lbl){const a=h*30;return `<g transform="translate(${x} ${y})"><circle r="110" fill="${P}" stroke="#1E1712" stroke-width="8"/>${[0,1,2,3,4,5,6,7,8,9,10,11].map(k=>`<path d="M0 -96 v14" stroke="${INK}" stroke-width="5" transform="rotate(${k*30})"/>`).join('')}<path d="M0 0 V-62" stroke="${INK}" stroke-width="10" stroke-linecap="round" transform="rotate(${a})"/><path d="M0 0 V-86" stroke="${C}" stroke-width="6" stroke-linecap="round" transform="rotate(${a*12})"/><circle r="10" fill="${INK}"/>${lbl?TX(0,160,lbl,34,INK):''}</g>`}
+function timerRing(x,y,f,txt,col){const r=80,a=cl(f,0,.9999)*2*Math.PI;return `<g transform="translate(${x} ${y})"><circle r="${r}" fill="${P}" stroke="#1E1712" stroke-width="7"/>${f>0?`<path d="M0 0 L0 ${-r+6} A${r-6} ${r-6} 0 ${f>.5?1:0} 1 ${Math.sin(a)*(r-6)} ${-Math.cos(a)*(r-6)} Z" fill="${col||T}" opacity=".85"/>`:''}<circle r="44" fill="${P}"/>${TX(0,12,txt,32,INK)}</g>`}
+function checkCard(x,y,icon,lbl,u,on,dim){ if(u<=0) return ''; return G0(x,y,pv(u),`<g opacity="${dim?.4:1}"><rect x="-120" y="-90" width="240" height="180" rx="22" fill="${P}" stroke="#1E1712" stroke-width="6"/><text x="0" y="10" text-anchor="middle" font-size="76">${icon}</text>${TX(0,66,lbl,24,INK)}</g>${on?`<circle cx="110" cy="-82" r="30" fill="${G}" stroke="#1E1712" stroke-width="5"/><path d="M96 -82 l10 10 l18 -20" stroke="${P}" stroke-width="7" fill="none" stroke-linecap="round"/>`:''}`)}
+function followBtn(on,x,y){return `<g transform="translate(${x} ${y})"><rect x="-190" y="-52" width="380" height="104" rx="52" fill="${on?T:P}" stroke="#1E1712" stroke-width="6"/>${TX(0,16,on?'✓ Seguindo':'+ Seguir',46,on?P:INK)}</g>`}
+function mri(t,u){ // máquina de ressonância; u: perna entrando
+  let s=`<g transform="translate(540 960)"><rect x="-440" y="140" width="640" height="40" rx="14" fill="${BR}"/><path d="M-340 180 V272 M120 180 V272" stroke="${BR}" stroke-width="26"/>`;
+  s+=`<g transform="translate(${-80+250*u} 0)"><rect x="-360" y="96" width="420" height="44" rx="20" fill="${Y}" stroke="#1E1712" stroke-width="4"/><circle cx="-392" cy="110" r="40" fill="#C98B5E" stroke="#1E1712" stroke-width="5"/></g>`;
+  s+=`<circle cx="240" cy="70" r="230" fill="${P}" stroke="#1E1712" stroke-width="8"/><circle cx="240" cy="70" r="140" fill="${SAND}" stroke="#1E1712" stroke-width="8"/>`;
+  if(u>.95){const sc=(t*1.4)%1; s+=`<line x1="${140+200*sc}" y1="-60" x2="${140+200*sc}" y2="200" stroke="${T}" stroke-width="10" stroke-linecap="round"/>`;}
+  s+=`<rect x="-150" y="-260" width="300" height="64" rx="32" fill="${INK}"/>${TX(0,-216,u>.95?'ESCANEANDO…':'RESSONÂNCIA',30,'#5BE3C8',{ls:3})}`;
+  return s+'</g>';}
+function thigh(x,y,grow,head,hc,fg,pct,u,glow){ // corte do quadríceps
+  if(u<=0) return ''; const k=1+grow; return G0(x,y,pv(u),panel(0,0,400,480,head,hc,fg)+`<ellipse cx="0" cy="30" rx="158" ry="130" fill="${SAND}" stroke="#1E1712" stroke-width="4"/>${glow?`<ellipse cx="0" cy="40" rx="${150*k}" ry="${110*k}" fill="url(#glowG)"/>`:''}<ellipse cx="0" cy="40" rx="${110*k}" ry="${80*k}" fill="#D9573F" stroke="#1E1712" stroke-width="5"/><ellipse cx="-28" cy="28" rx="${40*k}" ry="${26*k}" fill="#F08A6E" opacity=".7"/><circle cx="18" cy="72" r="20" fill="${P}" stroke="#1E1712" stroke-width="4"/>${pct?TX(0,212,pct,60,hc===Y?'#B07E1E':hc,{f:'Fraunces'}):''}`)}
+function bars(x,y,vals,cols,lbls,max,head,u){ // gráfico de barras
+  let s=`<g transform="translate(${x} ${y})">`+panel(0,0,760,600,head,INK)+`<path d="M-320 220 h640" stroke="#1E1712" stroke-width="5"/>`;
+  const n=vals.length, gap=640/n;
+  vals.forEach((v,k)=>{const cx=-320+gap*(k+.5), h=360*v/max*ez(cl(u,0,1)); s+=`<rect x="${cx-58}" y="${220-h}" width="116" height="${h}" rx="10" fill="${cols[k]}" stroke="#1E1712" stroke-width="5"/>${TX(cx,262,lbls[k][0],24,INK)}${u>.6?TX(cx,206-h,lbls[k][1],46,INK,{f:'Fraunces'}):''}`;});
+  return s+'</g>';}
+function papers(x,y,n){let s='';for(let k=0;k<n;k++){const r=k%2?1.5:-1.5; s+=`<rect x="${x-120+(k%3)*3}" y="${y-k*9}" width="240" height="30" rx="5" fill="${k%5===4?SAND:P}" stroke="#1E1712" stroke-width="3" transform="rotate(${r} ${x} ${y-k*9})"/>`;}return s;}
+function jumper(x,base,h,col,lbl,line,showLine){const y=base-h;
+  return `${showLine?`<path d="M${x-90} ${base-line} h180" stroke="${col}" stroke-width="7" stroke-dasharray="16 12"/>`:''}${guy(x,y,col,3)}<path d="M${x-80} ${base+6} h160" stroke="${INK}" stroke-width="8" stroke-linecap="round"/>${TX(x,base+56,lbl,28,INK)}`;}
+function timeline(x,y,bx,px,lbl,extra){ // bx/px: posição 0..1 dos blocos BIKE e PESO
+  const L=-380,W=760; let s=`<g transform="translate(${x} ${y})">`+panel(0,0,880,360,lbl,INK)+`<path d="M${L} 90 h${W}" stroke="#1E1712" stroke-width="6" stroke-linecap="round"/>`;
+  ['6h','9h','12h','15h','18h','21h'].forEach((h,k)=>{const xx=L+k*W/5; s+=`<path d="M${xx} 78 v24" stroke="#1E1712" stroke-width="5"/>${TX(xx,140,h,26,BR)}`;});
+  const blk=(p,txt,col,fg)=>`<g transform="translate(${L+p*W} 30)"><rect x="-70" y="-34" width="140" height="68" rx="14" fill="${col}" stroke="#1E1712" stroke-width="5"/>${TX(0,11,txt,30,fg)}</g>`;
+  s+=blk(bx,'🚲 BIKE',Y,INK)+blk(px,'🏋️ PESO',C,P);
+  if(extra) s+=extra;
+  return s+'</g>';}
+function fiberDisc(x,y,shrink,lbl,u){ if(u<=0) return ''; let s=`<circle r="170" fill="#F4C9BD" stroke="#8E3424" stroke-width="8"/>`; const pts=[];
+  for(let r=0;r<5;r++){const n=r===0?1:r*7; for(let k=0;k<n;k++){const a=k/n*2*Math.PI+r*.4, rr=r*34; pts.push([Math.cos(a)*rr,Math.sin(a)*rr,(k+r)%2===0]);}}
+  pts.forEach(([px,py,slow])=>{const rad=slow?15*(1-shrink*.45):15; s+=`<circle cx="${px}" cy="${py}" r="${rad}" fill="${slow?'#A3261C':'#EE8B7A'}" stroke="#7A1F16" stroke-width="2"/>`;});
+  return G0(x,y,pv(u),s+TX(0,230,lbl,34,INK,{ls:2}));}
+
+
+
+// ---------- panturrilha em pé (máquina) ----------
+function calfStand(who,r,o){
+  o=o||{}; const sc=o.s||1, ox=o.x||0, oy=o.y||0;
+  const stepTop=FLOOR-70, toe=[612,stepTop], a=lerp(8,-32,r)*Math.PI/180; // ângulo do pé (positivo = calcanhar abaixo)
+  const ank=[toe[0]-54*Math.cos(a),toe[1]-54*Math.sin(a)-8], lift=(FLOOR-70-8)-ank[1];
+  const hip=[ank[0]-6,ank[1]-366], kn=[ank[0]+4,ank[1]-182], sh=[hip[0]+4,hip[1]-240];
+  const J={hip,sh,head:[sh[0]+16,sh[1]-82],kn1:kn,ft1:ank,kn2:[kn[0]-10,kn[1]],ft2:[ank[0]-10,ank[1]],el1:[sh[0]+56,sh[1]+40],hd1:[sh[0]+50,sh[1]-26],el2:[sh[0]+46,sh[1]+36],hd2:[sh[0]+40,sh[1]-28]};
+  let s=`<g transform="translate(${540+ox} ${FLOOR+oy}) scale(${sc}) translate(-540 ${-FLOOR})">`;
+  s+=`<rect x="660" y="${FLOOR-900}" width="44" height="900" rx="10" fill="#4A3B30" stroke="#1E1712" stroke-width="5"/>`;
+  for(let k=0;k<6;k++) s+=`<rect x="708" y="${FLOOR-60-k*34-(k>=3?0:r*50)}" width="56" height="28" rx="4" fill="${k<3?'#6B5A48':'#8A7A66'}" stroke="#1E1712" stroke-width="3"/>`;
+  s+=`<rect x="480" y="${FLOOR-70}" width="170" height="70" rx="8" fill="${SAND}" stroke="#1E1712" stroke-width="5"/>`;
+  const gl=o.glow===false?null:[kn[0]-14,kn[1]+80,44,70];
+  s+=sidePerson(who,J,{face:1,mood:o.mood,glow:gl,glowId:o.gid||'glowG',fa1:a*57.3,fa2:a*57.3});
+  s+=`<path d="M${sh[0]-30} ${sh[1]-10} h100 L682 ${sh[1]-10}" stroke="#4A3B30" stroke-width="16" stroke-linecap="round"/><rect x="${sh[0]-40}" y="${sh[1]-36}" width="80" height="30" rx="14" fill="${T}" stroke="#1E1712" stroke-width="4"/>`;
+  return s+'</g>';}
+// ---------- panturrilha sentado ----------
+function calfSeat(who,r,o){
+  o=o||{}; const sc=o.s||1, ox=o.x||0, oy=o.y||0;
+  const stepTop=FLOOR-60, toe=[650,stepTop], a=lerp(8,-32,r)*Math.PI/180;
+  const ank=[toe[0]-54*Math.cos(a),toe[1]-54*Math.sin(a)-8], kn=[ank[0]-6,ank[1]-176];
+  const hip=[kn[0]-186,FLOOR-262], sh=[hip[0]-14,hip[1]-240];
+  const J={hip,sh,head:[sh[0]+16,sh[1]-82],kn1:kn,ft1:ank,kn2:[kn[0]-10,kn[1]+2],ft2:[ank[0]-10,ank[1]],el1:[sh[0]+70,sh[1]+130],hd1:[kn[0]-40,kn[1]-40],el2:[sh[0]+60,sh[1]+128],hd2:[kn[0]-50,kn[1]-42]};
+  let s=`<g transform="translate(${540+ox} ${FLOOR+oy}) scale(${sc}) translate(-540 ${-FLOOR})">`;
+  s+=`<path d="M${hip[0]+20} ${FLOOR-230} V${FLOOR} M${hip[0]-40} ${FLOOR} h120" stroke="${BR}" stroke-width="20" stroke-linecap="round"/><rect x="${hip[0]-60}" y="${FLOOR-250}" width="170" height="32" rx="12" fill="${T}" stroke="#1E1712" stroke-width="4"/>`;
+  s+=`<rect x="560" y="${FLOOR-60}" width="150" height="60" rx="8" fill="${SAND}" stroke="#1E1712" stroke-width="5"/><path d="M760 ${FLOOR} V${FLOOR-330}" stroke="#4A3B30" stroke-width="22"/>`;
+  const gl=o.glow===false?null:[kn[0]-14,kn[1]+86,40,64];
+  s+=sidePerson(who,J,{face:1,mood:o.mood,glow:gl,glowId:o.gid||'glowG',fa1:a*57.3,fa2:a*57.3});
+  s+=`<path d="M${kn[0]-20} ${kn[1]-36} L760 ${kn[1]-36}" stroke="#4A3B30" stroke-width="16" stroke-linecap="round"/><rect x="${kn[0]-60}" y="${kn[1]-62}" width="110" height="34" rx="14" fill="${T}" stroke="#1E1712" stroke-width="4"/><circle cx="790" cy="${kn[1]-36}" r="${48}" fill="${INK}" stroke="#1E1712" stroke-width="5"/><circle cx="790" cy="${kn[1]-36}" r="12" fill="${SAND}"/>`;
+  return s+'</g>';}
+const ccyc=(t,P)=>{const u=((t%P)+P)%P/P; return u<.4?ez(u/.4):u<.55?1:u<.95?1-ez((u-.55)/.4):0;};
+function duo4(t,o){o=o||{}; return calfStand('ela',o.r1!==undefined?o.r1:ccyc(t,1.7),{s:.92,x:-250,glow:o.glow,gid:o.gid}) + calfSeat('ele',o.r2!==undefined?o.r2:ccyc(t+.5,1.7),{s:.92,x:200,glow:o.glow,gid:o.gid})
+  +(o.tags?G0(270,FLOOR+56,1,`<rect x="-120" y="-30" width="240" height="60" rx="16" fill="${C}" stroke="#1E1712" stroke-width="4"/>${TX(0,11,'EM PÉ',30,P)}`)+G0(740,FLOOR+56,1,`<rect x="-130" y="-30" width="260" height="60" rx="16" fill="${Y}" stroke="#1E1712" stroke-width="4"/>${TX(0,11,'SENTADO',30,INK)}`):'');}
+// ---------- perna anatômica (raio-x) ----------
+const RED='#E0493A', GRY='#8D8A86';
+function legX(o){ // o: bent(0/1), g:'hi'|'dim', so:'hi'|'dim', slack 0..1, x,y,s, lbl
+  o=o||{}; const sc=o.s||1, bent=o.bent||0;
+  const K=bent?[600,620]:[560,760], A=[K[0],K[1]+360];
+  const hipP=bent?[K[0]-380,K[1]]:[K[0],K[1]-380];
+  const toe=[A[0]+170,A[1]+30], heel=[A[0]-30,A[1]+30];
+  const bone=(a,b,w)=>`<path d="M${a[0]} ${a[1]} L${b[0]} ${b[1]}" stroke="#F4EFE8" stroke-width="${w}" stroke-linecap="round"/><path d="M${a[0]} ${a[1]} L${b[0]} ${b[1]}" stroke="#1E1712" stroke-width="${w-14}" stroke-linecap="round" opacity=".55"/>`;
+  let s=`<g transform="translate(${o.x||0} ${o.y||0}) scale(${sc})">`;
+  // contorno da perna
+  const out=bent?`M${hipP[0]} ${K[1]-70} L${K[0]+60} ${K[1]-70} L${K[0]+60} ${A[1]} L${toe[0]+10} ${toe[1]-14} L${toe[0]} ${toe[1]+14} L${heel[0]-10} ${heel[1]+14} L${K[0]-90} ${K[1]+120} L${hipP[0]} ${K[1]+70} Z`
+                 :`M${K[0]-70} ${hipP[1]} L${K[0]+70} ${hipP[1]} L${K[0]+60} ${A[1]} L${toe[0]+10} ${toe[1]-14} L${toe[0]} ${toe[1]+14} L${heel[0]-10} ${heel[1]+14} L${K[0]-90} ${K[1]+120} L${K[0]-70} ${hipP[1]} Z`;
+  s+=`<path d="${out}" fill="#FFFFFF" fill-opacity=".05" stroke="#F4EFE8" stroke-width="4" stroke-linejoin="round" opacity=".7"/>`;
+  s+=bone(hipP,K,40)+bone(K,A,34)+bone(A,toe,26)+`<circle cx="${K[0]}" cy="${K[1]}" r="30" fill="#F4EFE8"/><circle cx="${K[0]+40}" cy="${K[1]+(bent?-30:0)}" r="18" fill="#F4EFE8"/>`;
+  // sóleo (abaixo do joelho)
+  const sc1=o.so==='hi'?RED:GRY;
+  s+=`<path d="M${K[0]-18} ${K[1]+50} C ${K[0]-95} ${K[1]+130}, ${K[0]-95} ${K[1]+250}, ${K[0]-36} ${A[1]-30} L${heel[0]+8} ${heel[1]-10} L${heel[0]+20} ${heel[1]-10} L${K[0]-14} ${A[1]-40} C ${K[0]-30} ${K[1]+220}, ${K[0]-26} ${K[1]+120}, ${K[0]-6} ${K[1]+50} Z" fill="${sc1}" stroke="#1E1712" stroke-width="4" opacity="${o.so==='hi'?1:.75}"/>`;
+  // gastrocnêmio (acima do joelho -> calcanhar)
+  const org=bent?[K[0]-60,K[1]-22]:[K[0]-22,K[1]-60], sl=o.slack||0, bul=lerp(120,70,sl);
+  const g1=o.g==='hi'?RED:GRY;
+  const wv=sl>0?` Q ${heel[0]-14+18*sl} ${A[1]-60}, ${heel[0]+2} ${heel[1]-12}`:` L${heel[0]+2} ${heel[1]-12}`;
+  s+=`<path d="M${org[0]} ${org[1]} C ${K[0]-bul} ${K[1]+20}, ${K[0]-bul-10} ${K[1]+170}, ${K[0]-46} ${K[1]+230}${wv} L${heel[0]+12} ${heel[1]-12} L${K[0]-30} ${K[1]+230} C ${K[0]-40} ${K[1]+150}, ${K[0]-30} ${K[1]+30}, ${org[0]+24} ${org[1]+(bent?18:8)} Z" fill="${g1}" stroke="#1E1712" stroke-width="4" opacity="${o.g==='hi'?1:.85}"/>`;
+  if(o.g==='hi') s+=`<path d="M${K[0]-70} ${K[1]+70} q-14 60 4 120" stroke="#FF9A8A" stroke-width="5" fill="none" opacity=".7" stroke-linecap="round"/>`;
+  if(o.ring) s+=`<circle cx="${K[0]-60}" cy="${K[1]+120}" r="${150}" fill="none" stroke="#5BE3C8" stroke-width="7" opacity="${o.ring}"/>`;
+  return s+'</g>';}
+function tagX(x,y,txt,col,u,fg){ if(u<=0) return ''; const w=txt.length*17+44; return G0(x,y,pv(u),`<rect x="${-w/2}" y="-26" width="${w}" height="52" rx="10" fill="${col}" stroke="#1E1712" stroke-width="4"/>${TX(0,10,txt,26,fg||P,{ls:1})}`);}
+function rope(x,y,sl){const L=-260,R=260, my=lerp(0,140,ez(sl));
+  return `<g transform="translate(${x} ${y})"><rect x="${L-30}" y="-120" width="26" height="240" rx="8" fill="${INK}"/><rect x="${R+4}" y="-120" width="26" height="240" rx="8" fill="${INK}"/><path d="M${L} -60 Q 0 ${-60+my*2} ${R-lerp(0,40,sl)} ${-60+lerp(0,90,sl)}" stroke="${Y}" stroke-width="14" fill="none" stroke-linecap="round"/><circle cx="${L}" cy="-60" r="14" fill="${C}"/><circle cx="${R-lerp(0,40,sl)}" cy="${-60+lerp(0,90,sl)}" r="14" fill="${sl>.5?P:C}" stroke="#1E1712" stroke-width="3"/>${TX(0,160,sl>.5?'SOLTOU UMA PONTA':'ESTICADA',32,P,{ls:3})}</g>`;}
+function crowd14(x,y,t,t0){let s='';for(let k=0;k<14;k++){const r=Math.floor(k/7),c=k%7,u=t-(t0+k*.06); if(u>0) s+=G0(x+(c-3)*112,y+r*140,pv(u),guy(0,0,k%2?C:Y,2));} return s;}
+function xrayCard(x,y,u){ if(u<=0) return ''; return G0(x,y,pv(u),`<rect x="-150" y="-260" width="300" height="520" rx="22" fill="#1E1712" stroke="#5BE3C8" stroke-width="5"/>${legX({g:'hi',so:'dim',s:.55,x:-330,y:-640})}${TX(0,240,'RAIO-X',22,'#5BE3C8',{ls:3})}`);}
+
+// ---------- cenas ----------
+// ---------- leg press sentado (de lado, olhando p/ direita) ----------
+// e: 0 pernas esticadas .. 1 joelhos dobrados
+function legpress(who,e,o){
+  o=o||{}; const sc=o.s||1.1, ox=o.x===undefined?-40:o.x, oy=o.y||0, tr=o.shake?Math.sin((o.t||0)*55)*3:0;
+  const hip=[420,FLOOR-250], tu=[-.62,-.78], sh=[hip[0]+238*tu[0],hip[1]+238*tu[1]];
+  const px=lerp(hip[0]+372,hip[0]+225,e)+tr, ft=[px-14,hip[1]-36], ft2=[px-14,hip[1]-48];
+  const kn=ik2(hip,ft,200,190,'y-'), kn2=ik2(hip,ft2,200,190,'y-');
+  const J={hip,sh,head:[sh[0]-44,sh[1]-72],kn1:kn,ft1:ft,kn2,ft2,el1:[sh[0]+70,sh[1]+130],hd1:[hip[0]+34,hip[1]+14],el2:[sh[0]+60,sh[1]+126],hd2:[hip[0]+24,hip[1]+10]};
+  let s=`<g transform="translate(${540+ox} ${FLOOR+oy}) scale(${sc}) translate(-540 ${-FLOOR})">`;
+  s+=`<rect x="180" y="${FLOOR-6}" width="700" height="14" rx="7" fill="${INK}"/>`;
+  s+=`<path d="M300 ${FLOOR} L360 ${FLOOR-210} M360 ${FLOOR-210} H860 M840 ${FLOOR} V${FLOOR-420}" stroke="${BR}" stroke-width="20" stroke-linecap="round" fill="none"/>`;
+  s+=`<rect x="${hip[0]-60}" y="${hip[1]+20}" width="190" height="34" rx="12" fill="${T}" stroke="#1E1712" stroke-width="4"/>`;
+  s+=`<g transform="rotate(${Math.atan2(tu[1],tu[0])*57.3+180} ${hip[0]} ${hip[1]})"><rect x="${hip[0]-10}" y="${hip[1]+30}" width="300" height="38" rx="14" fill="${T}" stroke="#1E1712" stroke-width="4"/></g>`;
+  for(let k=0;k<6;k++) s+=`<rect x="860" y="${FLOOR-60-k*34-(k>=4?0:e*60)}" width="60" height="28" rx="4" fill="${k<4?'#4A3B30':'#8A7A66'}" stroke="#1E1712" stroke-width="3"/>`;
+  s+=`<path d="M${px+20} ${hip[1]-40} H840" stroke="#7A6A58" stroke-width="12"/>`;
+  const gl=o.glow===false?null:[(hip[0]+kn[0])/2+10,(hip[1]+kn[1])/2,110,52];
+  s+=sidePerson(who,J,{face:1,mood:o.mood,glow:gl,glowId:o.gid,fa1:-90,fa2:-90,hrot:-14});
+  s+=`<rect x="${px}" y="${hip[1]-170}" width="34" height="210" rx="10" fill="${Y}" stroke="#1E1712" stroke-width="5"/>`;
+  if(o.sweat){const u=((o.t||0)*1.2)%1; s+=`<text x="${J.head[0]+50}" y="${J.head[1]-40+u*60}" font-size="44" opacity="${1-u}">💦</text>`;}
+  if(o.lbl) s+=G0(560,FLOOR+64,1,`<rect x="-170" y="-32" width="340" height="64" rx="16" fill="${o.lblc||C}" stroke="#1E1712" stroke-width="4"/>${TX(0,12,o.lbl,32,o.lblf||P)}`);
+  return s+'</g>';
+}
+// ciclo de repetição: dobra .9s, empurra (lento se k>0)
+function rep(t,P){const u=((t%P)+P)%P/P; return u<.45?ez(u/.45):1-ez((u-.45)/.55);}
+// contador de repetições com o "tanque"
+function repTank(x,y,n,left,col,lbl,u){ if(u<=0) return ''; const N=n+left; let s=`<rect x="-180" y="-120" width="360" height="240" rx="24" fill="${P}" stroke="#1E1712" stroke-width="6"/>${TX(0,-72,lbl,28,INK)}`;
+  for(let k=0;k<N;k++){const cx=-150+k*(300/(N-1||1)), on=k<n; s+=`<rect x="${cx-11}" y="-40" width="22" height="80" rx="6" fill="${on?col:'none'}" stroke="${on?'#1E1712':BR}" stroke-width="4" ${on?'':'stroke-dasharray="6 5"'}/>`;}
+  s+=TX(0,92,left?`SOBRAM ${left}`:'FALHA 🥵',36,left?T:C);
+  return G0(x,y,pv(u),s);}
+function usProbe(x,y,t){const k=Math.sin(t*2)*6; return `<g transform="translate(${x+k} ${y}) rotate(0)"><rect x="-26" y="-110" width="52" height="110" rx="18" fill="${P}" stroke="#1E1712" stroke-width="5"/><rect x="-34" y="-12" width="68" height="20" rx="6" fill="${INK}"/><path d="M0 -110 q0 -60 60 -80" stroke="${INK}" stroke-width="8" fill="none"/></g>`;}
+function usScreen(x,y,u,mm,head,hc,grow){ if(u<=0) return ''; const th=150+grow*60;
+  return G0(x,y,pv(u),`<rect x="-200" y="-230" width="400" height="460" rx="24" fill="#111" stroke="#1E1712" stroke-width="6"/><path d="M-200 -204 a26 26 0 0 1 26 -26 h348 a26 26 0 0 1 26 26 v30 h-400z" fill="${hc}"/>${TX(0,-184,head,28,P)}
+   <path d="M-140 -130 L140 -130 L170 200 L-170 200 Z" fill="#2A2A2A"/><path d="M-150 -96 Q0 -110 150 -96" stroke="#BBB" stroke-width="6" fill="none"/>
+   <rect x="-150" y="-80" width="300" height="${th}" fill="#555" opacity=".9"/>${[0,1,2,3].map(k=>`<path d="M-140 ${-60+k*th/4} q140 -12 280 0" stroke="#888" stroke-width="3" fill="none"/>`).join('')}
+   <path d="M-150 ${-80+th} Q0 ${-70+th} 150 ${-80+th}" stroke="#DDD" stroke-width="7" fill="none"/>
+   <path d="M120 -80 V${-80+th}" stroke="#5BE3C8" stroke-width="5"/><path d="M108 -80 h24 M108 ${-80+th} h24" stroke="#5BE3C8" stroke-width="5"/>
+   ${mm?TX(0,200,mm,52,'#5BE3C8',{f:'Fraunces'}):''}`);}
+function battery(x,y,lvl,col,lbl,u){ if(u<=0) return ''; const h=260*cl(lvl,0,1); return G0(x,y,pv(u),`<rect x="-90" y="-160" width="180" height="300" rx="22" fill="${P}" stroke="#1E1712" stroke-width="7"/><rect x="-40" y="-186" width="80" height="30" rx="8" fill="#1E1712"/><rect x="-70" y="${120-h}" width="140" height="${h}" rx="12" fill="${col}"/>${TX(0,200,lbl,30,P)}`);}
+function splitFront(t,u1,u2){ // pessoa de frente: perna esquerda FALHA, direita ANTES
+  return G0(540,FLOOR,1.25,frontPerson('ela',{t,arms:'hips'}))+(u1>0?`<ellipse cx="460" cy="${FLOOR-200}" rx="60" ry="120" fill="url(#glowG)" opacity="${cl(u1*3,0,1)}"/>`:'')+(u2>0?`<ellipse cx="620" cy="${FLOOR-200}" rx="60" ry="120" fill="url(#glowV)" opacity="${cl(u2*3,0,1)}"/>`:'')
+   +tagX(260,FLOOR-230,'ATÉ A FALHA',C,u1)+tagX(830,FLOOR-230,'PARA ANTES',T,u2);}
+function crowd18(x,y,t,t0){let s='';for(let k=0;k<18;k++){const r=Math.floor(k/6),c=k%6,u=t-(t0+k*.05); if(u>0) s+=G0(x+(c-2.5)*120,y+r*140,pv(u),guy(0,0,k<12?Y:C,2));} return s;}
+function repBar(x,y,stopAt,N,u,col,lbl,bad){ if(u<=0) return ''; let s=`<rect x="-400" y="-90" width="800" height="180" rx="24" fill="${P}" stroke="#1E1712" stroke-width="6"/>${TX(-380,-44,lbl,30,INK,{a:'start'})}`;
+  for(let k=0;k<N;k++){const cx=-360+k*(720/(N-1)), on=k<stopAt; s+=`<rect x="${cx-24}" y="-14" width="48" height="76" rx="8" fill="${on?col:'none'}" stroke="${on?'#1E1712':BR}" stroke-width="4" ${on?'':'stroke-dasharray="6 5"'}/>`;}
+  s+=TX(380,-44,bad?'✗':'✓',44,bad?R:G,{a:'end'});
+  return G0(x,y,pv(u),s);}
+function eqCard(x,y,u,icon,lbl,val,col){ if(u<=0) return ''; return G0(x,y,pv(u),`<rect x="-210" y="-170" width="420" height="340" rx="30" fill="${P}" stroke="#1E1712" stroke-width="7"/><text x="0" y="-40" text-anchor="middle" font-size="96">${icon}</text>${TX(0,50,lbl,34,INK)}${TX(0,135,val,72,col,{f:'Fraunces'})}`);}
+
+// ---------- cenas ----------
+const SRC='Refalo et al. 2024 · J Sports Sci';
+const duo5=(t,o)=>{o=o||{}; return legpress('ela',rep(t,1.9),{s:.6,x:-262,glow:false,mood:'strain',sweat:true,t,lbl:o.l1||'VOCÊ: FALHA',lblc:C})+legpress('ele',rep(t+.5,1.6),{s:.6,x:262,glow:false,t,lbl:o.l2||'AMIGO: −2',lblc:T});};
+const S=[
+ {ch:'FALHA?', hl:['falha','amigo','duas','antes','quem','cresce','mais'], chips:[[0,'ATÉ A FALHA',C,P,'big'],['amigo','OU PARAR ANTES?',T,P,'big']],
+  draw:(t,w)=>{const am=w.at('amigo'); return legpress('ela',rep(t,1.7),{s:.6,x:-262,glow:false,mood:'strain',sweat:true,t,lbl:'VOCÊ: FALHA',lblc:C})+`<g opacity="${lerp(.3,1,fr(t,am-.3,am+.3))}">${legpress('ele',t>am?rep(t-am,1.6):0,{s:.6,x:262,glow:false,t,lbl:'AMIGO: −2',lblc:T})}</g>`;}},
+ {ch:'O ESTUDO', src:SRC, hl:['2024','dezoito','pessoas','treinavam','anos'], chips:[['dezoito','👥 18 PESSOAS',INK],['treinavam','🏋️ TREINAVAM HÁ ANOS',T]],
+  draw:(t,w)=>crowd18(540,700,t,-.2)+(t>w.at('treinavam')-.2?G0(540,1140,pv(t-w.at('treinavam')+.2),`<rect x="-280" y="-40" width="560" height="80" rx="24" fill="${P}" stroke="#1E1712" stroke-width="5"/>${TX(0,14,'12 homens · 6 mulheres',36,INK)}`):'')},
+ {ch:'O ESTUDO', src:SRC, hl:['oito','semanas','perna','falha','outra','antes'], chips:[['oito','📅 8 SEMANAS · 2× POR SEMANA',INK],['perna','🦵 UMA PERNA DE CADA JEITO',C]], max:2,
+  draw:(t,w)=>{const p=w.at('perna'); if(t<p-.3) return weeks(540,780,Math.round(fr(t,.1,p-.5)*8),8); return splitFront(t,t-w.at('falha')+.2,t-w.at('outra')+.2);}},
+ {ch:'O ESTUDO', src:SRC, hl:['leg','press','extensora','antes','sobravam','uma','duas'], chips:[['leg','🦵 LEG PRESS',INK],['extensora','🦵 EXTENSORA',INK]], max:2,
+  draw:(t,w)=>{const x=w.at('extensora'),sb=w.at('sobravam'); if(t<sb-.3) return t<x-.2?legpress('ele',rep(t,1.6),{s:1.05,x:-40,glow:false}):legext('ele',1-rep(t,1.6),{s:1.1,x:-40,glow:false});
+   return repTank(290,700,8,0,C,'PERNA DA FALHA',t-sb+.3)+repTank(790,700,8,2,T,'PERNA QUE PARA ANTES',t-sb+.1)+legext('ele',1-rep(t,1.6),{s:.7,x:-20,glow:false});}},
+ {ch:'O ESTUDO', src:SRC, hl:['ultrassom','coxa','resultado','já'], chips:[['ultrassom','🔊 ULTRASSOM NA COXA',T]],
+  draw:(t,w)=>legext('ela',0,{s:1.1,x:-170,glow:false})+(t>w.at('ultrassom')-.3?usProbe(470,FLOOR-330,t):'')+usScreen(800,600,t-w.at('ultrassom')-.4,'',  'ESPESSURA',T,0)},
+ {ch:'SIGA', hl:['segue','fôlego','ciência','treino'], chips:[['ciência','🔬 A CIÊNCIA TESTANDO O TREINO',T]],
+  draw:(t,w)=>legpress('ela',rep(t,1.7),{s:1.05,x:20,glow:false})+G0(330,640,pv(t-.1),followBtn(t>w.at('fôlego'),0,0))},
+ {ch:'CANSAÇO', dark:1, hl:['falha','cansa','muito','mais'], chips:[['cansa','🪫 CANSA MUITO MAIS',C]],
+  draw:(t,w)=>{const c=w.at('cansa'); return battery(320,760,lerp(.9,.18,fr(t,c-.2,c+1.2)),C,'FALHA',t-.1)+battery(760,760,lerp(.9,.62,fr(t,c-.2,c+1.2)),G,'PARA ANTES',t-.3);}},
+ {ch:'CANSAÇO', src:SRC, hl:['semana','velocidade','caiu','nove','falha','outra','quatro'], chips:[['velocidade','🐢 VELOCIDADE DE SUBIDA DO PESO',INK]],
+  ev:[['thud','nove'],['pop','quatro']],
+  draw:(t,w)=>{const a=w.at('nove'),b=w.at('outra'); return bars(540,860,[t>a-.2?9.9*ez(fr(t,a-.2,a+.6)):0,t>b?4.4*ez(fr(t,b,b+.6)):0],[C,T],[['FALHA',t>a?'−9,9%':''],['PARA ANTES',t>b+.4?'−4,4%':'']],11,'QUEDA DA VELOCIDADE · SEMANA 1',1.2);}},
+ {ch:'E O MÚSCULO?', hl:['cansaço','músculo'], chips:[['cansaço','🥵 MAIS CANSAÇO',C],['músculo','MAIS MÚSCULO?',INK,P,'big']], max:2,
+  draw:(t,w)=>legpress('ela',rep(t,2.1),{s:1.05,x:-20,mood:'strain',sweat:true,shake:true,t})},
+ {ch:'RESULTADO', src:SRC, hl:['falha','coxa','engrossou','um','oito','milímetro'], chips:[['engrossou','📏 COXA MAIS GROSSA',INK]],
+  ev:[['thud','oito']],
+  draw:(t,w)=>{const a=w.at('oito'); return usScreen(540,800,t-.1,t>a?'+1,8 mm':'','PERNA DA FALHA',C,ez(fr(t,a-.6,a+.3)));}},
+ {ch:'RESULTADO', src:SRC, hl:['parou','antes','um','oito','também','empate'], chips:[],
+  ev:[['thud','oito'],['thud','empate']],
+  draw:(t,w)=>{const a=w.at('oito'),e=w.at('empate'); return G0(290,800,.82,usScreen(0,0,1,'+1,8 mm','FALHA',C,1))+G0(790,800,.82,usScreen(0,0,t-.2,t>a?'+1,8 mm':'','PAROU ANTES',T,ez(fr(t,a-.6,a+.3))))+stamp(540,1180,'EMPATE',G,fr(t,e-.1,e+.5)*1.2,-6,72);}},
+ {ch:'CONCLUSÃO', hl:['falha','cansaço','nenhum','músculo'], chips:[],
+  ev:[['thud','nenhum']],
+  draw:(t,w)=>eqCard(290,720,t-w.at('cansaço')+.3,'🥵','CANSAÇO','MAIS',C)+eqCard(790,720,t-w.at('nenhum')+.2,'💪','MÚSCULO','IGUAL',G)},
+ {ch:'ATENÇÃO', dark:1, hl:['parar','antes','não','cedo','uma','duas','repetições'], chips:[['cedo','⚠️ NÃO É PARAR CEDO',Y,INK]],
+  draw:(t,w)=>{const u=w.at('faltavam'); return repBar(540,620,8,10,t-.2,T,'SOBRAM 1–2 (O DO ESTUDO)',false)+repBar(540,900,4,10,t-w.at('cedo')+.2,GRY,'PARAR NA METADE',true);}},
+ {ch:'RESSALVA', dark:1, src:SRC, hl:['dezoito','pessoas','coxa','própria','perna'], chips:[['dezoito','⚠️ SÓ 18 PESSOAS · SÓ A COXA',Y,INK],['própria','✓ A MESMA PESSOA',T]], max:2,
+  draw:(t,w)=>{const p=w.at('cada')-.3; return t<p?crowd18(540,700,t,-5):splitFront(t,1,1);}},
+ {ch:'NA PRÁTICA', hl:['pare','sobrarem','uma','duas','repetições'], chips:[['pare','✋ PARE AQUI',T],['sobrarem','🔋 SOBRANDO 1–2',G]], max:2,
+  draw:(t,w)=>legpress('ele',rep(t,1.7),{s:1.05,x:-20})+repTank(800,560,8,2,T,'SUA SÉRIE',t-w.at('sobrarem')+.2)},
+ {ch:'E VOCÊ?', hl:['você','falha','antes','comenta'], chips:[['você','E VOCÊ?',INK,P,'big'],['comenta','💬 COMENTA AQUI',C]],
+  draw:(t,w)=>duo5(t)+`<text x="540" y="${660+Math.sin(t*3)*14}" text-anchor="middle" font-family="Fraunces" font-weight="800" font-size="170" fill="${Y}" stroke="#1E1712" stroke-width="5">?</text>`},
+];
+
+// ---------- montagem ----------
+function wordsOf(i){return (window.WORDS||[])[i]||[]}
+function at(i,key){ // instante (s, relativo à cena) de uma âncora
+  if(typeof key==='number') return key;
+  const W=wordsOf(i), L=window.LEAD||0; const k=W.findIndex(w=>w.w.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'').startsWith(key));
+  return k<0?0:L+W[k].s;
+}
+function build(i){
+  const box=document.getElementById('chips'); box.innerHTML='';
+  S[i].chips.forEach(c=>{
+    let el;
+    if(typeof c[0]==='object'&&c[0].tmr){el=document.createElement('div');el.className='ctr';el.style.background='#E0A93B';el.innerHTML=`<div class="n" style="color:#2B2118"><span>0:00</span></div><div class="l">⏱ ${c[0].tmr<60?c[0].tmr+' SEGUNDOS':c[0].tmr===60?'1 MINUTO':'1 MIN E MEIO'}</div>`;el.dataset.tmr=c[0].tmr;el.dataset.a=0;}
+    else if(typeof c[0]==='object'){el=document.createElement('div');el.className='ctr';el.innerHTML=`<div class="n"><span>1</span> <small>/${c[0].ctr}</small></div><div class="l">${c[0].lbl}</div>`;el.dataset.ctr=c[0].ctr;el.dataset.a=0;}
+    else{el=document.createElement('div');el.className='chip'+(c[4]?' '+c[4]:'');el.textContent=c[1];el.style.background=c[2];if(c[3])el.style.color=c[3];el.dataset.a=at(i,c[0]);}
+    box.appendChild(el);
+  });
+  if(S[i].note){const n=document.createElement('div');n.className='note';n.id='note';n.textContent=S[i].note[1];n.style.left='50%';n.style.top='1080px';n.style.transform='translateX(-50%)';n.dataset.a=at(i,S[i].note[0])+.6;box.appendChild(n);}
+}
+function popv(u){if(u<0)return null;if(u>=.35)return 1;const x=u/.35;return x<.6?.3+.78*(x/.6):1.08-.08*((x-.6)/.4);}
+window.DURS=null; let built=-1, bw=null;
+window.seek=function(i,t){
+  if(built!==i||bw!==window.WORDS){build(i);built=i;bw=window.WORDS;}
+  const dur=(window.DURS&&window.DURS[i])||6;
+  document.getElementById('world').style.transform=`scale(${1+0.035*Math.min(1,t/dur)})`;
+  const CH=document.getElementById('chap'); document.body.classList.toggle('dark',!!S[i].dark); if(S[i].ch){CH.style.display='block';CH.textContent=S[i].ch;}else CH.style.display='none'; document.getElementById('src').textContent=S[i].src||'';
+  const w={at:k=>at(i,k)};
+  document.getElementById('char').innerHTML=DEF+S[i].draw(t,w);
+  const ALL=[...document.querySelectorAll('#chips>*')]; const MX=S[i].max||99;
+  const shown=ALL.filter(el=>t>=+el.dataset.a); const hide=new Set(shown.length>MX?shown.slice(1,shown.length-(MX-1)):[]);
+  ALL.forEach(el=>{
+    if(hide.has(el)){el.style.display='none';return;}
+    const a=+el.dataset.a, v=popv(t-a);
+    if(v===null){el.style.display='none';return;}
+    el.style.display=el.id==='note'?'block':(el.className.startsWith('ctr')?'block':'inline-block');
+    if(el.id==='note'){el.style.transform=`translateX(-50%) scale(${v})`;}else el.style.transform=`scale(${v})`;
+    if(el.dataset.tmr){const N=+el.dataset.tmr; const v2=Math.max(0,Math.min(N,(t-.3)/(dur-1.0)*N)); const s2=Math.floor(v2); el.querySelector('span').textContent=Math.floor(s2/60)+':'+String(s2%60).padStart(2,'0');}
+    if(el.dataset.ctr){const n=+el.dataset.ctr, t0=.2, t1=dur-.7; const c=Math.max(1,Math.min(n,1+Math.floor((t-t0)/(t1-t0)*n))); el.querySelector('span').textContent=c;}
+  });
+  const W=wordsOf(i), tr=t-(window.LEAD||0), sub=document.getElementById('sub');
+  let cur=null; W.forEach(x=>{if(tr>=x.s-0.03)cur=x;});
+  if(!cur||tr>cur.e+0.6){sub.innerHTML='';}else{
+    const raw=cur.w.replace(/[.,!?…:;]/g,''); const low=raw.toLowerCase();
+    const k=(S[i].hl||[]).some(h=>low.startsWith(h));
+    sub.innerHTML=`<span class="${k?'k':''}">${raw.charAt(0).toUpperCase()+raw.slice(1)}</span>`;
+  }
+};
+window.lastEnd=function(i){return 0};
+window.events=function(i){ // sons: chips e contadores
+  build(i); built=i; const dur=(window.DURS&&window.DURS[i])||6; const ev=[];
+  document.querySelectorAll('#chips>*').forEach(el=>{ev.push(['pop',+el.dataset.a]);
+    if(el.dataset.ctr){const n=+el.dataset.ctr,t0=.2,t1=dur-.7;for(let c=2;c<=n;c++)ev.push(['tick',t0+(c-1)/n*(t1-t0)]);}});
+  (S[i].ev||[]).forEach(e=>ev.push([e[0],at(i,e[1])]));
+  return ev;
+};
+seek(0,0);
+</script></body></html>
