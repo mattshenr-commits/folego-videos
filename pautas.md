@@ -22,7 +22,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 ## Por dentro do treino — um estudo, quem ganha?
 | # | Pauta | Status |
 |---|---|---|
-| 05 | Treinar até a falha ou parar antes? | pronto (2026-12-23, aguardando aprovação) |
+| 05 | Treinar até a falha ou parar antes? | postado (2026-12-23, só Instagram; YouTube pendente) |
 | 06 | Puxada aberta ou fechada: qual cresce mais as costas? | fila |
 | 07 | Máquina ou peso livre? | fila |
 | 08 | Proteína antes ou depois do treino? | fila |
@@ -50,3 +50,4 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 2026-12-22 | Série verde #05 · Agachamento 30 dias | IG 17936675835167653 · YT Acexo2bJ6FY |
 | 2026-12-22 | Erros comuns #01 · Perdeu 1 kg no treino? Era água | IG 18147639511522557 · YT pendente (limite diário de upload da Windsor) |
 | 2026-12-23 | Série verde #06 · Afundo 30 dias | IG 17959456752341204 · YT fEgXvyu3wMU |
+| 2026-12-23 | Por dentro do treino #05 · Até a falha ou parar antes? | IG 18122445290008017 · YT pendente (limite diário de upload da Windsor) |
