@@ -9,3 +9,4 @@ Formato: data · hora · peça · redes · ids
 - LinkedIn: só EP.01.
 
 ## Registro
+- 2026-12-24 · 12:00 · Corte EP06 (Instrumentação) · Instagram · id 17993382852094562
