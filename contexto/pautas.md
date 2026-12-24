@@ -12,8 +12,8 @@ Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a p
 | 2026-12-22 | 19:00 | Vila Entrelinhas | Dívida parte 2: "Quem é a Raposa? Pode ser você" (quem empresta ao governo: bancos, fundos, previdência, estrangeiros e quem compra Tesouro Direto) | vila_divida1 | postado 22/12 19:00 · IG 18132673555915115 (https://www.instagram.com/reel/DhRE6J4JUg-/) · YT pendente (limite diário do Windsor) |
 | 2026-12-23 | 12:00 | Seu bolso | "A ceia de Natal ficou mais cara? O tomate subiu 172%" | branco_salario | postado 23/12 16:20 (OK chegou depois das 12h) · IG 18119139941232341 · YT pendente (limite diário do Windsor) |
 | 2026-12-23 | 19:00 | Polêmico | Escala 5x2 começou: bom ou ruim? Os dois lados | branco_maioridade | postado 23/12 19:00 · IG 18109281287010450 · YT pendente (limite diário do Windsor) |
-| 2026-12-24 | 12:00 | Recorte | Buffett: "O maior investidor do mundo morreu. 5 lições" | branco_salario (novo layout, sem foto) | pronto (gerado 24/12 06:05, aguardando OK) |
-| 2026-12-24 | 19:00 | Vila Entrelinhas | "Por que tudo fica mais caro no Natal?" (oferta e demanda) | vila_divida1 | pronto (gerado 24/12 06:05, aguardando OK) |
+| 2026-12-24 | 12:00 | Recorte | Buffett: "O maior investidor do mundo morreu. 5 lições" | branco_salario (novo layout, sem foto) | postado 24/12 12:00 · IG 18124919633076888 · YT pendente (limite diário do Windsor) |
+| 2026-12-24 | 19:00 | Vila Entrelinhas | "Por que tudo fica mais caro no Natal?" (oferta e demanda) | vila_divida1 | pronto (aprovado 24/12, publica às 19:00) |
 | 2026-12-25 | 12:00 | Recorte | Salário: "O tomate subiu 172%. E o seu salário?" | branco_salario | fila |
 | 2026-12-25 | 19:00 | Recorte | Vila Dívida parte 1: "O Brasil deve R$ 11 tri. Isso é ruim?" | vila_divida1 | fila |
 | 2026-12-26 | 12:00 | Polêmico | Taxar os super-ricos: os dois lados | branco_maioridade | fila |
