@@ -1,0 +1,5 @@
+out/
+aud/
+__pycache__/
+*.html
+*.log
