@@ -8,7 +8,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 |---|---|---|
 | 05 | Agachamento livre (sem peso) | postado (2026-12-22) |
 | 06 | Afundo / passada | postado (2026-12-23) |
-| 07 | Polichinelo | pronto (2026-12-24, aguardando aprovação) |
+| 07 | Polichinelo | postado (2026-12-24) |
 | 08 | Abdominal bicicleta | fila |
 | 09 | Flexão na parede (iniciante) | fila |
 | 10 | Perdigueiro (lombar) | fila |
@@ -23,7 +23,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | # | Pauta | Status |
 |---|---|---|
 | 05 | Treinar até a falha ou parar antes? | postado (2026-12-23, só Instagram; YouTube pendente) |
-| 06 | Puxada aberta ou fechada: qual cresce mais as costas? | pronto (2026-12-24, aguardando aprovação) |
+| 06 | Puxada aberta ou fechada: qual cresce mais as costas? | aprovado (2026-12-24, publica às 19:00) |
 | 07 | Máquina ou peso livre? | fila |
 | 08 | Proteína antes ou depois do treino? | fila |
 | 09 | Creatina funciona em quem não treina? | fila |
@@ -51,3 +51,4 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 2026-12-22 | Erros comuns #01 · Perdeu 1 kg no treino? Era água | IG 18147639511522557 · YT pendente (limite diário de upload da Windsor) |
 | 2026-12-23 | Série verde #06 · Afundo 30 dias | IG 17959456752341204 · YT fEgXvyu3wMU |
 | 2026-12-23 | Por dentro do treino #05 · Até a falha ou parar antes? | IG 18122445290008017 · YT pendente (limite diário de upload da Windsor) |
+| 2026-12-24 | Série verde #07 · Polichinelo 30 dias | IG 18115018979326509 · YT O0IkTueniRo |
