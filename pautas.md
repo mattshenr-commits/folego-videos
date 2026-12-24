@@ -23,7 +23,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | # | Pauta | Status |
 |---|---|---|
 | 05 | Treinar até a falha ou parar antes? | postado (2026-12-23, só Instagram; YouTube pendente) |
-| 06 | Puxada aberta ou fechada: qual cresce mais as costas? | aprovado (2026-12-24, publica às 19:00) |
+| 06 | Puxada aberta ou fechada: qual cresce mais as costas? | postado (2026-12-24, só Instagram; YouTube pendente) |
 | 07 | Máquina ou peso livre? | fila |
 | 08 | Proteína antes ou depois do treino? | fila |
 | 09 | Creatina funciona em quem não treina? | fila |
@@ -52,3 +52,4 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 2026-12-23 | Série verde #06 · Afundo 30 dias | IG 17959456752341204 · YT fEgXvyu3wMU |
 | 2026-12-23 | Por dentro do treino #05 · Até a falha ou parar antes? | IG 18122445290008017 · YT pendente (limite diário de upload da Windsor) |
 | 2026-12-24 | Série verde #07 · Polichinelo 30 dias | IG 18115018979326509 · YT O0IkTueniRo |
+| 2026-12-24 | Por dentro do treino #06 · Puxada aberta ou fechada? | IG 18120034835275251 · YT pendente (limite diário de upload da Windsor) |
