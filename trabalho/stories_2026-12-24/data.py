@@ -1,0 +1,43 @@
+# -*- coding: utf-8 -*-
+DATA = "QUINTA · 24 DE DEZEMBRO DE 2026"
+STORIES = [
+ [
+  dict(kind='capa', say="Contexto do Dia. Quinta-feira, vinte e quatro de dezembro, véspera de Natal. As dez notícias de ontem que você precisa saber. Começando pelo Brasil."),
+  dict(n='01', cat='BRASIL', icon='pessoa', head='Lula anuncia mais 10 ministros',
+       why='Camilo Santana vai para a Casa Civil. São 18 nomes confirmados para o governo que começa em janeiro; faltam as pastas dos partidos aliados.', src='O Tempo, Agência Brasil',
+       say="O presidente Lula anunciou mais dez ministros do novo governo, com Camilo Santana na Casa Civil. Já são dezoito nomes confirmados."),
+  dict(n='02', cat='BRASIL', icon='banco', head='Trabuco monta a equipe da Fazenda',
+       why='Samuel Pessôa, George Santoro, Felipe Salto e Laura Carvalho foram anunciados para secretarias do ministério.', src='BPMoney, InfoMoney',
+       say="O futuro ministro da Fazenda, Luiz Carlos Trabuco, apresentou a equipe, com nomes como Samuel Pessôa, Felipe Salto e Laura Carvalho."),
+  dict(n='03', cat='BRASIL', icon='grafico', head='Bolsa sobe 0,63% e dólar fecha a R$ 5,65',
+       why='O Ibovespa fechou perto dos 167 mil pontos, com Petrobras, Vale e bancos. A bolsa fica fechada hoje e amanhã.', src='BPMoney, Floresta Notícias',
+       say="A bolsa subiu e fechou perto dos cento e sessenta e sete mil pontos, e o dólar caiu para cinco reais e sessenta e cinco. Hoje e amanhã a bolsa não abre."),
+  dict(n='04', cat='BRASIL', icon='martelo', head='Dino suspende trecho da previdência de SP',
+       why='A liminar volta a regra mais branda de aposentadoria para policiais civis mulheres. Ainda vai ao plenário do STF.', src='Blog do Lago, STF',
+       say="No Supremo, o ministro Flávio Dino suspendeu, em liminar, um trecho da reforma da previdência paulista sobre a aposentadoria de policiais civis mulheres. A decisão ainda vai ao plenário."),
+ ],
+ [
+  dict(n='05', cat='MUNDO', icon='chip', head='Nvidia sobe 4,4% e puxa Wall Street',
+       why='Notícias falam em pedido de US$ 250 bilhões em chips pela SpaceX (sem confirmação das empresas). Nasdaq +1,14%, S&P 500 +0,82%.', src='The Motley Fool, Eurasia Business News',
+       say="No mundo: Wall Street subiu, puxada pela Envídia, que avançou mais de quatro por cento com notícias de uma encomenda bilionária de chips pela Spêiss Éks, ainda sem confirmação."),
+  dict(n='06', cat='MUNDO', icon='globo', head='Trump critica lei de chips contra a China',
+       why='Disse ao WSJ que o projeto pode causar "uma guerra comercial em larga escala". Ele tem até 1º de janeiro para decidir.', src='Eurasia Business News, The Motley Fool',
+       say="Trâmpi disse que a lei que restringe a venda de chips para a China pode causar uma guerra comercial. Ele tem até primeiro de janeiro para decidir se assina."),
+  dict(n='07', cat='MUNDO', icon='grafico_baixa', head='Petróleo cai cerca de 3,5%',
+       why='O Brent fechou a US$ 90,65 depois de Trump dizer que não há ação militar contra o Irã planejada "por ora".', src='Eurasia Business News, BPMoney',
+       say="E o petróleo caiu cerca de três e meio por cento, depois que Trâmpi disse que não planeja, por enquanto, uma ação militar contra o Irã."),
+ ],
+ [
+  dict(n='08', cat='CRIPTO', icon='bitcoin', head='Bitcoin volta perto de US$ 47 mil',
+       why='Subiu de manhã, mas devolveu parte da alta ao longo do dia. Ainda está mais de 20% abaixo de um mês atrás.', src='Fortune, The Company Chronicle',
+       say="Nas criptomoedas: o bitcoin voltou para perto dos quarenta e sete mil dólares, mas devolveu parte da alta ao longo do dia."),
+  dict(n='09', cat='CRIPTO', icon='diamante', head='Ethereum volta acima de US$ 1.500',
+       why='O ether passou dos US$ 1.500 na manhã de quarta, acompanhando a alta do bitcoin.', src='Fortune, The Company Chronicle',
+       say="O ethereum voltou a passar dos mil e quinhentos dólares, acompanhando o bitcoin."),
+  dict(n='10', cat='CRIPTO', icon='cadeado', head='Cripto para sancionados cai 32%',
+       why='A TRM Labs estima US$ 59,9 bilhões recebidos por alvos de sanções em 2026; stablecoins foram quase 90%.', src='The Block, TRM Labs',
+       say="E um levantamento mostrou que o dinheiro em cripto enviado a alvos de sanções caiu trinta e dois por cento neste ano. Quase tudo passou por stablecoins."),
+  dict(kind='entrelinhas', text='Véspera de Natal com bolsa em alta e petróleo em queda. A lei dos chips, que Trump decide até 1º de janeiro, é o risco do Ano-Novo.',
+       say="Nas entrelinhas: véspera de Natal com bolsa em alta e petróleo em queda. Mas a lei dos chips, que Trâmpi decide até primeiro de janeiro, é o risco do Ano-Novo. Feliz Natal, e segue o Contexto Entrelinhas."),
+ ],
+]
