@@ -9,7 +9,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 05 | Agachamento livre (sem peso) | postado (2026-12-22) |
 | 06 | Afundo / passada | postado (2026-12-23) |
 | 07 | Polichinelo | postado (2026-12-24) |
-| 08 | Abdominal bicicleta | fila |
+| 08 | Abdominal bicicleta | postado (2026-12-25, só Instagram; YouTube pendente) |
 | 09 | Flexão na parede (iniciante) | fila |
 | 10 | Perdigueiro (lombar) | fila |
 | 11 | Subir escada 10 min | fila |
@@ -37,7 +37,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | # | Pauta | Status |
 |---|---|---|
 | 01 | "Perdeu 1 kg no treino? Era água" (versão 2) | postado (2026-12-22, só Instagram; YouTube pendente) |
-| 02 | Abdominal com o pescoço puxado | fila |
+| 02 | Abdominal com o pescoço puxado | postado (2026-12-25, só Instagram; YouTube pendente) |
 | 03 | Agachamento com o calcanhar subindo | fila |
 | 04 | Beber só quando dá sede no treino longo | fila |
 | 05 | Alongar parado antes de correr | fila |
@@ -53,3 +53,5 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 2026-12-23 | Por dentro do treino #05 · Até a falha ou parar antes? | IG 18122445290008017 · YT pendente (limite diário de upload da Windsor) |
 | 2026-12-24 | Série verde #07 · Polichinelo 30 dias | IG 18115018979326509 · YT O0IkTueniRo |
 | 2026-12-24 | Por dentro do treino #06 · Puxada aberta ou fechada? | IG 18120034835275251 · YT pendente (limite diário de upload da Windsor) |
+| 2026-12-25 | Série verde #08 · Abdominal bicicleta 30 dias | IG 18133640864315427 · YT pendente (limite diário de upload da Windsor) |
+| 2026-12-25 | Erros comuns #02 · Abdominal com o pescoço puxado | IG 17953861815369015 · YT pendente (limite diário de upload da Windsor) |
