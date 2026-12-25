@@ -1,0 +1,43 @@
+# -*- coding: utf-8 -*-
+DATA = "SEXTA · 25 DE DEZEMBRO DE 2026"
+STORIES = [
+ [
+  dict(kind='capa', say="Contexto do Dia. Sexta-feira, vinte e cinco de dezembro, dia de Natal. As dez notícias que você precisa saber. Começando pelo Brasil."),
+  dict(n='01', cat='BRASIL', icon='balao', head='Lula fala em facções e custo de vida no Natal',
+       why='No pronunciamento, prometeu enfrentar facções e milícias e admitiu que o custo de vida "ainda está alto". Não detalhou como pagar as promessas para 2027.', src='TV Sim Brasil, InfoMoney',
+       say="No pronunciamento de Natal, o presidente Lula prometeu enfrentar facções e milícias em 2027, e admitiu que o custo de vida ainda está alto."),
+  dict(n='02', cat='BRASIL', icon='cifrao', head='Salário mínimo vai a R$ 1.743',
+       why='O decreto saiu em edição extra do Diário Oficial. São R$ 122 a mais, cerca de 7,5%, a partir de 1º de janeiro.', src='Agência Brasil (via Diário do Comércio), Correio da Manhã',
+       say="O decreto do novo salário mínimo foi publicado: a partir de janeiro, o piso sobe para mil setecentos e quarenta e três reais."),
+  dict(n='03', cat='BRASIL', icon='escudo', head='Fachin repudia plano de ataques ao STF',
+       why='A operação Ante Impetum, da Polícia Civil do DF, investiga 15 pessoas em 8 estados. O Planalto diz que a segurança da posse, em 5 de janeiro, está garantida.', src='CNN Brasil, Estadão (via Seu Dinheiro), São Joaquim Online',
+       say="O presidente do Supremo, Edson Fachin, repudiou planos de ataques contra ministros e prédios públicos, investigados pela Polícia Civil do Distrito Federal em oito estados."),
+  dict(n='04', cat='BRASIL', icon='congresso', head='Wellington Dias será líder do governo no Senado',
+       why='Ele deixa o Ministério do Desenvolvimento Social e volta ao Senado em 2027 para liderar o governo na Casa.', src='CNN Brasil, Folhapress',
+       say="E Wellington Dias vai deixar o Ministério do Desenvolvimento Social para ser o líder do governo no Senado a partir de 2027."),
+ ],
+ [
+  dict(n='05', cat='MUNDO', icon='grafico', head='Wall Street sobe na véspera de Natal',
+       why='Na sessão mais curta, o Dow Jones subiu 0,86%, o S&P 500 0,71% e a Nasdaq 0,63%.', src='Reuters (via N Globe), The Motley Fool',
+       say="No mundo: as bolsas americanas subiram na sessão curta da véspera de Natal. O Dau Djôns avançou quase um por cento."),
+  dict(n='06', cat='MUNDO', icon='globo', head='EUA e China estendem trégua comercial',
+       why='A trégua foi prorrogada por mais seis meses. A extensão foi anunciada pelos EUA e confirmada pela China.', src='Reuters (via Yahoo Finance), Fox Business',
+       say="Estados Unidos e China prorrogaram a trégua comercial por mais seis meses, o que animou os investidores."),
+  dict(n='07', cat='MUNDO', icon='chip', head='Trump diz que vai assinar lei dos chips',
+       why='A lei restringe a venda dos chips de IA mais avançados à China. Trump disse que não vai vetar; a China ameaça "contramedidas firmes".', src='NBC News (via Fox Business e Reuters)',
+       say="Mas Trâmpi disse que vai assinar a lei que restringe a venda de chips de inteligência artificial para a China. Pequim ameaça responder."),
+ ],
+ [
+  dict(n='08', cat='CRIPTO', icon='bitcoin', head='Bitcoin volta a passar de US$ 48 mil',
+       why='Subiu cerca de 2% na manhã de quinta. Ainda está mais de 20% abaixo de um mês atrás.', src='Fortune',
+       say="Nas criptomoedas: o bitcoin subiu cerca de dois por cento e voltou a passar dos quarenta e oito mil dólares."),
+  dict(n='09', cat='CRIPTO', icon='diamante', head='Ethereum perto de US$ 1.560',
+       why='O ether acompanhou a alta do bitcoin na véspera de Natal.', src='Fortune, InflowScan (via Vufine)',
+       say="O ethereum acompanhou e chegou perto dos mil quinhentos e sessenta dólares."),
+  dict(n='10', cat='CRIPTO', icon='relogio', head='US$ 12 bi em opções vencem hoje',
+       why='Cerca de US$ 12 bilhões em opções de bitcoin vencem no Natal, às 5h de Brasília. Vencimentos assim costumam mexer com o preço.', src='FinanceFeeds, investingLive',
+       say="E hoje, no Natal, vencem cerca de doze bilhões de dólares em opções de bitcoin, o que pode mexer com o preço."),
+  dict(kind='entrelinhas', text='Trégua com a China de um lado, lei dos chips do outro. O mercado comemorou a primeira, mas a resposta de Pequim pode pesar em 2027.',
+       say="Nas entrelinhas: a trégua com a China animou o mercado, mas a lei dos chips pode trazer uma resposta de Pequim em 2027. Feliz Natal, e segue o Contexto Entrelinhas."),
+ ],
+]
