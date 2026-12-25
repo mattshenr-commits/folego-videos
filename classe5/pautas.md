@@ -10,3 +10,4 @@ Formato: data · hora · peça · redes · ids
 
 ## Registro
 - 2026-12-24 · 12:00 · Corte EP06 (Instrumentação) · Instagram · id 17993382852094562
+- 2026-12-25 · 18:52 · Corte EP10 (Isométrico) · Instagram · id 18535126366099469 (OK veio após 11:30)
