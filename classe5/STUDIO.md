@@ -38,6 +38,7 @@ Todos os scripts rodam de dentro de `~/c5` (as fontes vêm de `node_modules/`).
 
 ## Corte do dia (12h)
 `python3 <studio>/corte.py <repo>/classe5/cortes/epNN.json corte_epNN.mp4 --max 55` → corta no fim de uma cena e acrescenta o cartão "Continua · episódio completo no perfil". Confira 2 quadros (início e cartão).
+**Capa do corte (obrigatória)**: todo corte sai com capa. `python3 <studio>/capa_corte.py <repo>/classe5/cortes/epNN.json capa_corte_epNN.jpg --titulo "linha 1|linha 2|*linha laranja" --rodape "DISCIPLINA · TERMO" [--t 1.0] [--crop x,y,w,h]` (tag "CORTE · EP. NN" automática, desenho = quadro do gancho). Título = gancho do corte em 2–3 linhas curtas. OLHE a capa (texto inteiro, desenho sem legenda nem carimbo do vídeo) antes de mandar. Vai para `classe5/capas/capa_corte_epNN.jpg` e é publicada com `cover_url`.
 Legenda do corte: gancho do episódio em 1 linha + 2–3 bullets do que aparece + "Episódio completo no perfil (EP. NN)" + pergunta para comentar + 6–8 hashtags.
 
 ## Legendas (episódio)
@@ -49,7 +50,7 @@ Legenda do corte: gancho do episódio em 1 linha + 2–3 bullets do que aparece 
 
 ## Publicação
 1. Copie o mp4 para `classe5/reels/` e a capa para `classe5/capas/`, commit e push na `main`; confira HTTP 200 em `https://raw.githubusercontent.com/mattshenr-commits/folego-videos/main/classe5/reels/<arquivo>`.
-2. **Instagram** `instagram_create_video_post`: conta `17841448936807881`, `video_url` raw, `cover_url` raw da capa, `share_to_feed: true`. Publica na hora.
+2. **Instagram** `instagram_create_video_post`: conta `17841448936807881`, `video_url` raw, `cover_url` raw da capa (episódio **e corte**: nunca publique sem capa), `share_to_feed: true`. Publica na hora.
 3. **LinkedIn** (dias úteis, só o episódio das 19h) `linkedin_organic_create_video_post`: conta `145576532`, `video_url` raw, `title` e `commentary`. Se voltar `video_urn` (processando), chame de novo com o `video_urn` alguns minutos depois.
 4. **YouTube**: o plano trial do Windsor permite 1 upload/dia para a conta inteira (Fôlego e Contexto também usam). Não tente; mande ao Mateus o título e a descrição para ele subir à mão. Se ele avisar que assinou o plano pago: `youtube_upload_video`, conta `254253`, público, `made_for_kids: false`, `category_id: "27"`.
 5. **TikTok**: manual (o Mateus posta).
