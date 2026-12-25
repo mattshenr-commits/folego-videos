@@ -14,8 +14,8 @@ Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a p
 | 2026-12-23 | 19:00 | Polêmico | Escala 5x2 começou: bom ou ruim? Os dois lados | branco_maioridade | postado 23/12 19:00 · IG 18109281287010450 · YT pendente (limite diário do Windsor) |
 | 2026-12-24 | 12:00 | Recorte | Buffett: "O maior investidor do mundo morreu. 5 lições" | branco_salario (novo layout, sem foto) | postado 24/12 12:00 · IG 18124919633076888 · YT pendente (limite diário do Windsor) |
 | 2026-12-24 | 19:00 | Vila Entrelinhas | "Por que tudo fica mais caro no Natal?" (oferta e demanda) | vila_divida1 | postado 24/12 19:00 · IG 18084327977726349 · YT pendente (limite diário do Windsor) |
-| 2026-12-25 | 12:00 | Recorte | Salário: "O tomate subiu 172%. E o seu salário?" | branco_salario | fila |
-| 2026-12-25 | 19:00 | Recorte | Vila Dívida parte 1: "O Brasil deve R$ 11 tri. Isso é ruim?" | vila_divida1 | fila |
+| 2026-12-25 | 12:00 | Recorte | Salário: "O tomate subiu 172%. E o seu salário?" | branco_salario | pronto (aguardando OK) |
+| 2026-12-25 | 19:00 | Recorte | Vila Dívida parte 1: "O Brasil deve R$ 11 tri. Isso é ruim?" | vila_divida1 | pronto (aguardando OK) |
 | 2026-12-26 | 12:00 | Polêmico | Taxar os super-ricos: os dois lados | branco_maioridade | fila |
 | 2026-12-26 | 19:00 | Vila Entrelinhas | Dívida parte 3: "Dá pra pagar?" (custo dos juros, superávit, crescimento) | vila_divida1 | fila |
 | 2026-12-27 | 12:00 | Recorte | Malthus: "Ele previu a fome do mundo. Errou?" | serie_ep03_malthus | fila |
