@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'AB';src:url('FONT_AB')}
+@font-face{font-family:'IT';font-weight:400;src:url('FONT_400')}
+@font-face{font-family:'IT';font-weight:600;src:url('FONT_600')}
+@font-face{font-family:'IT';font-weight:800;src:url('FONT_800')}
+html,body{margin:0;width:540px;height:960px;overflow:hidden;background:#fff}
+body{font-family:'IT';color:#0A0A0A}
+.ab{font-family:'AB'}
+.frame{position:absolute;inset:0;padding:34px 32px 28px;box-sizing:border-box;z-index:5}
+.head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #0A0A0A;padding-bottom:12px;background:#fff}
+.logo{font-family:'AB';font-size:22px;letter-spacing:-.4px;line-height:1}.logo span{color:#1F3FE0}
+.tag{background:#FFD60A;font-weight:800;font-size:12px;padding:5px 10px;letter-spacing:1px}
+.scene{position:absolute;left:32px;right:32px;top:104px;bottom:96px;display:none;flex-direction:column;justify-content:center;gap:18px}
+.h1{font-weight:800;font-size:44px;line-height:1;letter-spacing:-1.2px;margin:0}
+.hl{background:#1F3FE0;color:#fff;padding:0 8px;display:inline-block;transform:rotate(-1.5deg)}
+.yl{background:#FFD60A;padding:0 6px}
+.lab{font-weight:800;font-size:13px;letter-spacing:1.5px}
+.pill{align-self:flex-start;background:#0A0A0A;color:#FFD60A;font-weight:800;font-size:14px;letter-spacing:1.5px;padding:7px 12px}
+.card{border:3px solid #0A0A0A;padding:12px 14px;display:flex;flex-direction:column;gap:6px;background:#fff}
+.big{font-family:'AB';line-height:1}
+.caps{position:absolute;left:24px;right:24px;bottom:96px;height:120px;display:flex;align-items:center;justify-content:center;text-align:center;z-index:6}
+.caps .box{font-weight:800;font-size:30px;line-height:1.25;letter-spacing:-.5px}
+.caps .w{padding:0 4px;border-radius:4px}
+.caps .on{background:#FFD60A}
+.foot{position:absolute;left:32px;right:32px;bottom:26px;display:flex;flex-direction:column;gap:10px;z-index:6}
+.bars{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}.bars div{height:5px;background:#E2E2E2}
+.fl{display:flex;justify-content:space-between;font-weight:600;font-size:12px}
+.a,.pop{opacity:0}
+.icn{width:70px;height:70px}
+.red{color:#C62828}
+.gbar{fill:#FFD60A;stroke:#0A0A0A;stroke-width:4}
+
+.scene{bottom:250px;justify-content:center}
+.stage{position:relative;height:470px;flex:none}
+.stage>*{position:absolute}
+.lbl{font-family:'AB';font-size:17px;background:#0A0A0A;color:#fff;padding:4px 9px;white-space:nowrap}
+.stamp{font-family:'AB';color:#1F3FE0;border:5px solid #1F3FE0;padding:4px 14px;white-space:nowrap;transform:rotate(-6deg);display:inline-block;background:rgba(255,255,255,.85)}
+.caps{bottom:120px;height:96px}
+.caps .box{font-family:'AB';font-weight:400;font-size:27px;line-height:1.15;background:#FFD60A;border:3px solid #0A0A0A;padding:8px 14px;box-shadow:5px 5px 0 #0A0A0A;max-width:430px;transform:rotate(-1deg)}
+.caps .box:empty{display:none}
+.chip{width:34px;height:34px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<filter id="wob" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+<symbol id="tucano" viewBox="0 0 160 190"><g stroke="#0A0A0A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M52 178 L48 188 M64 178 L68 188" stroke="#FFD60A" stroke-width="6"/>
+ <ellipse cx="58" cy="122" rx="40" ry="56" fill="#0A0A0A"/>
+ <ellipse cx="60" cy="128" rx="24" ry="36" fill="#fff"/>
+ <path d="M60 92 L52 100 L60 106 L68 100 Z M60 106 L54 134 L60 142 L66 134 Z" fill="#1F3FE0" stroke-width="3"/>
+ <circle cx="62" cy="56" r="32" fill="#0A0A0A"/>
+ <circle cx="70" cy="50" r="11" fill="#fff"/><circle cx="72" cy="51" r="4.5" fill="#0A0A0A" stroke="none"/>
+ <path d="M86 42 Q150 30 156 66 Q128 76 88 70 Z" fill="#FFD60A"/>
+ <path d="M140 38 Q156 46 156 66 Q146 70 140 68 Q146 52 140 38 Z" fill="#0A0A0A" stroke-width="2"/>
+ <path d="M88 56 Q120 54 150 60" fill="none" stroke-width="2.5"/>
+</g></symbol>
+<symbol id="formiga" viewBox="0 0 100 80"><g stroke="#0A0A0A" stroke-width="3.5" stroke-linecap="round" fill="none">
+ <path d="M38 50 L28 72 M44 52 L44 74 M50 50 L60 72 M40 46 L22 60 M50 46 L66 60"/>
+ <path d="M64 30 Q70 10 80 8 M68 30 Q80 16 92 18"/>
+</g><g fill="#0A0A0A"><ellipse cx="20" cy="46" rx="18" ry="14"/><ellipse cx="45" cy="44" rx="10" ry="8"/><circle cx="64" cy="36" r="12"/></g>
+<circle cx="68" cy="33" r="4" fill="#fff"/><circle cx="69" cy="33" r="2" fill="#0A0A0A"/></symbol>
+<symbol id="raposa" viewBox="0 0 160 190"><g stroke="#0A0A0A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M96 150 Q150 150 146 100 Q140 70 118 80 Q132 110 100 128 Z" fill="#1F3FE0"/>
+ <path d="M146 100 Q150 86 140 76 Q128 74 124 84 Q138 86 146 100 Z" fill="#fff" stroke-width="3"/>
+ <path d="M66 178 L64 188 M86 178 L88 188"/>
+ <ellipse cx="76" cy="132" rx="32" ry="48" fill="#1F3FE0"/>
+ <ellipse cx="76" cy="140" rx="16" ry="30" fill="#fff"/>
+ <path d="M40 28 L52 62 L100 62 L112 28 L90 46 L62 46 Z" fill="#1F3FE0"/>
+ <path d="M44 56 Q76 40 108 56 L84 96 Q76 102 68 96 Z" fill="#1F3FE0"/>
+ <path d="M58 76 L76 98 L94 76 Q76 84 58 76 Z" fill="#fff" stroke-width="3"/>
+ <circle cx="76" cy="98" r="5" fill="#0A0A0A"/>
+ <circle cx="64" cy="64" r="8" fill="#fff"/><circle cx="88" cy="64" r="8" fill="#fff"/>
+ <circle cx="65" cy="65" r="3.2" fill="#0A0A0A" stroke="none"/><circle cx="89" cy="65" r="3.2" fill="#0A0A0A" stroke="none"/>
+ <path d="M72 64 L80 64" stroke-width="3"/>
+</g></symbol>
+<symbol id="ficha" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#FFD60A" stroke="#0A0A0A" stroke-width="3"/><circle cx="20" cy="20" r="11" fill="none" stroke="#0A0A0A" stroke-width="1.5" stroke-dasharray="3 3"/><text x="20" y="26" text-anchor="middle" font-family="AB" font-size="15" fill="#1F3FE0">//</text></symbol>
+<symbol id="pilha" viewBox="0 0 90 90"><g stroke="#0A0A0A" stroke-width="3" fill="#FFD60A">
+ <ellipse cx="45" cy="78" rx="34" ry="9"/><ellipse cx="45" cy="68" rx="34" ry="9"/><ellipse cx="45" cy="58" rx="34" ry="9"/><ellipse cx="45" cy="48" rx="34" ry="9"/><ellipse cx="45" cy="38" rx="34" ry="9"/></g></symbol>
+<symbol id="predio" viewBox="0 0 110 100"><g stroke="#0A0A0A" stroke-width="3.5" stroke-linejoin="round" fill="#fff"><path d="M8 96 L8 34 L55 8 L102 34 L102 96 Z"/><rect x="44" y="62" width="22" height="34"/><rect x="18" y="44" width="16" height="14"/><rect x="76" y="44" width="16" height="14"/></g></symbol>
+</defs></svg>
+
+<div class="frame"><div class="head"><div class="logo">contexto<span>//</span>entrelinhas</div><div class="tag">DÍVIDA · PARTE 3/3</div></div></div>
+
+<div class="scene" id="s0"><div class="stage"><div class="a" data-d="-1" style="left:0px;top:10px;"><div class="h1" style="font-size:46px">O Brasil deve</div></div><div class="pop" data-d="-1" style="left:10px;top:70px;"><div class="stamp" style="font-size:66px">R$ 11,3 TRI</div></div><div class="a" data-d="-1" style="left:0px;top:190px;"><div class="h1" style="font-size:44px">Dá pra <span class="hl">pagar?</span></div></div><div class="pop wig" data-d="{{0:pagar}}" style="left:300px;top:250px;"><svg width="150" height="178" viewBox="0 0 160 190" filter="url(#wob)"><use href="#tucano"/></svg></div><div class="pop" data-d="{{0:Vila}}" style="left:0px;top:330px;"><div style="border:4px solid #0A0A0A;padding:10px 14px;font-family:AB;font-size:22px;background:#FFD60A;transform:rotate(-3deg)">🪧 VILA ENTRELINHAS</div></div></div></div>
+<div class="scene" id="s1"><div class="stage"><div class="pop" data-d="{{1:Tucano}}" style="left:0px;top:80px;"><svg width="150" height="178" viewBox="0 0 160 190" filter="url(#wob)"><use href="#tucano"/></svg></div><div class="pop" data-d="{{1:governo}}" style="left:20px;top:270px;"><div class="lbl">GOVERNO</div></div><div class="pop" data-d="{{1:Raposa}}" style="left:310px;top:80px;"><svg width="150" height="178" viewBox="0 0 160 190" filter="url(#wob)"><use href="#raposa"/></svg></div><div class="pop" data-d="{{1:mercado}}" style="left:325px;top:270px;"><div class="lbl">MERCADO</div></div><div class="pop" data-d="{{1:fichas}}" style="left:190px;top:120px;"><svg width="40" height="40" viewBox="0 0 40 40" filter="url(#wob)"><use href="#ficha"/></svg></div><div class="pop" data-d="{{1:fichas}}" style="left:225px;top:160px;"><svg width="40" height="40" viewBox="0 0 40 40" filter="url(#wob)"><use href="#ficha"/></svg></div><div class="pop" data-d="{{1:emprestadas}}" style="left:180px;top:190px;"><svg width="40" height="40" viewBox="0 0 40 40" filter="url(#wob)"><use href="#ficha"/></svg></div><div class="pop shake" data-d="{{1:pagar}}" style="left:60px;top:350px;"><div class="stamp" style="font-size:40px;color:#C62828;border-color:#C62828">HORA DE PAGAR</div></div></div></div>
+<div class="scene" id="s2"><div class="stage"><div class="a" data-d="0" style="left:0px;top:0px;"><div class="lab">A CONTA DO DIA A DIA (SEM OS JUROS)</div></div><div class="pop" data-d="0.1" style="left:0px;top:40px;"><svg width="130" height="154" viewBox="0 0 160 190" filter="url(#wob)"><use href="#tucano"/></svg></div><div class="pop" data-d="{{2:gastou}}" style="left:170px;top:50px;"><div class="card" style="width:270px;flex-direction:row;align-items:center;gap:10px"><svg width="56" height="56" viewBox="0 0 90 90" filter="url(#wob)"><use href="#pilha"/></svg><div style="font-family:AB;font-size:20px">SAIU um pouco mais...</div></div></div><div class="pop" data-d="{{2:arrecadou}}" style="left:170px;top:150px;"><div class="card" style="width:270px;flex-direction:row;align-items:center;gap:10px;background:#FFD60A"><svg width="44" height="44" viewBox="0 0 90 90" filter="url(#wob)"><use href="#pilha"/></svg><div style="font-family:AB;font-size:20px">...do que ENTROU</div></div></div><div class="pop shake" data-d="{{2:cinquenta}}" style="left:10px;top:270px;"><div class="stamp" style="font-size:52px;color:#C62828;border-color:#C62828">− R$ 53,5 BI</div></div><div class="pop" data-d="{{2:meses}}" style="left:20px;top:370px;"><div style="font-weight:800;font-size:18px">déficit primário · 12 meses até out/2026 · 0,4% do PIB</div></div></div></div>
+<div class="scene" id="s3"><div class="stage"><div class="a" data-d="0" style="left:0px;top:0px;"><div class="lab">O PESO MAIOR: OS JUROS</div></div><div class="pop wig" data-d="0.1" style="left:356px;top:150px;"><svg width="110" height="130" viewBox="0 0 160 190" filter="url(#wob)"><use href="#raposa"/></svg></div><div class="pop" data-d="{{3:trilhão}}" style="left:0px;top:60px;"><div class="big count" data-d="{{3:trilhão}}" data-dur="1.2" data-from="0" data-to="1.2" data-dec="1" data-pre="R$ " data-suf=" TRI" style="font-size:64px;color:#1F3FE0">R$ 0,0 TRI</div></div><div class="pop" data-d="{{3:trilhão}}" style="left:0px;top:140px;"><div style="font-weight:800;font-size:19px">de juros em 12 meses</div></div><div class="pop shake" data-d="{{3:Nove}}" style="left:20px;top:240px;"><div class="stamp" style="font-size:46px;color:#C62828;border-color:#C62828">9% DO PIB</div></div><div class="pop" data-d="{{3:produz}}" style="left:0px;top:350px;"><div style="background:#0A0A0A;color:#fff;padding:10px 14px;font-weight:800;font-size:18px">💡 PIB = tudo que o país produz em um ano</div></div></div></div>
+<div class="scene" id="s4"><div class="stage"><div class="pop" data-d="0.1" style="left:0px;top:20px;"><svg width="130" height="154" viewBox="0 0 160 190" filter="url(#wob)"><use href="#tucano"/></svg></div><div class="pop" data-d="{{4:emprestado}}" style="left:160px;top:40px;"><div class="card" style="width:280px"><div style="font-weight:800;font-size:18px">1. pega emprestado 🤝</div><div style="font-weight:800;font-size:18px">2. paga os juros 💸</div><div style="font-weight:800;font-size:18px">3. a dívida cresce 📈</div></div></div><div class="pop" data-d="{{4:dívida}}" style="left:20px;top:250px;"><div style="width:70px;height:70px;border-radius:50%;background:#fff;border:4px solid #0A0A0A;box-shadow:inset -8px -8px 0 #E2E2E2;display:flex;align-items:center;justify-content:center;font-family:AB;font-size:14px"></div></div><div class="pop" data-d="{{4:bola}}" style="left:120px;top:225px;"><div style="width:110px;height:110px;border-radius:50%;background:#fff;border:4px solid #0A0A0A;box-shadow:inset -8px -8px 0 #E2E2E2;display:flex;align-items:center;justify-content:center;font-family:AB;font-size:18px"></div></div><div class="pop" data-d="{{4:neve}}" style="left:260px;top:190px;"><div style="width:170px;height:170px;border-radius:50%;background:#fff;border:4px solid #0A0A0A;box-shadow:inset -8px -8px 0 #E2E2E2;display:flex;align-items:center;justify-content:center;font-family:AB;font-size:28px">DÍVIDA</div></div><div class="pop shake" data-d="{{4:neve}}" style="left:0px;top:390px;"><div class="stamp" style="font-size:32px">BOLA DE NEVE ❄️</div></div></div></div>
+<div class="scene" id="s5"><div class="stage"><div class="a" data-d="0" style="left:0px;top:0px;"><div class="h1" style="font-size:34px">3 caminhos pra frear</div></div><div class="pop" data-d="{{5:sobrar}}" style="left:0px;top:70px;"><div class="card" style="width:440px;flex-direction:row;align-items:center;gap:12px;background:#fff"><div class="big" style="font-size:40px;color:#1F3FE0">1</div><div style="font-size:34px">🪙</div><div style="font-weight:800;font-size:19px">sobrar fichas no fim do ano<br><small style="font-weight:600">(superávit primário)</small></div></div></div><div class="pop" data-d="{{5:dívida}}" style="left:0px;top:180px;"><div class="card" style="width:440px;flex-direction:row;align-items:center;gap:12px;background:#FFD60A"><div class="big" style="font-size:40px;color:#1F3FE0">2</div><div style="font-size:34px">📈</div><div style="font-weight:800;font-size:19px">a Vila crescer mais rápido que a dívida</div></div></div><div class="pop" data-d="{{5:juros}}" style="left:0px;top:290px;"><div class="card" style="width:440px;flex-direction:row;align-items:center;gap:12px;background:#fff"><div class="big" style="font-size:40px;color:#1F3FE0">3</div><div style="font-size:34px">📉</div><div style="font-weight:800;font-size:19px">juros mais baixos</div></div></div></div></div>
+<div class="scene" id="s6"><div class="stage"><div class="a" data-d="0" style="left:0px;top:0px;"><div style="background:#0A0A0A;color:#fff;padding:18px;width:440px;box-sizing:border-box"><div class="lab" style="color:#FFD60A">NAS ENTRELINHAS</div><div style="font-weight:800;font-size:23px;line-height:1.2;margin-top:6px">Não precisa zerar a dívida: só fazer ela <span style="color:#FFD60A">parar de crescer</span> em relação à economia.</div></div></div><div class="pop" data-d="{{6:cede}}" style="left:0px;top:190px;"><svg width="120" height="142" viewBox="0 0 160 190" filter="url(#wob)"><use href="#tucano"/></svg></div><div class="pop" data-d="{{6:cede}}" style="left:10px;top:340px;"><div class="lbl">✂️ CORTA GASTOS?</div></div><div class="pop" data-d="{{6:cede}}" style="left:190px;top:250px;"><div class="big" style="font-size:42px">ou</div></div><div class="pop" data-d="{{6:cede}}" style="left:280px;top:230px;"><svg width="80" height="64" viewBox="0 0 100 80" filter="url(#wob)"><use href="#formiga"/></svg></div><div class="pop" data-d="{{6:cede}}" style="left:360px;top:250px;"><svg width="70" height="56" viewBox="0 0 100 80" filter="url(#wob)"><use href="#formiga"/></svg></div><div class="pop" data-d="{{6:cede}}" style="left:255px;top:340px;"><div class="lbl">🪙 MAIS IMPOSTO?</div></div></div></div>
+<div class="scene" id="s7"><div class="stage"><div class="a" data-d="0" style="left:0px;top:0px;"><div class="h1" style="font-size:44px">E você?</div></div><div class="pop pulse" data-d="{{7:cortar}}" style="left:0px;top:80px;"><div style="width:210px;background:#1F3FE0;color:#fff;padding:18px 8px;text-align:center;border:3px solid #0A0A0A"><div style="font-size:40px">✂️</div><div class="big" style="font-size:34px">CORTAR</div><div style="font-weight:800;font-size:15px">gastos</div></div></div><div class="pop pulse" data-d="{{7:cobrar}}" style="left:236px;top:80px;"><div style="width:210px;background:#FFD60A;padding:18px 8px;text-align:center;border:3px solid #0A0A0A"><div style="font-size:40px">🪙</div><div class="big" style="font-size:34px">COBRAR</div><div style="font-weight:800;font-size:15px">mais impostos</div></div></div><div class="pop bob" data-d="{{7:Comenta}}" style="left:150px;top:290px;"><div style="font-weight:800;font-size:30px">Comenta 👇</div></div><div class="pop" data-d="{{7:salva}}" style="left:120px;top:360px;"><div style="border:3px solid #0A0A0A;padding:10px 14px;font-weight:800;font-size:19px">📌 Salva a série</div></div></div></div>
+<div class="caps"><div class="box" id="cap"></div></div>
+<div class="foot">
+  <div class="bars" id="bars"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+  <div class="fl"><span>@contextoentrelinhas</span><span style="color:#555">Fonte: Banco Central (dados de out/2026)</span></div>
+</div>
+<script>
+let ST=[],DUR=[],WORDS=[],LEAD=0.25;
+const cl=x=>Math.min(Math.max(x,0),1), ease=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
+const fmt=(v,dec)=>{const s=Math.abs(v).toFixed(dec).split('.');s[0]=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.');return (v<0?'−':'')+s.join(',');};
+document.querySelectorAll('.gauge,.draw').forEach(p=>{const L=p.getTotalLength();p.dataset.len=L;p.style.strokeDasharray=L;p.style.strokeDashoffset=L;});
+const PN=['Brasil','Vila','Entrelinhas','Tucano','Raposa','Contexto','Banco','Central','Spoiler'];
+function chunks(ws){const out=[];let cur=[];ws.forEach((w,i)=>{const cap=/^[A-ZÀ-Ý]/.test(w[1])&&!PN.includes(w[1]);if(cur.length&&(cap||cur.length>=3)){out.push(cur);cur=[];}cur.push(i);});if(cur.length)out.push(cur);return out;}
+let CH=[];
+function render(t){
+  let si=0;for(let i=0;i<ST.length;i++)if(t>=ST[i])si=i;const lt=t-ST[si];
+  document.querySelectorAll('.scene').forEach((s,i)=>s.style.display=i===si?'flex':'none');
+  document.querySelectorAll('#bars div').forEach((b,i)=>b.style.background=i<si?'#0A0A0A':(i===si?'#FFD60A':'#E2E2E2'));
+  const sc=document.getElementById('s'+si);
+  const ent=si===0?1:ease(lt/0.3), zoom=1+0.025*cl(lt/(DUR[si]+0.6));
+  sc.style.opacity=ent; sc.style.transform=`translateX(${(1-ent)*40}px) scale(${zoom})`;
+  const g=(e)=>parseFloat(e.dataset.d||0);
+  sc.querySelectorAll('.a').forEach(e=>{const p=ease((lt-g(e))/0.45);e.style.opacity=p;e.style.transform=`translateY(${(1-p)*24}px)`;});
+  sc.querySelectorAll('.pop').forEach(e=>{const x=(lt-g(e))/0.4;e.style.opacity=cl(x*2);let s=x<=0?0.3:back(x);let tr=`scale(${0.3+0.7*s})`;
+    if(e.classList.contains('shake')&&lt-g(e)>0.4&&lt-g(e)<1.0){tr+=` translateX(${Math.sin((lt-g(e))*60)*6*(1-(lt-g(e)-0.4)/0.6)}px)`;}
+    if(e.classList.contains('wig')&&lt>g(e)){tr+=` rotate(${Math.sin((lt-g(e))*6)*10}deg)`;}
+    if(e.classList.contains('pulse')&&lt>g(e)+0.4){tr+=` scale(${1+0.04*Math.sin((lt-g(e))*5)})`;}
+    if(e.style.transform.includes('rotate(-2deg)')||e.dataset.rot){}
+    e.style.transform=tr;});
+  sc.querySelectorAll('.bob').forEach(e=>{if(lt>g(e))e.style.transform=`translateY(${-Math.abs(Math.sin((lt-g(e))*4))*8}px)`;});
+  sc.querySelectorAll('.count').forEach(e=>{const p=ease((lt-g(e))/parseFloat(e.dataset.dur||1));const v=parseFloat(e.dataset.from)+(parseFloat(e.dataset.to)-parseFloat(e.dataset.from))*p;e.textContent=(e.dataset.pre||'')+fmt(v,parseInt(e.dataset.dec||0))+(e.dataset.suf||'');});
+  sc.querySelectorAll('.gauge').forEach(p=>{const k=ease((lt-g(p))/1.4)*parseFloat(p.dataset.pct);p.style.strokeDashoffset=p.dataset.len*(1-k);});
+  sc.querySelectorAll('.fall').forEach(e=>{const k=parseInt(e.dataset.k);const ap=ease((lt-g(e)-k*0.06)/0.35);const st=parseFloat(e.dataset.f)+k*0.2;const p=ease((lt-st)/0.3);e.style.opacity=ap;e.style.transform=`translateY(${(1-ap)*30}px) rotate(${p*72}deg)`;});
+  sc.querySelectorAll('.flow').forEach(e=>{if(lt<g(e)){e.style.opacity=0;return;}const ph=((lt-g(e))*0.6+parseFloat(e.dataset.ph))%1;e.style.opacity=ph<0.1?ph*10:(ph>0.9?(1-ph)*10:1);e.style.left=(110+ph*(400-220))+'px';e.style.left=`calc(${18+ph*55}% )`;});
+  sc.querySelectorAll('.draw').forEach(p=>{const k=ease((lt-g(p))/parseFloat(p.dataset.dur||1.5));p.style.strokeDashoffset=p.dataset.len*(1-k);});
+  sc.querySelectorAll('.grow').forEach(e=>{const p=ease((lt-g(e))/parseFloat(e.dataset.dur||1));e.style.transform=`scaleY(${Math.max(0.001,p*parseFloat(e.dataset.to||1))})`;});
+  sc.querySelectorAll('.growx').forEach(e=>{const p=ease((lt-g(e))/parseFloat(e.dataset.dur||1));e.style.transform=`scaleX(${Math.max(0.001,p)})`;});
+  sc.querySelectorAll('.needle').forEach(e=>{const p=ease((lt-g(e))/1.2);e.style.transformOrigin='160px 170px';e.style.transform=`rotate(${-30+p*40}deg)`;});
+  sc.querySelectorAll('.strike').forEach(e=>{const p=ease((lt-g(e))/0.35);e.style.width=(p*104)+'%';});
+  sc.querySelectorAll('.drop').forEach(e=>{const x=lt-g(e);e.style.transform=x>0?`translateY(${Math.min(x*28,70)}px) rotate(${Math.min(x*14,35)}deg)`:'none';});
+  sc.querySelectorAll('.rise').forEach(e=>{const x=lt-g(e);e.style.transform=x>0?`translateY(${-Math.min(x*22,50)}px)`:'none';});
+  sc.querySelectorAll('.crack').forEach(e=>{const p=cl((lt-g(e))/0.25);e.style.opacity=p;});
+  const tb=document.getElementById('turb');tb.setAttribute('seed',1+Math.floor(t*6)%4);
+  const cap=document.getElementById('cap');if(!CH[si])CH[si]=chunks(WORDS[si]);let txt='';
+  CH[si].forEach(c=>{const st=WORDS[si][c[0]][0]+LEAD;if(lt>=st-0.05)txt=c.map(k=>WORDS[si][k][1]).join(' ');});
+  if(lt>DUR[si]+LEAD+0.3)txt='';cap.textContent=txt;
+  sc.querySelectorAll('.lock').forEach(e=>{const p=ease((lt-g(e))/0.4);e.style.transform=`translateY(${-22*(1-p)}px)`;});
+}
+window.setup=(s,d,w)=>{ST=s;DUR=d;WORDS=w;render(0);};window.render=render;
+</script>
+</body></html>
