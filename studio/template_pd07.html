@@ -131,7 +131,7 @@ function specCard(x,y,u,head,ha,hb,verdict,vc){ if(u<=0) return ''; const f=ez(c
   return G0(x,y,pv(u),s);}
 function jumpF(who,t,o){const P=1.6,u=((t%P)+P)%P/P; let d,h; if(u<.3){d=.45*ez(u/.3);h=0;}else if(u<.7){const v=(u-.3)/.4; d=.05; h=260*4*v*(1-v);}else{d=.35*Math.sin(Math.PI*(u-.7)/.3);h=0;}
   return bsq(who,d,{s:.72,y:-h*.72-60,glow:false,...o});}
-function people4(x,y,u){ if(u<=0) return ''; let s=''; for(let k=0;k<4;k++){const c=k<3?B:C; s+=G0(-240+k*160,0,pv(u-k*.12),`<circle cy="-80" r="38" fill="${c}" stroke="#1E1712" stroke-width="5"/><path d="M-55 0 v-20 a55 45 0 0 1 110 0 v20z" fill="${c}" stroke="#1E1712" stroke-width="5"/>${TX(0,50,k<3?'♂':'♀',44,P)}`);} return G0(x,y,1,s);}
+function people4(x,y,u){ if(u<=0) return ''; let s=''; for(let k=0;k<5;k++){const c=k<4?B:C; s+=G0(-320+k*160,0,pv(u-k*.12),`<circle cy="-80" r="38" fill="${c}" stroke="#1E1712" stroke-width="5"/><path d="M-55 0 v-20 a55 45 0 0 1 110 0 v20z" fill="${c}" stroke="#1E1712" stroke-width="5"/>${TX(0,50,k<4?'♂':'♀',44,P)}`);} return G0(x,y,1,s);}
 
 const S=[
  {ch:'MÁQUINA?', hl:['máquina','peso','livre','forte','músculo'], chips:[[0,'MÁQUINA',T,P,'big'],['peso','OU PESO LIVRE?',C,P,'big']],
@@ -168,8 +168,8 @@ const S=[
  {ch:'RESULTADO', src:SRC, hl:['ninguém','ganhou','dois','funcionam'], chips:[],
   ev:[['thud','ninguém'],['thud','funcionam']],
   draw:(t,w)=>duo7(t,{glow:true})+stamp(540,480,'NINGUÉM GANHOU',INK,fr(t,w.at('ninguém')-.1,w.at('ninguém')+.5)*1.2,-5,56)+stamp(540,640,'OS DOIS FUNCIONAM ✓',G,fr(t,w.at('funcionam')-.1,w.at('funcionam')+.5)*1.2,4,56)},
- {ch:'RESSALVA', dark:1, src:SRC, hl:['três','cada','quatro','homens','semanas','anos'], chips:[['ressalva','⚠️ RESSALVA',Y,INK],['homens','👨 3 EM CADA 4 ERAM HOMENS',B],['semanas','📅 SEMANAS, NÃO ANOS',C]], max:2,
-  draw:(t,w)=>people4(540,820,t-w.at('três')+.3)},
+ {ch:'RESSALVA', dark:1, src:SRC, hl:['quatro','cada','cinco','homens','semanas','anos'], chips:[['ressalva','⚠️ RESSALVA',Y,INK],['homens','👨 QUASE 4 EM CADA 5 ERAM HOMENS',B],['semanas','📅 SEMANAS, NÃO ANOS',C]], max:2,
+  draw:(t,w)=>people4(540,820,t-w.at('quatro')+.3)},
  {ch:'NA PRÁTICA', hl:['mantém','supino','treine'], chips:[['mantém','🔁 FAÇA O QUE VOCÊ MANTÉM',T],['supino','🎯 QUER SUPINO? TREINE SUPINO',C]], max:2,
   draw:(t,w)=>FREE('ela',t,{s:.95,glow:false})},
  {ch:'E VOCÊ?', hl:['você','máquina','peso','livre','comenta'], chips:[['você','E VOCÊ?',INK,P,'big'],['comenta','💬 COMENTA AQUI',C]],

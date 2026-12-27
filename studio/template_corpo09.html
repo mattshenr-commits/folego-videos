@@ -427,7 +427,7 @@ function emgBars(x,y,u,head,v,lbl2){ if(u<=0) return ''; const H=300, f=ez(cl(u*
   <rect x="-250" y="${170-h1}" width="170" height="${h1}" rx="12" fill="#B9AC98" stroke="${OL}" stroke-width="5"/>${TX(-165,160-h1-14,Math.round(100*f)+'%',48,INK,{f:'Fraunces'})}${TX(-165,218,'COMUM',32,INK)}
   <rect x="80" y="${170-h2}" width="170" height="${h2}" rx="12" fill="${G}" stroke="${OL}" stroke-width="5"/>${TX(165,160-h2-14,Math.round(v*f)+'%',56,G,{f:'Fraunces'})}${TX(165,218,lbl2||'BICICLETA',32,INK)}`);}
 // ---------- flexão na parede / no chão (de lado, olhando p/ direita) ----------
-const SRC9A='Wurm, Ebben et al. 2010 · ISBS Proceedings', SRC9B='Kikuchi & Nakazato 2017 · J Exerc Sci Fit';
+const SRC9A='Ebben et al. 2011 · J Strength Cond Res', SRC9B='Kikuchi & Nakazato 2017 · J Exerc Sci Fit';
 const WALLX=830;
 function ikb(h,f,l1,l2){const dx=f[0]-h[0],dy=f[1]-h[1];let d=Math.hypot(dx,dy);d=Math.min(d,l1+l2-1);d=Math.max(d,Math.abs(l1-l2)+1);
   const a=Math.atan2(dy,dx),b=Math.acos((l1*l1+d*d-l2*l2)/(2*l1*d));
