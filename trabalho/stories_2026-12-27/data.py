@@ -1,0 +1,43 @@
+# -*- coding: utf-8 -*-
+DATA = "DOMINGO · 27 DE DEZEMBRO DE 2026"
+STORIES = [
+ [
+  dict(kind='capa', say="Contexto do Dia. Domingo, vinte e sete de dezembro. As dez notícias de ontem que você precisa saber. Começando pelo Brasil."),
+  dict(n='01', cat='BRASIL', icon='pessoa', head='Lula diz que já tem todos os ministros',
+       why='Numa live com André Janones, disse que vai deixar o anúncio dos nomes que faltam para o Ano Novo. A posse é em 5 de janeiro.', src='O Tempo, Correio Braziliense',
+       say="Numa live no sábado, o presidente Lula disse que já tem todos os ministros do novo mandato, mas vai deixar o anúncio para o Ano Novo."),
+  dict(n='02', cat='BRASIL', icon='maleta', head='Novo ministério para a pessoa idosa',
+       why='O Ministério dos Direitos e Proteção à Pessoa Idosa deve ser comandado por Benedita da Silva.', src='Correio Braziliense, O Tempo',
+       say="O governo vai criar um Ministério dos Direitos da Pessoa Idosa, que deve ser comandado pela deputada Benedita da Silva."),
+  dict(n='03', cat='BRASIL', icon='balanca', head='Fachin analisa pedido da PGR no caso Master',
+       why='A PGR quer que Fachin assuma o caso ou que Moraes, Toffoli, Kassio e Mendonça fiquem fora de um novo sorteio. Fachin diz que o tema é "estritamente jurídico".', src='CNN Brasil, Portal IN',
+       say="No Supremo, Edson Fachin analisa o pedido da Procuradoria para tirar quatro ministros de um novo sorteio do relator do caso Master."),
+  dict(n='04', cat='BRASIL', icon='congresso', head='Avaliação negativa do Congresso vai a 32%',
+       why='Segundo o Datafolha, eram 26% no fim da legislatura anterior. Avaliam bem 20%; 43% acham regular.', src='Datafolha (via Correio Braziliense, Exame)',
+       say="E o Datafolha mostra que trinta e dois por cento dos brasileiros avaliam mal o Congresso, contra vinte e seis por cento há quatro anos."),
+ ],
+ [
+  dict(n='05', cat='MUNDO', icon='grafico', head='S&P 500 sobe 1,8% na semana do Natal',
+       why='Até o fechamento de quinta, o Dow Jones subiu 1,95% e a Nasdaq 1,2%. As bolsas voltam a abrir na segunda.', src='Market Sunrise (dados Yahoo Finance), Seeking Alpha',
+       say="No mundo: as bolsas americanas fecharam a semana do Natal em alta. O principal índice subiu quase dois por cento."),
+  dict(n='06', cat='MUNDO', icon='chip', head='Chips caem 4,7% e China ameaça reagir',
+       why='As ações de semicondutores recuaram na semana. Pequim promete "contramedidas firmes" se Trump assinar a lei que limita a venda de chips à China.', src='Market Sunrise',
+       say="Mas as ações de chips caíram quase cinco por cento, e a China promete reagir se Trâmpi assinar a lei que limita a venda de chips."),
+  dict(n='07', cat='MUNDO', icon='banco', head='Mercado espera mais 2 altas de juros nos EUA',
+       why='Depois da alta de 9 de dezembro, o mercado prevê pelo menos mais duas em 2027. A ata do Fed sai na quarta.', src='Reuters/LSEG (via Market Sunrise)',
+       say="E o mercado já espera pelo menos mais duas altas de juros do Féd em 2027. A ata da última reunião sai na quarta."),
+ ],
+ [
+  dict(n='08', cat='CRIPTO', icon='bitcoin', head='Bitcoin perto de US$ 49 mil',
+       why='O índice de medo e ganância está em 15, "medo extremo". O ether ficou perto de US$ 1.570.', src='The Crypto Basic, CryptoTicker, Cryptonomist',
+       say="Nas criptomoedas: o bitcoin ficou perto dos quarenta e nove mil dólares, e o índice de sentimento do mercado marca medo extremo."),
+  dict(n='09', cat='CRIPTO', icon='cadeado', head='Ataque à Coinbase passa de US$ 80 mi, dizem analistas',
+       why='A Coinbase diz que não houve acesso a contas de clientes e não confirma o valor. Parte do dinheiro foi trocada por ether.', src='CryptoTicker, The Crypto Basic (citando The Block)',
+       say="O ataque à Coinbase no Natal teria desviado mais de oitenta milhões de dólares, segundo analistas. A empresa diz que as contas dos clientes não foram afetadas."),
+  dict(n='10', cat='CRIPTO', icon='lupa', head='Carteiras esvaziadas em nove redes',
+       why='No sábado, mais de US$ 1,4 milhão saiu de carteiras de usuários em nove blockchains. A causa ainda não é conhecida.', src='Startup Fortune',
+       say="E no sábado, carteiras de usuários foram esvaziadas em nove redes diferentes, com mais de um milhão de dólares desviados. A causa ainda é um mistério."),
+  dict(kind='entrelinhas', text='Bolsas em alta na semana, cripto em medo extremo e dois ataques seguidos. No fim de ano, segurança virou o assunto.',
+       say="Nas entrelinhas: as bolsas subiram, mas as criptomoedas seguem no medo, com dois ataques em dois dias. Segue o Contexto Entrelinhas."),
+ ],
+]
