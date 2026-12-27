@@ -18,8 +18,8 @@ Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a p
 | 2026-12-25 | 19:00 | Recorte | Vila Dívida parte 1: "O Brasil deve R$ 11 tri. Isso é ruim?" | vila_divida1 | postado 25/12 19:00 · IG 18125515174953796 · YT pendente (limite diário do Windsor) |
 | 2026-12-26 | 12:00 | Polêmico | Taxar os super-ricos: os dois lados | branco_maioridade | pronto (aguardando OK) |
 | 2026-12-26 | 19:00 | Vila Entrelinhas | Dívida parte 3: "Dá pra pagar?" (custo dos juros, superávit, crescimento) | vila_divida1 | pronto (aguardando OK) |
-| 2026-12-27 | 12:00 | Recorte | Malthus: "Ele previu a fome do mundo. Errou?" | serie_ep03_malthus | fila |
-| 2026-12-27 | 19:00 | Polêmico | Tarifa zero no ônibus: quem paga a conta? | branco_maioridade | fila |
+| 2026-12-27 | 12:00 | Recorte | Malthus: "Ele previu a fome do mundo. Errou?" | serie_ep03_malthus | pronto (aguardando OK) · template recorte_malthus |
+| 2026-12-27 | 19:00 | Polêmico | Tarifa zero no ônibus: quem paga a conta? | branco_maioridade | pronto (aguardando OK) · template branco_tarifa_zero |
 | 2026-12-28 | 12:00 | Notícia quente | Tema do dia (a notícia mais forte de ontem) | branco_dolar | fila |
 | 2026-12-28 | 19:00 | Mentes da Economia | EP06 Keynes: "O governo deve gastar mais na crise?" (precisa da foto do dono) | serie_ep05_marshall | fila |
 | 2026-12-29 | 12:00 | Recorte | Banco do Brasil: "Está quebrando?" | branco_bb | fila |
