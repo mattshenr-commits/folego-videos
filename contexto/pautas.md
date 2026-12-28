@@ -3,6 +3,8 @@
 Status: `fila` → `pronto` (gerado, aguardando aprovação) → `postado`.
 Dois posts por dia: **12:00** e **19:00** (Instagram + YouTube automáticos depois do OK; TikTok o dono posta à mão).
 Stories Contexto do Dia: todo dia de manhã (rotina própria).
+
+**Regras desde 29/12 (relatório semanal aprovado):** vídeos de 30 a 40 s (Vila 40 s, os demais 35 s; ver coluna Formato da planilha). Abrir com a pergunta ou a polêmica no 1º segundo, não com o número. Vila Entrelinhas 1 por dia. TikTok todo dia, inclusive fim de semana. Comentário fixado com pergunta SIM/NÃO em todo post.
 Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a planilha (o dono pode editar lá).
 
 ## Calendário
@@ -25,14 +27,14 @@ Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a p
 | 2026-12-29 | 12:00 | Recorte | Banco do Brasil: "Está quebrando?" | branco_bb | fila |
 | 2026-12-29 | 19:00 | Vila Entrelinhas | Selic: "Uma reunião decide o juro do seu cartão" | vila_divida1 | fila |
 | 2026-12-30 | 12:00 | Polêmico | Rotativo do cartão: deveria ter teto de juros? | branco_maioridade | fila |
-| 2026-12-30 | 19:00 | Notícia quente | Tema do dia | branco_dolar | fila |
+| 2026-12-30 | 19:00 | Vila Entrelinhas | Dívida parte 3: "Dá pra pagar?" (já gerado para 26/12, não saiu) | vila_divida1 | pronto (aguardando OK) |
 | 2026-12-31 | 12:00 | Seu bolso | Meta 2027: "Guardar R$ 100 por mês rende quanto?" | branco_salario | fila |
-| 2026-12-31 | 19:00 | Recorte | Dólar: "Notícia boa lá, dólar caro aqui?" | branco_dolar | fila |
+| 2026-12-31 | 19:00 | Vila Entrelinhas | Repost Dívida parte 2: "Quem é a Raposa? Pode ser você" (no IG teve só 2 views em 22/12) | vila_divida1 | pronto (repost do vídeo de 22/12) |
 | 2027-01-01 | 12:00 | Vila Entrelinhas | "O que muda no seu bolso em 2027" (mínimo R$ 1.743) | vila_divida1 | fila |
 | 2027-01-01 | 19:00 | Recorte | Ajuste fiscal: "R$ 297,8 bi: de onde sai?" | branco_ajuste_fiscal | fila |
 | 2027-01-02 | 12:00 | Polêmico | Petrobras deveria segurar o preço da gasolina? Os dois lados | branco_maioridade | fila |
 | 2027-01-02 | 19:00 | Vila Entrelinhas | IPCA: "O carrinho que mede a inflação" | vila_divida1 | fila |
-| 2027-01-03 | 12:00 | Recorte | Ouro × bitcoin: "Pra onde o dinheiro foge no pânico" | branco_ouro_bitcoin | fila |
+| 2027-01-03 | 12:00 | Vila Entrelinhas | Impostos: "Quanto da sua ficha vai pro Tucano?" (reserva R5) | vila_divida1 | fila |
 | 2027-01-03 | 19:00 | Recorte | Maioridade penal: "16 ou 18?" (conferir se já votaram) | branco_maioridade | fila |
 | 2027-01-04 | 12:00 | Notícia quente | Tema do dia | branco_dolar | fila |
 | 2027-01-04 | 19:00 | Mentes da Economia | EP07 Hayek: "Os preços como informação" (precisa da foto do dono) | serie_ep05_marshall | fila |
@@ -44,6 +46,8 @@ Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a p
 | R2 | Vila Entrelinhas | Rotativo do cartão: a Raposa empresta caro | fila |
 | R3 | Polêmico | Fim da escala 6x1: os dois lados | fila |
 | R4 | Seu bolso | Quem decide o preço da gasolina? | fila |
-| R5 | Vila Entrelinhas | Impostos: quanto da sua ficha vai pro Tucano? | fila |
+| R5 | Vila Entrelinhas | Impostos: quanto da sua ficha vai pro Tucano? | usado 03/01 12:00 |
+| R8 | Recorte | Dólar: "Notícia boa lá, dólar caro aqui?" (saiu de 31/12) | fila |
+| R9 | Recorte | Ouro × bitcoin: "Pra onde o dinheiro foge no pânico" (saiu de 03/01) | fila |
 | R6 | Polêmico | Bets: proibir ou regular? Os dois lados | fila |
 | R7 | Mentes da Economia | EP06 Keynes: "O governo deve gastar mais na crise?" (espera a foto do dono) | fila |
