@@ -11,7 +11,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 07 | Polichinelo | postado (2026-12-24) |
 | 08 | Abdominal bicicleta | postado (2026-12-25, só Instagram; YouTube pendente) |
 | 09 | Flexão na parede (iniciante) | pronto (2026-12-27, aguardando OK) |
-| 10 | Perdigueiro (lombar) | fila |
+| 10 | Perdigueiro (lombar) | pronto (2026-12-28, aguardando OK) |
 | 11 | Subir escada 10 min | fila |
 | 12 | Caminhada de 30 min | fila |
 | 13 | Prancha lateral | fila |
@@ -25,7 +25,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 05 | Treinar até a falha ou parar antes? | postado (2026-12-23, só Instagram; YouTube pendente) |
 | 06 | Puxada aberta ou fechada: qual cresce mais as costas? | postado (2026-12-24, só Instagram; YouTube pendente) |
 | 07 | Máquina ou peso livre? | pronto (2026-12-27, aguardando OK) |
-| 08 | Proteína antes ou depois do treino? | fila |
+| 08 | Proteína antes ou depois do treino? | pronto (2026-12-28, aguardando OK) |
 | 09 | Creatina funciona em quem não treina? | fila |
 | 10 | Rosca com amplitude completa ou parcial alongada? | fila |
 | 11 | Treino em jejum queima mais gordura? | fila |
