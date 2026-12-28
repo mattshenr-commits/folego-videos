@@ -22,7 +22,7 @@ Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a p
 | 2026-12-26 | 19:00 | Vila Entrelinhas | Dívida parte 3: "Dá pra pagar?" (custo dos juros, superávit, crescimento) | vila_divida1 | pronto (aguardando OK) |
 | 2026-12-27 | 12:00 | Recorte | Malthus: "Ele previu a fome do mundo. Errou?" | serie_ep03_malthus | pronto (aguardando OK) · template recorte_malthus |
 | 2026-12-27 | 19:00 | Polêmico | Tarifa zero no ônibus: quem paga a conta? | branco_maioridade | pronto (aguardando OK) · template branco_tarifa_zero |
-| 2026-12-28 | 12:00 | Notícia quente | Trump: "o maior inimigo dos EUA é o Fed" (Truth Social 27/12) | branco_dolar | pronto (aguardando OK) · template branco_trump_fed |
+| 2026-12-28 | 12:00 | Notícia quente | Trump: "o maior inimigo dos EUA é o Fed" (Truth Social 27/12) | branco_dolar | postado 28/12 12:00 · IG 18135609593493951 · YT pendente (limite diário do Windsor) · template branco_trump_fed |
 | 2026-12-28 | 19:00 | Seu bolso (R1, sem foto do Keynes) | "Seu pãozinho depende do dólar" (trigo importado) | branco_salario | pronto (aguardando OK) · template branco_dolar_pao · EP06 Keynes volta pra fila quando chegar a foto |
 | 2026-12-29 | 12:00 | Recorte | Banco do Brasil: "Está quebrando?" | branco_bb | fila |
 | 2026-12-29 | 19:00 | Vila Entrelinhas | Selic: "Uma reunião decide o juro do seu cartão" | vila_divida1 | fila |
