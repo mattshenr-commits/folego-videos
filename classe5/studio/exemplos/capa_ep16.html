@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:SG;font-weight:700;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:JB;font-weight:700;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const x=document.getElementById('c').getContext('2d');const BG='#0B2530',INK='#EEF2EF',COTA='#9DB7BF',OR='#FF6A13';
+function draw(){x.fillStyle=BG;x.fillRect(0,0,1080,1920);x.lineWidth=1;
+ for(let i=0;i<=27;i++){x.strokeStyle=i%5==0?'rgba(79,138,155,.26)':'rgba(79,138,155,.13)';x.beginPath();x.moveTo(i*40+.5,0);x.lineTo(i*40+.5,1920);x.stroke()}
+ for(let j=0;j<=48;j++){x.strokeStyle=j%5==0?'rgba(79,138,155,.26)':'rgba(79,138,155,.13)';x.beginPath();x.moveTo(0,j*40+.5);x.lineTo(1080,j*40+.5);x.stroke()}
+ // tag
+ x.font='700 34px JB';const tag='SÉRIE DISCIPLINAS · EP. 16';const tw=x.measureText(tag).width+44;x.fillStyle=OR;x.fillRect(90,330,tw,62);x.fillStyle=BG;x.textAlign='left';x.fillText(tag,112,373);
+ x.font='700 100px SG';x.fillStyle=INK;x.fillText('Corrente certa.',90,520);x.fillStyle=OR;x.fillText('Disjuntor',90,632);x.fillText('destruído.',90,744);
+ const RED='#FF5A3C';x.lineCap='round';
+ // unifilar
+ x.strokeStyle=INK;x.lineWidth=14;x.beginPath();x.moveTo(110,860);x.lineTo(970,860);x.stroke();x.font='700 26px JB';x.fillStyle=COTA;x.fillText('BARRA 440 V',110,830);
+ x.lineWidth=6;x.beginPath();x.moveTo(400,860);x.lineTo(400,940);x.moveTo(400,1060);x.lineTo(400,1150);x.stroke();
+ x.strokeStyle=RED;x.lineWidth=7;x.strokeRect(340,940,120,120);x.lineWidth=10;x.beginPath();x.moveTo(355,955);x.lineTo(445,1045);x.moveTo(445,955);x.lineTo(355,1045);x.stroke();
+ x.lineWidth=5;for(let k=0;k<10;k++){const a=k*.63;x.beginPath();x.moveTo(400+Math.cos(a)*95,1000+Math.sin(a)*95);x.lineTo(400+Math.cos(a)*130,1000+Math.sin(a)*130);x.stroke()}
+ x.save();x.translate(470,1110);x.fillStyle=RED;x.beginPath();x.moveTo(10,-60);x.lineTo(-25,5);x.lineTo(0,5);x.lineTo(-12,60);x.lineTo(28,-12);x.lineTo(3,-12);x.lineTo(18,-60);x.closePath();x.fill();x.restore();
+ x.strokeStyle=INK;x.lineWidth=6;x.beginPath();x.arc(400,1210,60,0,7);x.stroke();x.font='700 56px SG';x.fillStyle=INK;x.textAlign='center';x.fillText('M',400,1230);
+ x.textAlign='left';x.font='700 54px JB';x.fillStyle=INK;x.fillText('250 A',580,960);x.strokeStyle=OR;x.lineWidth=9;x.beginPath();x.moveTo(800,940);x.lineTo(822,962);x.lineTo(860,915);x.stroke();
+ x.font='700 64px JB';x.fillStyle=RED;x.fillText('? kA',580,1080);
+ x.font='700 30px JB';x.fillStyle='#9DB7BF';x.textAlign='left';x.fillText('ELÉTRICA · DIAGRAMA UNIFILAR',90,1330);
+ x.fillStyle=OR;x.fillRect(90,1380,900,10);
+ // carimbo
+ const y0=1560,h=96;x.strokeStyle=INK;x.lineWidth=3;x.strokeRect(90,y0,900,h);x.strokeStyle=OR;x.lineWidth=4;x.strokeRect(110,y0+16,64,64);
+ x.font='700 54px SG';x.fillStyle=OR;x.textAlign='center';x.fillText('5',142,y0+68);x.font='700 40px SG';x.fillStyle=INK;x.textAlign='left';x.fillText('CLASSE',190,y0+62);
+ x.font='700 26px JB';x.fillStyle=COTA;x.textAlign='right';x.fillText('ENGENHARIA DE PROJETOS',970,y0+60);
+ window.DONE=true}
+Promise.all(['700 40px SG','700 40px JB'].map(f=>document.fonts.load(f))).then(draw);
+</script></body></html>

@@ -1,0 +1,18 @@
+Este disjuntor tinha a corrente certa para o motor. E mesmo assim, foi destruído no primeiro curto-circuito.
+Se você trabalha com projeto, o aviso estava no diagrama unifilar. E no final, eu te conto qual número era.
+O unifilar é o mapa da energia da planta. Numa folha, ele mostra o caminho da energia: da entrada da concessionária até cada motor.
+Ele se chama unifilar porque usa uma linha só. O sistema tem três fases, mas o desenho mostra um único traço, para ficar legível.
+Leia de cima para baixo. No topo, fica a entrada em média tensão. Por exemplo, treze vírgula oito quilovolts.
+Logo abaixo, o transformador, desenhado com dois círculos. Ao lado dele: a potência, as tensões de entrada e de saída, e a impedância, em porcentagem.
+Depois vem o barramento, a linha grossa. É dele que saem todos os circuitos. E repare no número escrito junto dele: a corrente de curto-circuito, em quiloampères.
+Cada saída tem um disjuntor, o quadradinho. Ele protege o cabo e o equipamento, e abre o circuito quando a corrente passa do limite.
+Mais abaixo, o centro de controle de motores, o C C M. Cada gaveta alimenta um motor, com a potência escrita ao lado do círculo com a letra M.
+Com o unifilar, a elétrica monta a lista de cargas, dimensiona os cabos e calcula o curto-circuito em cada barramento.
+E faz a seletividade: se dá defeito num motor, só o disjuntor daquele motor abre. O resto da planta continua funcionando.
+Sem seletividade, um defeito pequeno desarma o disjuntor geral, e a fábrica inteira para.
+Por isso o unifilar muda junto com o projeto. Entrou um motor novo, ou o transformador cresceu? Os estudos precisam ser refeitos.
+Agora, o que eu prometi. Todo disjuntor tem dois números: a corrente nominal, e a capacidade de interrupção, em quiloampères.
+A corrente nominal estava certa. Mas a capacidade de interrupção era de vinte e cinco quiloampères, e o curto no barramento chegava a trinta e dois. O disjuntor não conseguiu abrir.
+Resumindo: leia de cima para baixo, da fonte até a carga. Confira a tensão, a potência e o curto de cada barramento. E a capacidade de interrupção sempre acima do curto.
+Você já precisou ler um unifilar no seu projeto? Comenta aí. E salva este vídeo para consultar depois.
+No próximo vídeo: a P S V, a válvula de segurança que salva a planta.
