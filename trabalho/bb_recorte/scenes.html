@@ -1,0 +1,66 @@
+<!-- S0 -->
+<div class="scene" id="s0">
+  <div style="position:relative;height:250px;display:flex;justify-content:center">
+    <svg width="300" height="240" viewBox="0 0 300 240"><path d="M20 70 L150 14 L280 70 Z" fill="#FFD60A" stroke="#0A0A0A" stroke-width="5"/><rect x="30" y="70" width="240" height="16" fill="#0A0A0A"/><g fill="#fff" stroke="#0A0A0A" stroke-width="5"><rect x="48" y="92" width="30" height="110"/><rect x="104" y="92" width="30" height="110"/><rect x="166" y="92" width="30" height="110"/><rect x="222" y="92" width="30" height="110"/></g><rect x="20" y="204" width="260" height="22" fill="#1F3FE0" stroke="#0A0A0A" stroke-width="5"/>
+    <path class="crack" data-d="0.4" d="M150 18 L140 50 L158 74 L136 120 L156 160 L142 226" fill="none" stroke="#C62828" stroke-width="6"/><path class="crack" data-d="0.8" d="M60 96 L80 130 L66 170" fill="none" stroke="#C62828" stroke-width="5"/><path class="crack" data-d="1.0" d="M238 96 L222 140 L242 190" fill="none" stroke="#C62828" stroke-width="5"/></svg>
+  </div>
+  <div class="a h1" data-d="-1" style="font-size:50px">O Banco do Brasil está <span class="hl" style="position:relative">quebrando?<span class="strike" data-d="{{0:Não}}" style="position:absolute;left:-2%;top:48%;height:8px;background:#FFD60A;width:0"></span></span></div>
+  <div class="pop shake" data-d="{{0:Não}}" style="align-self:flex-start;background:#0A0A0A;color:#fff;font-weight:800;font-size:30px;padding:10px 16px;transform:rotate(-2deg)">NÃO. <span style="color:#FFD60A">Mas o tombo…</span></div>
+</div>
+
+<!-- S1 -->
+<div class="scene" id="s1">
+  <div class="pill a" data-d="0">LUCRO POR TRIMESTRE · R$ BI</div>
+  <div style="display:flex;align-items:flex-end;justify-content:space-around;height:220px;border-bottom:3px solid #0A0A0A;padding-bottom:4px"><div style="display:flex;flex-direction:column;align-items:center;gap:5px;width:120px"><div class="pop" data-d="0.2" style="font-weight:800;font-size:20px">3,8</div><div class="grow" data-d="0.2" data-dur="0.5" style="width:100px;height:170px;background:#1F3FE0;transform-origin:bottom;transform:scaleY(0.001)"></div><div class="lab">3T25</div></div><div style="display:flex;flex-direction:column;align-items:center;gap:5px;width:120px"><div class="pop" data-d="{{1:caiu}}" style="font-weight:800;font-size:20px">1,3</div><div class="grow" data-d="{{1:caiu}}" data-dur="0.5" style="width:100px;height:57px;background:#C62828;transform-origin:bottom;transform:scaleY(0.001)"></div><div class="lab">3T26</div></div></div>
+  <div class="pop shake" data-d="{{1:sessenta}}" style="align-self:flex-start;background:#C62828;color:#fff;padding:8px 16px"><span class="big count" data-d="{{1:sessenta}}" data-dur="0.8" data-from="0" data-to="-66.5" data-dec="1" data-suf="%" style="font-size:52px;color:#FFD60A">0%</span></div>
+  <div class="pop card" data-d="{{1:previsão}}" style="flex-direction:row;align-items:center;justify-content:space-between"><div class="lab" style="color:#555">PREVISÃO 2026 ✂️</div><div style="display:flex;align-items:baseline;gap:8px"><span class="big" style="font-size:24px;color:#777;position:relative">18–22<span class="strike" data-d="{{1:metade}}" style="position:absolute;left:-2%;top:44%;height:5px;background:#C62828;width:0"></span></span><span class="big red" style="font-size:34px">9–11 bi</span></div></div>
+</div>
+
+<!-- S2 -->
+<div class="scene" id="s2">
+  <div class="pop shake big" data-d="{{2:calote}}" style="align-self:flex-start;background:#0A0A0A;color:#FFD60A;font-size:56px;padding:6px 16px;transform:rotate(-2deg)">CALOTE</div>
+  <div class="a card" data-d="{{2:agro}}" style="flex-direction:row;align-items:center;gap:16px">
+    <div style="font-size:60px">🚜</div>
+    <div style="flex:1"><div class="lab" style="color:#555">AGRO · ATRASO +90 DIAS</div>
+      <div style="display:flex;align-items:baseline;gap:10px"><span style="font-weight:800;font-size:22px;color:#555">4,84% →</span><span class="big count red" data-d="{{2:atraso}}" data-dur="1.2" data-from="4.84" data-to="6.92" data-dec="2" data-suf="%" style="font-size:48px">4,84%</span></div>
+      <div style="font-weight:600;font-size:14px;color:#555;margin-top:4px">set/25 → set/26</div></div>
+  </div>
+  <div class="pop" data-d="{{2:seis}}" style="align-self:flex-start;background:#1F3FE0;color:#fff;font-weight:800;font-size:20px;padding:10px 14px">🔒 Banco reserva dinheiro pra cobrir o calote</div>
+</div>
+
+<!-- S3 -->
+<div class="scene" id="s3">
+  <div class="a h1" data-d="0" style="font-size:40px">Quebrar é <span class="yl">outra coisa</span></div>
+  <div class="pop bob" data-d="{{3:lucro}}" style="align-self:flex-start;background:#1B8A3A;color:#fff;font-weight:800;font-size:22px;padding:12px 16px">✅ +R$ 8,6 bi de lucro até setembro</div>
+  <div class="a" data-d="{{3:colchão}}" style="border:3px solid #0A0A0A;padding:14px;display:flex;flex-direction:column;gap:8px">
+    <div class="lab">COLCHÃO DE CAPITAL 🛡️</div>
+    <div style="position:relative;height:50px;background:#F0F0F0">
+      <div class="growx" data-d="{{3:colchão}}" data-dur="1" style="position:absolute;left:0;top:0;bottom:0;width:72%;background:#1F3FE0;transform-origin:left"></div>
+      <div class="big" style="position:absolute;left:10px;top:11px;color:#fff;font-size:26px">10,80%</div>
+    </div>
+    <div class="pop" data-d="{{3:exigido}}" style="font-weight:800;font-size:18px;color:#1B8A3A">acima do exigido pelas regras ✔</div>
+  </div>
+</div>
+
+<!-- S4 -->
+<div class="scene" id="s4">
+  <div class="a" data-d="0" style="background:#0A0A0A;color:#fff;padding:20px;display:flex;flex-direction:column;gap:10px"><div class="lab" style="color:#FFD60A">NAS ENTRELINHAS</div><div style="font-weight:800;font-size:30px;line-height:1.15">O problema é calote, <span style="color:#FFD60A">não falta de dinheiro.</span></div></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+    <div class="pop" data-d="{{4:calote}}" style="background:#C62828;color:#fff;padding:14px"><div style="font-size:32px">⚠️</div><div class="big" style="font-size:19px">INADIMPLÊNCIA</div><div style="font-weight:700;font-size:15px">é o problema</div></div>
+    <div class="pop" data-d="{{4:dinheiro}}" style="background:#1B8A3A;color:#fff;padding:14px"><div style="font-size:32px">✅</div><div class="big" style="font-size:19px">SOLVÊNCIA</div><div style="font-weight:700;font-size:15px">segue de pé</div></div>
+  </div>
+  <div class="pop card" data-d="{{4:dinheiro}}" style="flex-direction:row;align-items:center;gap:10px;padding:10px 12px;background:#FFD60A"><span style="font-size:24px">✂️</span><span style="font-weight:800;font-size:17px">Dividendos cortados ao mínimo: 25% do lucro</span></div>
+</div>
+
+<!-- S5 -->
+<div class="scene" id="s5">
+  <div class="a h1" data-d="0" style="font-size:38px">Se tivesse ações do BB, <span class="hl">você…</span></div>
+  <div style="display:flex;gap:12px">
+    <div class="pop pulse" data-d="{{5:segurava}}" style="flex:1;background:#1F3FE0;color:#fff;padding:18px 10px;text-align:center"><div style="font-size:38px">🛡️</div><div class="big" style="font-size:30px">SEGURAVA</div></div>
+    <div class="pop pulse" data-d="{{5:vendia}}" style="flex:1;background:#FFD60A;border:3px solid #0A0A0A;padding:18px 10px;text-align:center"><div style="font-size:38px">🏃</div><div class="big" style="font-size:30px">VENDIA</div></div>
+  </div>
+  <div class="pop bob" data-d="{{5:Comenta}}" style="align-self:center;font-weight:800;font-size:30px">Comenta 👇</div>
+  <div class="pop" data-d="{{5:recomendação}}" style="align-self:center;font-weight:600;font-size:14px;color:#555">Não é recomendação de investimento</div>
+  <div class="pop" data-d="{{5:salva}}" style="align-self:flex-start;border:3px solid #0A0A0A;padding:10px 14px;font-weight:800;font-size:20px">📌 Salva esse vídeo</div>
+</div>
+
