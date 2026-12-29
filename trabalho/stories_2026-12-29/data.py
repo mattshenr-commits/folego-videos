@@ -1,0 +1,43 @@
+# -*- coding: utf-8 -*-
+DATA = "TERÇA · 29 DE DEZEMBRO DE 2026"
+STORIES = [
+ [
+  dict(kind='capa', say="Contexto do Dia. Terça-feira, vinte e nove de dezembro. As dez notícias de ontem que você precisa saber. Começando pelo Brasil."),
+  dict(n='01', cat='BRASIL', icon='globo', head='Itamaraty condena ataque dos EUA a Cuba',
+       why='A nota fala em violação do direito internacional e pede o fim das hostilidades. Argentina e Colômbia apoiaram a ação americana.', src='Metrópoles, Brasil de Fato',
+       say="O Itamaraty condenou o ataque dos Estados Unidos a Cuba e pediu o fim das hostilidades. Argentina e Colômbia apoiaram a ação americana."),
+  dict(n='02', cat='BRASIL', icon='pessoa', head='Lula tem 20 ministros anunciados',
+       why='Outras pastas, como Justiça e Educação, seguem em aberto. A posse do novo mandato é em 5 de janeiro.', src='Imirante, RIC, Plantão Brasil',
+       say="Lula já anunciou vinte ministros para o novo mandato. Justiça e Educação seguem em aberto, e a posse é no dia cinco de janeiro."),
+  dict(n='03', cat='BRASIL', icon='cifrao', head='Dólar sobe e fecha a R$ 5,68',
+       why='O ataque a Cuba pesou no câmbio. A bolsa ficou estável, aos 166.997 pontos.', src='SpaceMoney, Canal Rural, G1',
+       say="O dólar subiu e fechou a cinco reais e sessenta e oito, com o ataque a Cuba no radar. A bolsa ficou estável."),
+  dict(n='04', cat='BRASIL', icon='banco', head='Focus: inflação de 5,21% em 2026',
+       why='O último boletim do ano subiu a previsão de inflação, acima do teto da meta, e baixou a do PIB para 1,67%.', src='IstoÉ Dinheiro, Dourados News',
+       say="E o último boletim Focus do ano elevou a previsão de inflação para cinco vírgula vinte e um por cento, acima do teto da meta."),
+ ],
+ [
+  dict(n='05', cat='MUNDO', icon='escudo', head='EUA atacam estaleiro militar em Havana',
+       why='Trump fala em programa de drones; Cuba nega ter armas ofensivas, relata um ferido e rompe relações com Washington.', src='Metrópoles, SpaceMoney, Motley Fool',
+       say="No mundo: os Estados Unidos atacaram um estaleiro militar em Havana. Trâmpi fala em drones de ataque. Cuba nega, e rompeu relações com Washington."),
+  dict(n='06', cat='MUNDO', icon='grafico_baixa', head='Wall Street fecha em leve queda',
+       why='O S&P 500 caiu 0,16% e a Nasdaq recuou 0,38%, com tecnologia e empresas de viagem em baixa.', src='Associated Press, Motley Fool',
+       say="Wall Street fechou em leve queda, puxada pelas empresas de tecnologia e de viagem."),
+  dict(n='07', cat='MUNDO', icon='chip', head='Nova lei aperta venda de chips de IA',
+       why='O Congresso americano endureceu a exportação de chips avançados para a China. Trump disse que não vai bloquear a lei.', src='Motley Fool, Eurasia Business News',
+       say="E uma nova lei americana endurece a venda de chips de inteligência artificial para a China. Trâmpi disse que não vai bloquear."),
+ ],
+ [
+  dict(n='08', cat='CRIPTO', icon='bitcoin', head='Bitcoin cai para perto de US$ 48 mil',
+       why='Os ETFs de bitcoin seguem com saídas em dezembro, e o índice de medo do mercado está em nível extremo.', src='Fortune, Admirals, KuCoin',
+       say="Nas criptomoedas: o bitcoin caiu para perto de quarenta e oito mil dólares, com o mercado em clima de medo."),
+  dict(n='09', cat='CRIPTO', icon='diamante', head='Ethereum fica abaixo de US$ 1.600',
+       why='A segunda maior cripto acompanhou a queda do bitcoin, com pouco volume na semana do Ano-Novo.', src='Fortune, KuCoin',
+       say="O ethereum ficou abaixo de mil e seiscentos dólares, acompanhando o bitcoin."),
+  dict(n='10', cat='CRIPTO', icon='cadeado', head='EUA revisam regra de stablecoins',
+       why='O regulador bancário americano revisa a reserva exigida dos emissores. A lei das stablecoins entra em vigor em 18 de janeiro.', src='TokenPost',
+       say="E o regulador bancário americano revisa as regras para emissores de stablecoins. A nova lei do setor entra em vigor em janeiro."),
+  dict(kind='entrelinhas', text='O ataque a Cuba deixou o mercado na defensiva: dólar em alta, bolsas de lado e cripto em queda.',
+       say="Nas entrelinhas: o ataque a Cuba deixou o mercado na defensiva, com dólar em alta e criptomoedas em queda. Segue o Contexto Entrelinhas."),
+ ],
+]
