@@ -1,0 +1,18 @@
+Esta P S V estava calibrada certinha, em dez bar. E mesmo assim, o vaso passou do limite.
+Se você trabalha com projeto, o erro estava numa conta que pouca gente confere. E no final, eu te conto qual foi.
+A P S V é a válvula de segurança de pressão. Ela fica fechada, presa por uma mola, e só abre quando a pressão passa do ponto de ajuste.
+Quando abre, ela alivia o excesso para a atmosfera ou para a tocha. A pressão cai, a mola fecha a válvula de novo, e o equipamento fica inteiro.
+Primeira regra: a pressão de ajuste fica igual ou abaixo da P M T A, a pressão máxima de trabalho admissível do equipamento protegido.
+Exemplo: vaso com P M T A de dez bar, válvula ajustada em dez bar. Com uma válvula só, o código aceita que a pressão suba até dez por cento acima, durante o alívio.
+Esse excesso se chama acúmulo. Com várias válvulas, ele pode chegar a dezesseis por cento. E no caso de fogo, o limite é um pouco maior.
+Mas a pergunta central é outra: quanto ela precisa aliviar? Para isso, o processo lista os cenários de sobrepressão.
+Saída bloqueada: alguém fecha a válvula da descarga, e a bomba continua empurrando.
+Fogo externo: um incêndio embaixo do vaso, e o líquido vira vapor. Falha de controle: uma válvula trava aberta. E tubo rompido num trocador de calor.
+Cada cenário dá uma vazão de alívio. O maior deles é o cenário que manda, e é com ele que se escolhe o orifício da válvula.
+Depois vem a tubulação. Na entrada, a perda de carga até a válvula fica abaixo de três por cento da pressão de ajuste. Se passar disso, ela abre e fecha sem parar.
+E na saída, a contrapressão. A válvula convencional aceita até uns dez por cento. Acima disso, usa-se a válvula balanceada, com fole.
+Agora, o que eu prometi. A P S V foi dimensionada para a saída bloqueada. E ninguém calculou o cenário de fogo.
+No fogo, a vazão de alívio era quase três vezes maior. O orifício era pequeno demais, e a pressão subiu além do acúmulo permitido. Calibração certa, válvula errada.
+Resumindo: ajuste na P M T A, todos os cenários calculados, o maior manda, entrada abaixo de três por cento, e contrapressão conferida.
+Você já revisou a folha de dados de uma P S V? Comenta aí. E salva este vídeo para consultar depois.
+No próximo vídeo: Féu três, o pacote da decisão de investimento.
