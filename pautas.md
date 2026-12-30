@@ -26,7 +26,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 06 | Puxada aberta ou fechada: qual cresce mais as costas? | postado (2026-12-24, só Instagram; YouTube pendente) |
 | 07 | Máquina ou peso livre? | pronto (2026-12-27, aguardando OK) |
 | 08 | Proteína antes ou depois do treino? | postado (2026-12-28, só Instagram; YouTube pendente) |
-| 09 | Creatina funciona em quem não treina? | aprovado (2026-12-30, publica às 19:00) |
+| 09 | Creatina funciona em quem não treina? | postado (2026-12-30, só Instagram; YouTube pendente) |
 | 10 | Rosca com amplitude completa ou parcial alongada? | fila |
 | 11 | Treino em jejum queima mais gordura? | fila |
 | 12 | Treinar cada músculo 1x ou 2x por semana? | fila |
@@ -58,3 +58,4 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 2026-12-28 | Série verde #10 · Perdigueiro 30 dias | IG 17894043864478958 · YT lLrCAplrgEI |
 | 2026-12-28 | Por dentro do treino #08 · Proteína antes ou depois? | IG 18085256708394336 · YT pendente (limite diário de upload da Windsor) |
 | 2026-12-30 | Série verde #12 · Caminhada 30 min | IG 18117059036296426 · YT wtsInf2-QAU |
+| 2026-12-30 | Por dentro do treino #09 · Creatina sem treino | IG 18005373114030057 · YT pendente (limite diário de upload da Windsor) |
