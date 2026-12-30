@@ -26,8 +26,8 @@ Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a p
 | 2026-12-28 | 19:00 | Seu bolso (R1, sem foto do Keynes) | "Seu pãozinho depende do dólar" (trigo importado) | branco_salario | postado 28/12 19:00 · IG 18667937641041952 · YT pendente (limite diário do Windsor) · template branco_dolar_pao · EP06 Keynes volta pra fila quando chegar a foto |
 | 2026-12-29 | 12:00 | Recorte | Banco do Brasil: "Está quebrando?" | branco_bb | pronto (aguardando OK) · template recorte_bb |
 | 2026-12-29 | 19:00 | Vila Entrelinhas | Selic: "Uma reunião decide o juro do seu cartão" | vila_divida1 | pronto (aguardando OK) · template vila_selic |
-| 2026-12-30 | 12:00 | Polêmico | Rotativo do cartão: deveria ter teto de juros? | branco_maioridade | fila |
-| 2026-12-30 | 19:00 | Vila Entrelinhas | Dívida parte 3: "Dá pra pagar?" (já gerado para 26/12, não saiu) | vila_divida1 | pronto (aguardando OK) |
+| 2026-12-30 | 12:00 | Polêmico | Rotativo do cartão: deveria ter teto de juros? | branco_maioridade | pronto (aguardando OK) · template branco_rotativo |
+| 2026-12-30 | 19:00 | Vila Entrelinhas | Dívida parte 3: "Dá pra pagar?" (já gerado para 26/12, não saiu) | vila_divida1 | pronto (aguardando OK) · re-renderizado 30/12 (59,9 s, dados BC até out/2026) · template vila_divida3 |
 | 2026-12-31 | 12:00 | Seu bolso | Meta 2027: "Guardar R$ 100 por mês rende quanto?" | branco_salario | fila |
 | 2026-12-31 | 19:00 | Vila Entrelinhas | Repost Dívida parte 2: "Quem é a Raposa? Pode ser você" (no IG teve só 2 views em 22/12) | vila_divida1 | pronto (repost do vídeo de 22/12) |
 | 2027-01-01 | 12:00 | Vila Entrelinhas | "O que muda no seu bolso em 2027" (mínimo R$ 1.743) | vila_divida1 | fila |
