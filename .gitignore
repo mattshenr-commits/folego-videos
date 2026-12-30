@@ -9,3 +9,11 @@ studio/still_*.png
 studio/*.log
 contexto/trabalho/
 trabalho/entrega/
+
+# subprodutos de render (o mp4 e a capa só entram em contexto/reels e contexto/capas depois do OK)
+entregas/
+trabalho/*/aud/
+trabalho/*/*.mp4
+trabalho/*/*.png
+trabalho/*/*.jpg
+trabalho/*/*.log
