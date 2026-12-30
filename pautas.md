@@ -13,7 +13,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 09 | Flexão na parede (iniciante) | pronto (2026-12-27, aguardando OK) |
 | 10 | Perdigueiro (lombar) | postado (2026-12-28) |
 | 11 | Subir escada 10 min | pronto (2026-12-29, aguardando OK) |
-| 12 | Caminhada de 30 min | pronto (2026-12-30, aguardando OK) |
+| 12 | Caminhada de 30 min | postado (2026-12-30) |
 | 13 | Prancha lateral | fila |
 | 14 | Superman | fila |
 | 15 | Alongamento de 10 min | fila |
@@ -26,7 +26,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 06 | Puxada aberta ou fechada: qual cresce mais as costas? | postado (2026-12-24, só Instagram; YouTube pendente) |
 | 07 | Máquina ou peso livre? | pronto (2026-12-27, aguardando OK) |
 | 08 | Proteína antes ou depois do treino? | postado (2026-12-28, só Instagram; YouTube pendente) |
-| 09 | Creatina funciona em quem não treina? | pronto (2026-12-30, aguardando OK) |
+| 09 | Creatina funciona em quem não treina? | aprovado (2026-12-30, publica às 19:00) |
 | 10 | Rosca com amplitude completa ou parcial alongada? | fila |
 | 11 | Treino em jejum queima mais gordura? | fila |
 | 12 | Treinar cada músculo 1x ou 2x por semana? | fila |
@@ -57,3 +57,4 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 2026-12-25 | Erros comuns #02 · Abdominal com o pescoço puxado | IG 17953861815369015 · YT pendente (limite diário de upload da Windsor) |
 | 2026-12-28 | Série verde #10 · Perdigueiro 30 dias | IG 17894043864478958 · YT lLrCAplrgEI |
 | 2026-12-28 | Por dentro do treino #08 · Proteína antes ou depois? | IG 18085256708394336 · YT pendente (limite diário de upload da Windsor) |
+| 2026-12-30 | Série verde #12 · Caminhada 30 min | IG 18117059036296426 · YT wtsInf2-QAU |
