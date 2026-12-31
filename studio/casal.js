@@ -56,8 +56,9 @@ function frontPerson(who,o){
   const shL=[-sw/2+6,sy+34], shR=[sw/2-6,sy+34], aw=m?40:34;
   const A0={hips:[[-sw/2-46,sy+140],[-hw/2-10,hy-40]], down:[[-sw/2-22,sy+150],[-sw/2-26,hy-10]], flex:[[-sw/2-120,sy+60],[-sw/2-118,sy-70]]}; const A=A0[o.arms]||A0.hips;
   const mir=p=>[-p[0],p[1]];
-  s+=cap(shL,A[0],aw,C.skin)+cap(A[0],A[1],aw-4,C.skin)+`<circle cx="${A[1][0]}" cy="${A[1][1]}" r="${aw/2+2}" fill="${C.skin}" stroke="${OL}" stroke-width="5"/>`;
-  if(o.arms==='chin'){ s+=cap(shR,[sw/2-30,sy+110],aw,C.skin)+cap([sw/2-30,sy+110],[24,sy-30],aw-4,C.skin); }
+  if(o.arms!=='none') s+=cap(shL,A[0],aw,C.skin)+cap(A[0],A[1],aw-4,C.skin)+`<circle cx="${A[1][0]}" cy="${A[1][1]}" r="${aw/2+2}" fill="${C.skin}" stroke="${OL}" stroke-width="5"/>`;
+  if(o.arms==='none'){}
+  else if(o.arms==='chin'){ s+=cap(shR,[sw/2-30,sy+110],aw,C.skin)+cap([sw/2-30,sy+110],[24,sy-30],aw-4,C.skin); }
   else if(o.arms==='up'){ s+=cap(shR,[sw/2+40,sy-60],aw,C.skin)+cap([sw/2+40,sy-60],[sw/2+30,sy-200],aw-4,C.skin)+`<circle cx="${sw/2+30}" cy="${sy-200}" r="${aw/2+2}" fill="${C.skin}" stroke="${OL}" stroke-width="5"/>`; }
   else s+=cap(shR,mir(A[0]),aw,C.skin)+cap(mir(A[0]),mir(A[1]),aw-4,C.skin)+`<circle cx="${-A[1][0]}" cy="${A[1][1]}" r="${aw/2+2}" fill="${C.skin}" stroke="${OL}" stroke-width="5"/>`;
   if(o.arms==='flex'){[-1,1].forEach(d=>s+=`<ellipse cx="${d*(sw/2+56)}" cy="${sy+30}" rx="${m?34:26}" ry="${m?26:20}" fill="${C.skin}" stroke="${OL}" stroke-width="5"/>`);}

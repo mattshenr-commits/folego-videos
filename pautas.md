@@ -14,7 +14,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 10 | Perdigueiro (lombar) | postado (2026-12-28) |
 | 11 | Subir escada 10 min | pronto (2026-12-29, aguardando OK) |
 | 12 | Caminhada de 30 min | postado (2026-12-30) |
-| 13 | Prancha lateral | fila |
+| 13 | Prancha lateral | pronto (2026-12-31, aguardando OK) |
 | 14 | Superman | fila |
 | 15 | Alongamento de 10 min | fila |
 | 16 | Elevação de panturrilha | fila |
@@ -27,7 +27,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 07 | Máquina ou peso livre? | pronto (2026-12-27, aguardando OK) |
 | 08 | Proteína antes ou depois do treino? | postado (2026-12-28, só Instagram; YouTube pendente) |
 | 09 | Creatina funciona em quem não treina? | postado (2026-12-30, só Instagram; YouTube pendente) |
-| 10 | Rosca com amplitude completa ou parcial alongada? | fila |
+| 10 | Rosca com amplitude completa ou parcial alongada? | pronto (2026-12-31, aguardando OK) |
 | 11 | Treino em jejum queima mais gordura? | fila |
 | 12 | Treinar cada músculo 1x ou 2x por semana? | fila |
 | 13 | Música no treino aumenta a força? | fila |
