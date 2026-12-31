@@ -1,0 +1,43 @@
+# -*- coding: utf-8 -*-
+DATA = "QUINTA · 31 DE DEZEMBRO DE 2026"
+STORIES = [
+ [
+  dict(kind='capa', say="Contexto do Dia. Quinta-feira, trinta e um de dezembro. As dez notícias de ontem que você precisa saber. Começando pelo Brasil."),
+  dict(n='01', cat='BRASIL', icon='pessoa', head='Lula fecha o ministério: 41 pastas',
+       why='Foram anunciados mais 21 nomes, com governadores e parlamentares. A posse é em 5 de janeiro.', src='Calila Notícias, Amazonas1',
+       say="Lula anunciou mais vinte e um ministros e fechou a equipe do novo governo, com quarenta e uma pastas. A posse é no dia cinco de janeiro."),
+  dict(n='02', cat='BRASIL', icon='martelo', head='Moraes mantém pena de Bolsonaro',
+       why='O ministro negou reduzir a pena de 27 anos e 3 meses pela Lei da Dosimetria. A defesa diz que vai recorrer.', src='Exame, Portal Itapipoca',
+       say="No Supremo, Alexandre de Moraes negou reduzir a pena de Bolsonaro com a Lei da Dosimetria, e manteve os vinte e sete anos e três meses. A defesa diz que vai recorrer."),
+  dict(n='03', cat='BRASIL', icon='banco', head='Dívida bruta chega a 83,6% do PIB',
+       why='É o maior nível desde março de 2021, segundo dados de novembro do Banco Central.', src='Diário do Sudoeste, Imprensa 24h',
+       say="A dívida bruta do país chegou a oitenta e três vírgula seis por cento do PIB em novembro, o maior nível desde março de dois mil e vinte e um."),
+  dict(n='04', cat='BRASIL', icon='cifrao', head='Bolsa fecha 2026 em alta; dólar a R$ 5,73',
+       why='No último pregão do ano, o Ibovespa terminou aos 168 mil pontos. O dólar subiu mais de 4% em 2026.', src='Diário do Sudoeste, SpaceMoney, Imprensa 24h',
+       say="E a bolsa fechou o último pregão do ano aos cento e sessenta e oito mil pontos, com alta em dois mil e vinte e seis. O dólar terminou o ano a cinco e setenta e três."),
+ ],
+ [
+  dict(n='05', cat='MUNDO', icon='grafico_baixa', head='Wall Street cai pelo 3º dia seguido',
+       why='O S&P 500 recuou 0,84% e o Dow Jones fechou abaixo dos 50 mil pontos.', src='FinanceInTime, CEO Economy',
+       say="No mundo: Wall Street caiu pelo terceiro dia seguido, e o índice Dau Djôns fechou abaixo dos cinquenta mil pontos."),
+  dict(n='06', cat='MUNDO', icon='banco', head='Ata do Fed indica juros mais altos',
+       why='Quase todos os dirigentes do banco central americano veem novas altas de juros como apropriadas.', src='FinanceInTime, Motley Fool',
+       say="A ata do Féd mostrou que quase todos os dirigentes do banco central americano veem espaço para novas altas de juros."),
+  dict(n='07', cat='MUNDO', icon='ouro', head='Ouro caminha para o pior ano desde 2013',
+       why='O metal cai mais de 16% em 2026, pressionado pelo dólar forte e pelos juros altos.', src='VT Markets, NewsBytes, FinanceInTime',
+       say="E o ouro caminha para o pior ano desde dois mil e treze, com queda de mais de dezesseis por cento, pressionado pelo dólar forte."),
+ ],
+ [
+  dict(n='08', cat='CRIPTO', icon='bitcoin', head='Bitcoin perto de US$ 48 mil',
+       why='A moeda caminha para fechar 2026 com queda de mais de 40% no ano.', src='Motley Fool, The Company Chronicle',
+       say="Nas criptomoedas: o bitcoin ficou perto dos quarenta e oito mil dólares e caminha para fechar o ano com queda de mais de quarenta por cento."),
+  dict(n='09', cat='CRIPTO', icon='diamante', head='Ethereum pausa punição automática',
+       why='A partir de 7 de janeiro, a rede deixa de aplicar punições automáticas a validadores. Quem faz staking deve conferir se o provedor atualizou.', src='CryptoTicker, The Crypto Desk',
+       say="A rede ethereum vai pausar a punição automática de validadores a partir de sete de janeiro. Quem faz stêiquin deve conferir se o provedor atualizou."),
+  dict(n='10', cat='CRIPTO', icon='balanca', head='Coreia barra compra da dona da Upbit',
+       why='O órgão antitruste vetou a compra da Dunamu pela Naver Financial, citando concorrência e stablecoins.', src='Korea JoongAng Daily, Seoul Economic Daily',
+       say="E a Coreia do Sul barrou a compra da dona da corretora Âpbit pelo grupo Néiver, citando riscos à concorrência e às stablecoins."),
+  dict(kind='entrelinhas', text='Ano fecha com bolsa no azul, dólar mais caro e juros altos lá fora. A B3 volta no dia 4.',
+       say="Nas entrelinhas: o ano fecha com a bolsa no azul, dólar mais caro e juros altos lá fora. A bolsa volta no dia quatro. Segue o Contexto Entrelinhas."),
+ ],
+]
