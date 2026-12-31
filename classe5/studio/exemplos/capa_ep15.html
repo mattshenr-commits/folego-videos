@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:SG;font-weight:700;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:JB;font-weight:700;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const x=document.getElementById('c').getContext('2d');const BG='#0B2530',INK='#EEF2EF',COTA='#9DB7BF',OR='#FF6A13';
+function draw(){x.fillStyle=BG;x.fillRect(0,0,1080,1920);x.lineWidth=1;
+ for(let i=0;i<=27;i++){x.strokeStyle=i%5==0?'rgba(79,138,155,.26)':'rgba(79,138,155,.13)';x.beginPath();x.moveTo(i*40+.5,0);x.lineTo(i*40+.5,1920);x.stroke()}
+ for(let j=0;j<=48;j++){x.strokeStyle=j%5==0?'rgba(79,138,155,.26)':'rgba(79,138,155,.13)';x.beginPath();x.moveTo(0,j*40+.5);x.lineTo(1080,j*40+.5);x.stroke()}
+ // tag
+ x.font='700 34px JB';const tag='SÉRIE ENTREGÁVEIS · EP. 15';const tw=x.measureText(tag).width+44;x.fillStyle=OR;x.fillRect(90,330,tw,62);x.fillStyle=BG;x.textAlign='left';x.fillText(tag,112,373);
+ x.font='700 100px SG';x.fillStyle=INK;x.fillText('Vazão: 40 m³/h.',90,520);x.fillStyle=OR;x.fillText('O que falta?',90,632);
+ const RED='#FF5A3C';
+ // folha de dados
+ const X=150,Y=730,W=780;x.fillStyle='rgba(255,106,19,.15)';x.fillRect(X,Y,W,90);x.strokeStyle=OR;x.lineWidth=4;x.strokeRect(X,Y,W,90);x.font='700 34px JB';x.fillStyle=OR;x.textAlign='center';x.fillText('P-101 · BOMBA',X+W/2,Y+58);
+ const rows=[['FLUIDO','ÁGUA',INK],['VAZÃO MÍN.','?',RED],['VAZÃO NORMAL','40 m³/h',OR],['VAZÃO MÁX.','?',RED]];
+ rows.forEach(([l,v,c],k)=>{const Yr=Y+90+k*110;const bad=c==RED;x.fillStyle=bad?'rgba(255,90,60,.14)':BG;x.fillRect(X,Yr,W,110);x.strokeStyle=bad?RED:COTA;x.lineWidth=bad?5:2;x.strokeRect(X,Yr,W,110);
+  x.strokeStyle=COTA;x.lineWidth=2;x.beginPath();x.moveTo(X+W*.55,Yr);x.lineTo(X+W*.55,Yr+110);x.stroke();
+  x.font='700 36px JB';x.textAlign='left';x.fillStyle=INK;x.fillText(l,X+28,Yr+68);x.fillStyle=c;x.font=bad?'700 56px JB':'700 36px JB';x.fillText(v,X+W*.55+30,Yr+(bad?76:68))});
+ x.font='700 30px JB';x.fillStyle='#9DB7BF';x.textAlign='left';x.fillText('FOLHA DE DADOS · VALORES ILUSTRATIVOS',90,1340);
+ x.fillStyle=OR;x.fillRect(90,1380,900,10);
+ // carimbo
+ const y0=1560,h=96;x.strokeStyle=INK;x.lineWidth=3;x.strokeRect(90,y0,900,h);x.strokeStyle=OR;x.lineWidth=4;x.strokeRect(110,y0+16,64,64);
+ x.font='700 54px SG';x.fillStyle=OR;x.textAlign='center';x.fillText('5',142,y0+68);x.font='700 40px SG';x.fillStyle=INK;x.textAlign='left';x.fillText('CLASSE',190,y0+62);
+ x.font='700 26px JB';x.fillStyle=COTA;x.textAlign='right';x.fillText('ENGENHARIA DE PROJETOS',970,y0+60);
+ window.DONE=true}
+Promise.all(['700 40px SG','700 40px JB'].map(f=>document.fonts.load(f))).then(draw);
+</script></body></html>

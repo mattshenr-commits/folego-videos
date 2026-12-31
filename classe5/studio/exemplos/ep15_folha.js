@@ -1,5 +1,5 @@
-const CAP=["Um único campo desta folha de dados obrigou o projeto a trocar a bomba, o motor e a válvula de controle.",
-"Se você trabalha com projeto, isso pode acontecer na sua próxima folha. E no final, eu te conto qual foi o campo.",
+const CAP=["Esta folha de dados diz: vazão, 40 m³/h. O que está faltando?",
+"Se você trabalha com projeto, esse vazio já obrigou a trocar bomba, motor e válvula. No final, eu te conto o que faltava.",
 "A folha de dados é o documento que diz, numa página, tudo o que um equipamento ou instrumento precisa ter. Uma folha para cada item.",
 "E ela não tem um dono só. Processos começa: fluido, vazão, pressão, temperatura e densidade. São as condições de operação.",
 "A mecânica completa: material, pressão e temperatura de projeto, normas e testes.",
@@ -11,16 +11,16 @@ const CAP=["Um único campo desta folha de dados obrigou o projeto a trocar a bo
 "Campo que ninguém sabe ainda vira pendência, marcada como \"a confirmar\". A folha pode ir para cotação assim, mas toda pendência precisa estar fechada antes da compra.",
 "Cada mudança gera uma nova revisão, marcada com uma nuvem e um triângulo. E a revisão precisa circular para todas as disciplinas que usam aquele dado.",
 "Depois do pedido, a folha recebe os dados reais do fornecedor e vira a versão \"como comprado\". É ela que vai para a operação.",
-"Agora, o que eu prometi. O campo foi a vazão. A folha trazia só a vazão normal, sem a mínima e sem a máxima.",
+"Agora, o que eu prometi. Faltavam a vazão mínima e a vazão máxima. A folha trazia só a normal.",
 "A bomba foi escolhida para a normal e não entregou a máxima. E a válvula de controle, sem a mínima, trabalhava quase fechada. Resultado: bomba, motor e válvula trocados.",
 "Resumindo: processos começa, cada disciplina completa, as revisões circulam, e a vazão vem sempre com mínima, normal e máxima.",
 "Qual campo da folha de dados mais te dá dor de cabeça? Comenta aí, e salva este vídeo.",
-"No próximo vídeo: como ler um diagrama unifilar, o mapa da energia da planta."];
+"No próximo vídeo: diagrama de malha, do instrumento ao SDCD."];
 const RED='#FF5A3C';
 function tagTop(txt,y=215,s=34,col=OR){x.save();x.translate(540,y);x.fillStyle=col;font(700,s,'JB');const tw=x.measureText(txt).width+40;x.fillRect(-tw/2,-s-4,tw,s*1.75);x.fillStyle=BG;x.textAlign='center';x.fillText(txt,0,s*.12);x.restore()}
 function badge(t,i){if(i<1||i>12)return;const p=i==1?pop(pr(t-S[1][0],S[1][1]-S[1][0]-3.2,S[1][1]-S[1][0]-2.8)):1;if(p<=0)return;x.save();x.translate(790,318);x.scale(p,p);const k=.6+.4*Math.abs(Math.sin(t*2));
  x.fillStyle=BG;x.fillRect(-230,-34,460,68);x.strokeStyle=`rgba(255,106,19,${k})`;x.lineWidth=4;x.strokeRect(-230,-34,460,68);
- x.strokeStyle=OR;x.lineWidth=4;x.strokeRect(-212,-10,26,22);x.beginPath();x.arc(-199,-10,10,Math.PI,0);x.stroke();mono('QUAL CAMPO · NO FINAL',20,10,22,OR,'center',700);x.restore()}
+ x.strokeStyle=OR;x.lineWidth=4;x.strokeRect(-212,-10,26,22);x.beginPath();x.arc(-199,-10,10,Math.PI,0);x.stroke();mono('O QUE FALTA · NO FINAL',20,10,22,OR,'center',700);x.restore()}
 function xmark(cx,cy,s,col=RED){x.strokeStyle=col;x.lineWidth=10*s;x.beginPath();x.moveTo(cx-40*s,cy-40*s);x.lineTo(cx+40*s,cy+40*s);x.moveTo(cx+40*s,cy-40*s);x.lineTo(cx-40*s,cy+40*s);x.stroke()}
 // folha de dados: cabeçalho + linhas [rótulo, valor, cor do valor]
 function sheet(X,Y,w,title,rows,p=1,rh=72){box(X,Y,w,90,OR,4,'rgba(255,106,19,.15)');mono(title,X+w/2,Y+58,26,OR,'center',700);
@@ -34,10 +34,10 @@ function cloud(cx,cy,w,h,p){x.strokeStyle=OR;x.lineWidth=4;const n=16;const P=[]
 function tri(cx,cy,n,s=1){x.save();x.translate(cx,cy);x.scale(s,s);x.strokeStyle=OR;x.lineWidth=4;x.fillStyle=BG;x.beginPath();x.moveTo(0,-34);x.lineTo(32,22);x.lineTo(-32,22);x.closePath();x.fill();x.stroke();mono(n,0,14,26,OR,'center',700);x.restore()}
 function hook(lt,ga,full){const t2=full?lt:9;x.globalAlpha=ga;
  box(110,600,400,560,INK,3,BG);x.fillStyle='rgba(255,106,19,.15)';x.fillRect(112,602,396,80);mono('FOLHA DE DADOS',310,652,24,OR,'center',700);
- for(let k=0;k<6;k++){const Y=720+k*70;x.fillStyle='rgba(157,183,191,.45)';x.fillRect(140,Y,150-(k%3)*30,16);x.fillRect(320,Y,140-(k%2)*40,16)}
- const hl=pr(t2,.6,1.1);if(hl>0){const pul=.5+.5*Math.abs(Math.sin(t2*3));x.globalAlpha=ga*eo(hl);x.strokeStyle=RED;x.lineWidth=6;x.strokeRect(124,768,372,60);x.fillStyle=`rgba(255,90,60,${.2+.2*pul})`;x.fillRect(124,768,372,60);mono('?',470,812,40,RED,'center',700);x.globalAlpha=ga}
- [['BOMBA',(cx,cy,c)=>pump(cx+20,cy,.55,c,t2*4)],['MOTOR',(cx,cy,c)=>motor(cx-10,cy,.75,c)],['VÁLVULA',(cx,cy,c)=>cvalve(cx,cy+10,1,c)]].forEach(([l,f],k)=>{const cy=680+k*200;const bad=pr(t2,1.6+k*.7,2+k*.7);const c=bad>0?RED:INK;
-  arrowTo(515,798,640,cy,bad>0?RED:COTA,3,eo(pr(t2,1.1,1.6)));f(780,cy,c);mono(l,780,cy+95,22,c,'center',700);if(bad>0){x.globalAlpha=ga*eo(bad);xmark(930,cy,.5);x.globalAlpha=ga}});
+ for(let k=0;k<6;k++){if(k==1)continue;const Y=720+k*70;x.fillStyle='rgba(157,183,191,.45)';x.fillRect(140,Y,150-(k%3)*30,16);x.fillRect(320,Y,140-(k%2)*40,16)}
+ const hl=pr(t2,0,.3);if(hl>0){const pul=.5+.5*Math.abs(Math.sin(t2*3));x.globalAlpha=ga*eo(hl);x.fillStyle=BG;x.fillRect(124,768,372,60);x.strokeStyle=RED;x.lineWidth=6;x.strokeRect(124,768,372,60);x.fillStyle=`rgba(255,90,60,${.12+.15*pul})`;x.fillRect(124,768,372,60);mono('VAZÃO',142,810,24,INK,'left',700);mono('40 m³/h',290,810,24,OR,'left',700);mono('?',472,812,40,RED,'center',700);x.globalAlpha=ga}
+ [['BOMBA',(cx,cy,c)=>pump(cx+20,cy,.55,c,t2*4)],['MOTOR',(cx,cy,c)=>motor(cx-10,cy,.75,c)],['VÁLVULA',(cx,cy,c)=>cvalve(cx,cy+10,1,c)]].forEach(([l,f],k)=>{const cy=680+k*200;const bad=pr(t2,3.2+k*.6,3.6+k*.6);const c=bad>0?RED:INK;
+  arrowTo(515,798,640,cy,bad>0?RED:COTA,3,eo(pr(t2,2.4,2.9)));f(780,cy,c);mono(l,780,cy+95,22,c,'center',700);if(bad>0){x.globalAlpha=ga*eo(bad);xmark(930,cy,.5);x.globalAlpha=ga}});
  x.globalAlpha=1}
 function hub(lt,p,err){const cx=540,cy=830;const D6=[['PROCESSOS',-1],['MECÂNICA',-1],['TUBULAÇÃO',-1],['CIVIL',1],['ELÉTRICA',1],['INSTRUM.',1]];
  D6.forEach(([l,s],k)=>{const r=k%3;const bx=s<0?230:850,by=560+r*270;const q=eo(pr(p,.1+k*.08,.4+k*.08));if(q<=0)return;x.globalAlpha=q;x.strokeStyle=COTA;x.lineWidth=3;x.beginPath();x.moveTo(cx+s*120,cy);x.lineTo(bx-s*130,by);x.stroke();
@@ -48,13 +48,19 @@ function hub(lt,p,err){const cx=540,cy=830;const D6=[['PROCESSOS',-1],['MECÂNIC
 function unif(p){x.strokeStyle=INK;x.lineWidth=5;const a=eo(pr(p,0,.3));x.globalAlpha=a;x.beginPath();x.arc(540,800,45,0,7);x.stroke();x.beginPath();x.arc(540,860,45,0,7);x.stroke();mono('TRAFO',640,840,22,COTA,'left',700);
  poly(L([540,700],[540,755]),a);poly(L([540,905],[540,960]),a);x.lineWidth=10;poly(L([300,960],[780,960]),eo(pr(p,.25,.5)));x.lineWidth=5;
  [380,540,700].forEach((X,k)=>{const q=eo(pr(p,.45+k*.1,.7+k*.1));if(q<=0)return;x.globalAlpha=q;x.strokeStyle=INK;poly(L([X,960],[X,1000]),1);x.strokeRect(X-18,1000,36,36);poly(L([X,1036],[X,1080]),1);x.beginPath();x.arc(X,1120,40,0,7);x.stroke();mono('M',X,1134,34,OR,'center',700)});x.globalAlpha=1}
+function malha(p){const a=eo(pr(p,0,.3));x.globalAlpha*=1;bal(200,860,62,'field','FT','101',OR);
+ x.strokeStyle=COTA;x.lineWidth=3;sigLine(262,860,420,860,'elec',eo(pr(p,.2,.45)));
+ const q1=eo(pr(p,.4,.6));if(q1>0){box(420,800,160,120,INK,3,BG);mono('CX',500,872,30,INK,'center',700);mono('CAIXA',500,965,20,COTA,'center',700)}
+ x.strokeStyle=COTA;x.lineWidth=3;sigLine(580,860,720,860,'elec',eo(pr(p,.55,.8)));
+ const q2=eo(pr(p,.75,1));if(q2>0){box(720,780,240,160,OR,5,'rgba(255,106,19,.12)');mono('SDCD',840,875,34,OR,'center',700);mono('SALA DE CONTROLE',840,985,20,COTA,'center',700)}
+ mono('CAMPO',200,985,20,COTA,'center',700)}
 window.render=function(t){x.setTransform(1,0,0,1,0,0);x.lineCap='round';x.lineJoin='round';x.globalAlpha=1;grid(t);
  let i=S.findIndex(s=>t>=s[0]&&t<s[1]);if(i<0)i=S.length-1;const lt=t-S[i][0],dur=S[i][1]-S[i][0];
  let sh=[0,0];if(i==0)sh=shk(lt,3.6,1,6);if(i==14)sh=shk(lt,dur*.75,.8,6);
  x.save();x.translate(sh[0],sh[1]);
  const loopP=i==17?pr(lt,dur-1.2,dur-.8):0;
- if(i==0||loopP>0){const ga=i==17?eo(loopP):1;x.globalAlpha=ga;if(i==0)tagTop('PARA QUEM TRABALHA COM PROJETOS');x.globalAlpha=ga;head([['Um campo desta folha',INK],['trocou 3 equipamentos.',OR]],420,68,i==0?pr(lt,0,.4):1);hook(lt,ga,i==0)}
- if(i==1){head([['Qual foi',INK],['o campo?',OR]],440,90,pr(lt,0,.4));hook(9,.3,false)}
+ if(i==0||loopP>0){const ga=i==17?eo(loopP):1;x.globalAlpha=ga;if(i==0)tagTop('PARA QUEM TRABALHA COM PROJETOS');x.globalAlpha=ga;head([['Vazão: 40 m³/h.',INK],['O que está faltando?',OR]],420,68,i==0?pr(lt,0,.3):1);hook(lt,ga,i==0)}
+ if(i==1){head([['Esse vazio trocou',INK],['3 equipamentos.',OR]],440,72,pr(lt,0,.4));hook(9,.3,false)}
  if(i==2){mono('FOLHA DE DADOS',540,470,54,OR,'center',700);['E-201','P-102'].forEach((l,k)=>{const q=eo(pr(lt,dur*.6+k*.3,dur*.6+k*.3+.4));x.globalAlpha=q;box(330-(k+1)*40,560-(k+1)*30,420,560,COTA,3,BG);mono(l,330-(k+1)*40+20,560-(k+1)*30+40,24,COTA,'left',700)});x.globalAlpha=1;
   sheet(330,560,420,'P-101 · BOMBA',[['SERVIÇO','ÁGUA'],['VAZÃO',''],['PRESSÃO',''],['MATERIAL',''],['MOTOR',''],['TESTES','']],pr(lt,.2,1.6),78);
   const c=pr(lt,dur*.7,dur*.7+.4);if(c>0)chip(540,1230,'UMA FOLHA PARA CADA ITEM',OR,pop(c),620)}
@@ -86,9 +92,9 @@ window.render=function(t){x.setTransform(1,0,0,1,0,0);x.lineCap='round';x.lineJo
  if(i==12){tagTop('DEPOIS DO PEDIDO',450,36);box(110,580,260,200,INK,3,BG);mono('FORNECEDOR',240,690,26,INK,'center',700);arrowTo(380,680,450,680,OR,6,eo(pr(lt,.4,1)));
   sheet(460,540,460,'FOLHA · DADOS REAIS',[['PESO','1.850 kg',OR],['POTÊNCIA','37 kW',OR],['MODELO','80-250',OR]],pr(lt,.6,2),80);stamp(250,880,'COMO COMPRADO',pop(pr(lt,dur*.4,dur*.4+.4)),-.12,30);
   const o=pr(lt,dur*.62,dur*.62+.5);if(o>0){arrowTo(690,900,690,990,OR,6,eo(o));x.globalAlpha=eo(o);box(460,1000,460,100,OR,5,'rgba(255,106,19,.12)');mono('OPERAÇÃO',690,1062,32,OR,'center',700);x.globalAlpha=1}mono('VALORES ILUSTRATIVOS',540,1240,20,COTA,'center',700)}
- if(i==13){const op=pop(pr(lt,0,.4));x.save();x.translate(540,440);x.scale(op,op);x.fillStyle=OR;font(700,40,'JB');const tw=x.measureText('O CAMPO').width+44;x.fillRect(-tw/2,-46,tw,66);x.fillStyle=BG;x.textAlign='center';x.fillText('O CAMPO',0,2);x.restore();
+ if(i==13){const op=pop(pr(lt,0,.4));x.save();x.translate(540,440);x.scale(op,op);x.fillStyle=OR;font(700,40,'JB');const tw=x.measureText('O QUE FALTAVA').width+44;x.fillRect(-tw/2,-46,tw,66);x.fillStyle=BG;x.textAlign='center';x.fillText('O QUE FALTAVA',0,2);x.restore();
   const v=pop(pr(lt,1.2,1.7));if(v>0){x.save();x.translate(540,600);x.scale(v,v);font(700,130);x.fillStyle=INK;x.textAlign='center';x.fillText('VAZÃO',0,40);x.restore()}
-  [['MÍNIMA','—',RED,dur*.75],['NORMAL','40 m³/h',INK,dur*.45],['MÁXIMA','—',RED,dur*.85]].forEach(([a,b,c,st],k)=>{const q=eo(pr(lt,st,st+.4));if(q<=0)return;x.globalAlpha=q;const Y=740+k*130;box(150,Y,780,110,c==RED?RED:COTA,c==RED?5:3,c==RED?'rgba(255,90,60,.12)':BG);mono(a,190,Y+70,34,INK,'left',700);mono(b,700,Y+70,38,c,'center',700);x.globalAlpha=1});
+  [['MÍNIMA','—',RED,dur*.38],['NORMAL','40 m³/h',INK,dur*.72],['MÁXIMA','—',RED,dur*.5]].forEach(([a,b,c,st],k)=>{const q=eo(pr(lt,st,st+.4));if(q<=0)return;x.globalAlpha=q;const Y=740+k*130;box(150,Y,780,110,c==RED?RED:COTA,c==RED?5:3,c==RED?'rgba(255,90,60,.12)':BG);mono(a,190,Y+70,34,INK,'left',700);mono(b,700,Y+70,38,c,'center',700);x.globalAlpha=1});
   mono('VALORES ILUSTRATIVOS',540,1200,20,COTA,'center',700)}
  if(i==14){const a1=dur*.62;if(lt<a1){const X0=170,Y0=1000,Wd=560,Hh=400;mono('BOMBA',X0,560,26,COTA,'left',700);x.strokeStyle=COTA;x.lineWidth=3;x.beginPath();x.moveTo(X0,Y0-Hh);x.lineTo(X0,Y0);x.lineTo(X0+Wd,Y0);x.stroke();mono('VAZÃO',X0+Wd,Y0+36,20,COTA,'right',700);
    const p=eo(pr(lt,.2,1.2));x.strokeStyle=INK;x.lineWidth=6;x.beginPath();for(let k=0;k<=50*p;k++){const q=k/50*.72;const px=X0+q*Wd,py=Y0-Hh*(.9-.9*q*q);k?x.lineTo(px,py):x.moveTo(px,py)}x.stroke();
@@ -101,6 +107,6 @@ window.render=function(t){x.setTransform(1,0,0,1,0,0);x.lineCap='round';x.lineJo
    box(90+(1-q)*-200,Y,900,120,OR,5,'rgba(255,106,19,.12)');check(170+(1-q)*-200,Y+60,1.1,OR,1);font(700,46);x.fillStyle=INK;x.textAlign='left';x.fillText(l,250+(1-q)*-200,Y+76)});x.globalAlpha=1}
  if(i==16){const a1=dur*.62;if(lt<a1){head([['Qual campo te dá',INK],['dor de cabeça?',OR]],440,76,pr(lt,0,.5));bubble(540,880,pop(pr(lt,.6,1))*(1+.04*Math.sin(lt*5)),lt)}
   else{const l2=lt-a1;head([['Salva para',INK],['consultar depois.',OR]],420,84,pr(l2,0,.4));bookmark(540,830,eio(pr(l2,.3,1.1)))}}
- if(i==17&&loopP<=0){const out=1-pr(lt,dur-1.6,dur-1.2);x.globalAlpha=out;tagTop('PRÓXIMO EPISÓDIO',440);x.globalAlpha=out;head([['Diagrama unifilar:',INK],['o mapa da energia.',OR]],560,70,pr(lt,0,.6));x.globalAlpha=out;unif(pr(lt,.6,3));x.globalAlpha=1}
+ if(i==17&&loopP<=0){const out=1-pr(lt,dur-1.6,dur-1.2);x.globalAlpha=out;tagTop('PRÓXIMO EPISÓDIO',440);x.globalAlpha=out;head([['Diagrama de malha:',INK],['do instrumento ao SDCD.',OR]],560,64,pr(lt,0,.6));x.globalAlpha=out;malha(pr(lt,.6,3));x.globalAlpha=1}
  badge(t,i);
  x.restore();carimbo(t);caption(t)};

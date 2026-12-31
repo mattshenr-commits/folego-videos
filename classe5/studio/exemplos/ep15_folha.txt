@@ -1,5 +1,5 @@
-Um único campo desta folha de dados obrigou o projeto a trocar a bomba, o motor e a válvula de controle.
-Se você trabalha com projeto, isso pode acontecer na sua próxima folha. E no final, eu te conto qual foi o campo.
+Esta folha de dados diz: vazão, quarenta metros cúbicos por hora. O que está faltando?
+Se você trabalha com projeto, esse vazio já obrigou a trocar bomba, motor e válvula. No final, eu te conto o que faltava.
 A folha de dados é o documento que diz, numa página, tudo o que um equipamento ou instrumento precisa ter. Uma folha para cada item.
 E ela não tem um dono só. Processos começa: fluido, vazão, pressão, temperatura e densidade. São as condições de operação.
 A mecânica completa: material, pressão e temperatura de projeto, normas e testes.
@@ -11,8 +11,8 @@ Atenção às condições. A normal é a do dia a dia. A mínima e a máxima sã
 Campo que ninguém sabe ainda vira pendência, marcada como a confirmar. A folha pode ir para cotação assim, mas toda pendência precisa estar fechada antes da compra.
 Cada mudança gera uma nova revisão, marcada com uma nuvem e um triângulo. E a revisão precisa circular para todas as disciplinas que usam aquele dado.
 Depois do pedido, a folha recebe os dados reais do fornecedor e vira a versão como comprado. É ela que vai para a operação.
-Agora, o que eu prometi. O campo foi a vazão. A folha trazia só a vazão normal, sem a mínima e sem a máxima.
+Agora, o que eu prometi. Faltavam a vazão mínima e a vazão máxima. A folha trazia só a normal.
 A bomba foi escolhida para a normal e não entregou a máxima. E a válvula de controle, sem a mínima, trabalhava quase fechada. Resultado: bomba, motor e válvula trocados.
 Resumindo: processos começa, cada disciplina completa, as revisões circulam, e a vazão vem sempre com mínima, normal e máxima.
 Qual campo da folha de dados mais te dá dor de cabeça? Comenta aí, e salva este vídeo.
-No próximo vídeo: como ler um diagrama unifilar, o mapa da energia da planta.
+No próximo vídeo: diagrama de malha, do instrumento ao S D C D.
