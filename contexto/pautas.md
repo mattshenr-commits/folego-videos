@@ -28,8 +28,8 @@ Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a p
 | 2026-12-29 | 19:00 | Vila Entrelinhas | Selic: "Uma reunião decide o juro do seu cartão" | vila_divida1 | pronto (aguardando OK) · template vila_selic |
 | 2026-12-30 | 12:00 | Polêmico | Rotativo do cartão: deveria ter teto de juros? | branco_maioridade | postado 30/12 12:00 · IG 18110841725377273 · YT pendente (limite diário do Windsor) · template branco_rotativo |
 | 2026-12-30 | 19:00 | Vila Entrelinhas | Dívida parte 3: "Dá pra pagar?" (já gerado para 26/12, não saiu) | vila_divida1 | postado 30/12 19:00 · IG 18117359159577719 · YT pendente (limite diário do Windsor) · template vila_divida3 |
-| 2026-12-31 | 12:00 | Seu bolso | Meta 2027: "Guardar R$ 100 por mês rende quanto?" | branco_salario | fila |
-| 2026-12-31 | 19:00 | Vila Entrelinhas | Repost Dívida parte 2: "Quem é a Raposa? Pode ser você" (no IG teve só 2 views em 22/12) | vila_divida1 | pronto (repost do vídeo de 22/12) |
+| 2026-12-31 | 12:00 | Seu bolso | Meta 2027: "Guardar R$ 100 por mês rende quanto?" | branco_salario | pronto (aguardando OK) · template branco_guardar100 |
+| 2026-12-31 | 19:00 | Vila Entrelinhas | Repost Dívida parte 2: "Quem é a Raposa? Pode ser você" (no IG teve só 2 views em 22/12) | vila_divida1 | pronto (aguardando OK) · repost de reels/2026-12-22_19h_vila_divida2.mp4 |
 | 2027-01-01 | 12:00 | Vila Entrelinhas | "O que muda no seu bolso em 2027" (mínimo R$ 1.743) | vila_divida1 | fila |
 | 2027-01-01 | 19:00 | Recorte | Ajuste fiscal: "R$ 297,8 bi: de onde sai?" | branco_ajuste_fiscal | fila |
 | 2027-01-02 | 12:00 | Polêmico | Petrobras deveria segurar o preço da gasolina? Os dois lados | branco_maioridade | fila |
