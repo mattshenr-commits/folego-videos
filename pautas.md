@@ -15,7 +15,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 11 | Subir escada 10 min | pronto (2026-12-29, aguardando OK) |
 | 12 | Caminhada de 30 min | postado (2026-12-30) |
 | 13 | Prancha lateral | pronto (2026-12-31, aguardando OK) |
-| 14 | Superman | fila |
+| 14 | Superman | pronto (2027-01-01, aguardando OK) |
 | 15 | Alongamento de 10 min | fila |
 | 16 | Elevação de panturrilha | fila |
 
@@ -39,7 +39,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 01 | "Perdeu 1 kg no treino? Era água" (versão 2) | postado (2026-12-22, só Instagram; YouTube pendente) |
 | 02 | Abdominal com o pescoço puxado | postado (2026-12-25, só Instagram; YouTube pendente) |
 | 03 | Agachamento com o calcanhar subindo | pronto (2026-12-29, aguardando OK) |
-| 04 | Beber só quando dá sede no treino longo | fila |
+| 04 | Beber só quando dá sede no treino longo | pronto (2027-01-01, aguardando OK) |
 | 05 | Alongar parado antes de correr | fila |
 | 06 | Treinar sempre a mesma carga | fila |
 
