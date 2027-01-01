@@ -30,8 +30,8 @@ Espelho da aba Calendário da planilha do plano. Se as duas divergirem, vale a p
 | 2026-12-30 | 19:00 | Vila Entrelinhas | Dívida parte 3: "Dá pra pagar?" (já gerado para 26/12, não saiu) | vila_divida1 | postado 30/12 19:00 · IG 18117359159577719 · YT pendente (limite diário do Windsor) · template vila_divida3 |
 | 2026-12-31 | 12:00 | Seu bolso | Meta 2027: "Guardar R$ 100 por mês rende quanto?" | branco_salario | pronto (aguardando OK) · template branco_guardar100 |
 | 2026-12-31 | 19:00 | Vila Entrelinhas | Repost Dívida parte 2: "Quem é a Raposa? Pode ser você" (no IG teve só 2 views em 22/12) | vila_divida1 | pronto (aguardando OK) · repost de reels/2026-12-22_19h_vila_divida2.mp4 |
-| 2027-01-01 | 12:00 | Vila Entrelinhas | "O que muda no seu bolso em 2027" (mínimo R$ 1.743) | vila_divida1 | fila |
-| 2027-01-01 | 19:00 | Recorte | Ajuste fiscal: "R$ 297,8 bi: de onde sai?" | branco_ajuste_fiscal | fila |
+| 2027-01-01 | 12:00 | Vila Entrelinhas | "O que muda no seu bolso em 2027" (mínimo R$ 1.743) | vila_divida1 | pronto (aguardando OK) · template vila_bolso2027 |
+| 2027-01-01 | 19:00 | Recorte | Ajuste fiscal: "R$ 297,8 bi: de onde sai?" → refeito como "LCI e LCA agora pagam imposto: o ajuste virou lei" (Lei 15.588 e EC 143 já valem; R$ 297,8 bi não confirmado) | branco_ajuste_fiscal | pronto (aguardando OK) · template branco_ajuste_lei |
 | 2027-01-02 | 12:00 | Polêmico | Petrobras deveria segurar o preço da gasolina? Os dois lados | branco_maioridade | fila |
 | 2027-01-02 | 19:00 | Vila Entrelinhas | IPCA: "O carrinho que mede a inflação" | vila_divida1 | fila |
 | 2027-01-03 | 12:00 | Vila Entrelinhas | Impostos: "Quanto da sua ficha vai pro Tucano?" (reserva R5) | vila_divida1 | fila |
