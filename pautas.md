@@ -16,7 +16,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 12 | Caminhada de 30 min | postado (2026-12-30) |
 | 13 | Prancha lateral | pronto (2026-12-31, aguardando OK) |
 | 14 | Superman | pronto (2027-01-01, aguardando OK) |
-| 15 | Alongamento de 10 min | fila |
+| 15 | Alongamento de 10 min | pronto (2027-01-02, aguardando OK) |
 | 16 | Elevação de panturrilha | fila |
 
 ## Por dentro do treino — um estudo, quem ganha?
@@ -28,7 +28,7 @@ Manhã (07:30) = série verde. Noite (19:00) = Por dentro do treino (seg, qua, q
 | 08 | Proteína antes ou depois do treino? | postado (2026-12-28, só Instagram; YouTube pendente) |
 | 09 | Creatina funciona em quem não treina? | postado (2026-12-30, só Instagram; YouTube pendente) |
 | 10 | Rosca com amplitude completa ou parcial alongada? | pronto (2026-12-31, aguardando OK) |
-| 11 | Treino em jejum queima mais gordura? | fila |
+| 11 | Treino em jejum queima mais gordura? | pronto (2027-01-02, aguardando OK) |
 | 12 | Treinar cada músculo 1x ou 2x por semana? | fila |
 | 13 | Música no treino aumenta a força? | fila |
 | 14 | Dormir pouco atrapalha o ganho de músculo? | fila |
