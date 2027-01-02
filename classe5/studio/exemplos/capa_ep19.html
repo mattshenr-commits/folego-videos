@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:SG;font-weight:700;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:JB;font-weight:700;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2)}
+html,body{margin:0}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const x=document.getElementById('c').getContext('2d');const BG='#0B2530',INK='#EEF2EF',COTA='#9DB7BF',OR='#FF6A13';
+function draw(){x.fillStyle=BG;x.fillRect(0,0,1080,1920);x.lineWidth=1;
+ for(let i=0;i<=27;i++){x.strokeStyle=i%5==0?'rgba(79,138,155,.26)':'rgba(79,138,155,.13)';x.beginPath();x.moveTo(i*40+.5,0);x.lineTo(i*40+.5,1920);x.stroke()}
+ for(let j=0;j<=48;j++){x.strokeStyle=j%5==0?'rgba(79,138,155,.26)':'rgba(79,138,155,.13)';x.beginPath();x.moveTo(0,j*40+.5);x.lineTo(1080,j*40+.5);x.stroke()}
+ // tag
+ x.font='700 34px JB';const tag='SÉRIE ENTREGÁVEIS · EP. 19';const tw=x.measureText(tag).width+44;x.fillStyle=OR;x.fillRect(90,330,tw,62);x.fillStyle=BG;x.textAlign='left';x.fillText(tag,112,373);
+ x.font='700 96px SG';x.fillStyle=INK;x.fillText('Mede certo.',90,520);x.fillStyle=OR;x.fillText('E a tela oscila.',90,628);
+ const RED='#FF5A3C';x.lineCap='round';x.lineJoin='round';
+ // transmissor
+ x.strokeStyle=INK;x.lineWidth=7;x.beginPath();x.arc(230,800,80,0,7);x.stroke();x.strokeRect(165,900,130,100);x.beginPath();x.moveTo(200,1000);x.lineTo(200,1040);x.moveTo(260,1000);x.lineTo(260,1040);x.stroke();
+ x.font='700 52px JB';x.fillStyle=INK;x.textAlign='center';x.fillText('FT',230,798);x.font='500 34px JB';x.fillText('101',230,840);
+ // cabo
+ x.setLineDash([12,10]);x.strokeStyle='#9DB7BF';x.lineWidth=3;x.beginPath();x.moveTo(300,925);x.lineTo(700,925);x.moveTo(300,975);x.lineTo(700,975);x.stroke();x.setLineDash([]);
+ x.strokeStyle=INK;x.lineWidth=5;x.beginPath();x.moveTo(300,942);x.lineTo(700,942);x.stroke();x.strokeStyle=OR;x.beginPath();x.moveTo(300,958);x.lineTo(700,958);x.stroke();
+ // sdcd
+ x.strokeStyle=INK;x.lineWidth=7;x.strokeRect(720,770,200,280);for(let k=0;k<5;k++){x.strokeStyle=k==2?OR:'#9DB7BF';x.lineWidth=k==2?6:3;x.strokeRect(745+k*32,800,22,170)}x.font='700 36px JB';x.fillStyle=INK;x.fillText('SDCD',820,1030);
+ // tela
+ x.strokeStyle='#9DB7BF';x.lineWidth=4;x.strokeRect(90,1090,900,200);x.strokeStyle=RED;x.lineWidth=7;x.beginPath();for(let k=0;k<=90;k++){const u=k/90;const px=120+u*840;const py=1200+70*(Math.sin(u*47)*.6+Math.sin(u*91)*.4);k?x.lineTo(px,py):x.moveTo(px,py)}x.stroke();
+ x.font='700 30px JB';x.fillStyle='#9DB7BF';x.textAlign='left';x.fillText('INSTRUMENTAÇÃO · DIAGRAMA DE MALHA',90,1340);
+ x.fillStyle=OR;x.fillRect(90,1380,900,10);
+ // carimbo
+ const y0=1560,h=96;x.strokeStyle=INK;x.lineWidth=3;x.strokeRect(90,y0,900,h);x.strokeStyle=OR;x.lineWidth=4;x.strokeRect(110,y0+16,64,64);
+ x.font='700 54px SG';x.fillStyle=OR;x.textAlign='center';x.fillText('5',142,y0+68);x.font='700 40px SG';x.fillStyle=INK;x.textAlign='left';x.fillText('CLASSE',190,y0+62);
+ x.font='700 26px JB';x.fillStyle=COTA;x.textAlign='right';x.fillText('ENGENHARIA DE PROJETOS',970,y0+60);
+ window.DONE=true}
+Promise.all(['700 40px SG','700 40px JB'].map(f=>document.fonts.load(f))).then(draw);
+</script></body></html>
